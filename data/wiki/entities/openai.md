@@ -1,7 +1,7 @@
 # OpenAI
 
 
-*Mentioned in 21 articles*
+*Mentioned in 15 articles*
 
 
 ## Recent Mentions
@@ -9,6 +9,9 @@
 
 - **Building trustworthy AI by fencing it in, not predicting it** (2026-11-16)
   - The argument is right that a guardrail AI can edit isn't a guardrail. It still comes from a sponsor that sells certification and testing services.
+
+- **EFF’s AI Cybersecurity Policy Framework** (2026-11-16)
+  - EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
 
 - **ChatGPT’s new Wallet lets AI agents shop and check out for you** (2026-11-13)
   - ChatGPT Wallet makes agentic shopping tangible, but biometric approval solves only authorization—not whether users trust artificial intelligence to choose wisely.
@@ -37,12 +40,6 @@
 - **The US is winning the AI race. Jensen Huang could have blown it** (2026-11-10)
   - Huang's admitted affair with a suspected Chinese spy shows that the AI race's biggest weakness may be one person who controls the chips, not the chips themselves.
 
-- **Google releases Gemini 4 Carbon with agent ‘swarm’ feature** (2026-11-10)
-  - Google is shipping frontier models monthly now, and Carbon's real bet isn't benchmarks but the 'swarm' — selling one prompt as a whole team of agents.
-
-- **ChatGPT is getting verified AI ‘Business Agents’** (2026-11-10)
-  - ChatGPT's verified Business Agents look like customer service, but they're really the foundation of an AI-era ad marketplace.
-
 - **OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google** (2026-11-10)
   - ChatGPT's Business Hub is OpenAI quietly rebuilding Google's ad playbook: verified profiles and analytics first, sponsored placement almost certainly next.
 
@@ -51,3 +48,6 @@
 
 - **OpenAI acquires Odessia, travel startup created by Sonder founder** (2026-11-10)
   - OpenAI's Odessia deal isn't about buying a travel product it immediately shut down; it's about buying a founder who knows how to run teams of AI agents.
+
+- **What is the 'Dead Internet Theory' and should humanity be worried?** (2026-11-10)
+  - The 'dead internet theory' used to be a forum conspiracy. With bots at 53% of web traffic and Meta buying a bots-only social network, it now reads like a status report.

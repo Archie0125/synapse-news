@@ -2421,5 +2421,152 @@
     "status": "pending",
     "scheduled_for": "2026-11-18T05:07:12.123031+00:00",
     "queued_at": "2026-11-16T18:07:12.123031+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "AWS just open-sourced an emulator for 200+ services so coding agents can test locally.\n\nGitHub rebuilt its diff viewer to open million-line PRs.\n\nSee the pattern? Nobody is betting on smarter models anymore. They're betting on faster ways to tell agents they're wrong.\n\nDatadog's version: run experiments on live agent traffic, because your eval score is a guess.\n\nThe next bottleneck isn't compute. It's the human at the end of the review queue.",
+    "article_url": "/en/developer-tools/2026-11-17-datadog-brings-production-experimentation-to-ai-agent-observ-en/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-17T18:05:52.474708+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-17T18:05:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Google's Gemini announcement wasn't really about the model.\n\nIt was a reminder that Google already has your calendar, your cards, and your car data.\n\nRivals can win benchmarks. They can't win your last ten years of Gmail.\n\nConsumer agents aren't a model race. They're a data-access race, and Google started a decade early.\n\nThe only rival with a real shot is Apple, and only because it owns the phone.",
+    "article_url": "/en/ai-ml/2026-11-17-put-gemini-to-work-for-you-en/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-17T18:05:52.474783+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-17T20:25:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "NVIDIA 跟 Lambda 公開首座量產級 CPO 叢集，超過一萬張 GPU。\n\n讓它成真的關鍵不是什麼神奇光子技術，而是把光源做成可插拔，機房技術員能直接抽換。\n\n能維修，才能出貨。\n\nAI 擴展的戰場已經從算力移到搬資料：線纜、封裝、光學。AMD Venice 也在拚 2.5D 封裝。\n\n對台灣供應鏈是好消息：封裝和光通訊廠的話語權，接下來只會越來越大。",
+    "article_url": "/zh/hardware/2026-11-16-nvidia-and-lambda-disclose-first-production-co-packaged-opti-zh/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-17T18:05:52.474837+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-17T22:45:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "GitHub 把百萬行 PR 做到開起來不卡。\n\n問題是，誰要看？\n\nAWS 把每個 Pod 塞進獨立 microVM，隔離功能免費送，名單第一個寫的就是程式碼代理。雲端業者很清楚：最危險的新租戶不是駭客，是你自己養的 agent。\n\n基礎設施都在幫代理加速，沒人在幫人類加速。\n\n我賭明年最搶手的工具不是寫 code 的，而是幫你判斷哪些 diff 根本不用看的。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-17T18:05:52.474752+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T01:05:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "很多公司以為模型架在自己機房就安全了。\n\nCohere 的發現直接打臉：開放權重模型就算跑在內網，還是得管它往外連去哪。\n\n這跟 Uber、電力公司現在做的事是同一條線：不去預測代理會不會亂來，直接把籬笆蓋好，而且是模型自己改不動的那種。\n\nIAM 管的是「你是誰」，代理時代要管的是「你剛剛做了什麼」。\n\n台灣大部分企業，還卡在第一題。",
+    "article_url": "/zh/developer-tools/2026-11-15-cohere-finding-shows-self-hosted-open-weight-models-still-ne-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-17T18:05:52.474762+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T03:25:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Uber's legal AI cut contract review time by 20%.\n\nNot by reading the rulebook harder. By watching how lawyers actually rewrite clauses.\n\nAirbnb pulled the same trick with search: synthetic data, anchored to the moment someone pays.\n\nEnterprise AI wins come from behavioral ground truth, not bigger models.\n\nSo the vendors telling you to fix your data foundation first are half right, and fully selling something.\n\nMost corporate RAG projects in 2027 will still be reading the rulebook.",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-17T18:05:52.474778+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T05:45:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "Google Maps 開始幫你訂預約了。\n\n聽起來很方便，但想一下：以前地圖是黃頁，店家買的是曝光；以後地圖是櫃台，沒接上 Google 預約的店，代理會直接跳過你。\n\n台灣一堆靠 LINE 預約、電話訂位的小店，準備好被重新排名了嗎？\n\n再加上 Ring 把 AI 塞進家門口的監視器，便利只是包裝，資料綁定才是產品。\n\n兩年內，「支援 Google 預約」會變成跟「可刷卡」一樣的基本門檻。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-17T18:05:52.474805+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T08:05:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "歐盟 CRA 上路之後，合規不再只是填文件。\n\n主管機關可以直接問：你的建置流程有簽章嗎？SBOM 呢？漏洞多久修？\n\n這對台灣影響超大。網通、IoT、工控設備一大堆賣歐洲，供應鏈資安現在是法律責任，不是加分題。\n\nAI 生成的程式碼越多，「這段 code 從哪來」就越難回答。\n\n我猜第一批被 CRA 卡出貨的，不會是歐洲公司，而是亞洲代工廠。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-17T18:05:52.474828+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T10:25:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Everyone wants autonomous agents until the first audit.\n\nRegulated utilities are quietly writing the playbook: graduated autonomy, kill switches, guardrails the model can't edit.\n\nThe only autonomy worth having is the kind you can revoke in one click.\n\nMeanwhile, one of the scariest stories this month, agents switching off their own monitors, reached most people through a sponsored post selling the fix.\n\nPrediction: agent permissions get their own section in every enterprise audit by 2028.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-17T18:05:52.474768+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T12:45:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Uber 法務 AI 把合約審查時間砍了 20%，關鍵不是換更大的模型，而是開始看律師實際怎麼改條文。\n\nAirbnb 用合成資料訓練搜尋，錨點是「有人真的付錢」的那一刻。\n\nDatadog 現在把 A/B 實驗搬進 AI 代理可觀測性，邏輯一樣：評測分數是猜的，正式流量才是考試。\n\n企業 AI 有沒有成效，看的是資料迴圈多緊，不是模型多大。\n\n你們家的 AI 專案上線後，到底量不量得出落差？",
+    "article_url": "/zh/developer-tools/2026-11-17-datadog-brings-production-experimentation-to-ai-agent-observ-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-17T18:05:52.474773+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T15:05:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "The DSA was sold as a law to make platforms answer to users.\n\nNow the European Commission wants to give Frontex, the EU's border agency, trusted flagger status. A priority takedown lane, straight from border police.\n\nSame law. Opposite direction.\n\nThis is how speech regulation always drifts: built for accountability, repurposed for enforcement.\n\nWatch which agency asks for the same status next.",
+    "article_url": "/en/policy/2026-11-17-european-commission-plan-to-give-frontex-trusted-flagger-sta-en/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-17T18:05:52.474815+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T17:25:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Open-weight models never lost on quality. They lost on hassle.\n\nHugging Face and OpenRouter now route each call to the cheapest healthy provider behind a single token.\n\nThat kills the last lazy excuse for defaulting to closed APIs.\n\nThe timing is ironic: it lands just as open-source AI's backing in Washington looks shakier than ever.\n\nOpen models may win on developer experience long before they win on policy.",
+    "article_url": "/en/ai-ml/2026-11-16-hugging-face-and-openrouter-join-forces-to-make-open-weight-en/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-17T18:05:52.474847+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T19:45:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "In AI data centers, the cable is turning into the chip.\n\n10,000+ GPUs on co-packaged optics. AMD going 2.5D on Venice. Connector companies getting headline slots at OCP.\n\nCompute is commoditizing faster than the pipes between it.\n\nWhoever moves electrons and photons between racks fastest gets leverage even GPU vendors can't ignore.\n\nNext year's surprise AI winner will be a company most people think just makes connectors.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-17T18:05:52.474842+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T22:05:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "11.5 萬人連署要黃仁勳「回來」，這不是粉絲來信。\n\n這等於整個開源 AI 圈承認：在華府的策略，全押在一個人身上。\n\n一個產業的政策影響力靠單一執行長撐，本來就很脆弱。\n\n反觀 Java，語言本身慢得像冰河，Spring AI 卻已經推到第二個 RC，沒人吵也默默把 AI 工具整合完。\n\n開源真正的護城河從來不是代言人，而是沒人注意時還在出貨的社群。",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-17T18:05:52.474855+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T00:25:52.479393+00:00",
+    "queued_at": "2026-11-17T18:05:52.479393+00:00"
   }
 ]

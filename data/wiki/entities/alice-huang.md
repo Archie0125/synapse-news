@@ -1,7 +1,7 @@
 # Alice Huang
 
 
-*Mentioned in 21 articles*
+*Mentioned in 16 articles*
 
 
 ## Recent Mentions

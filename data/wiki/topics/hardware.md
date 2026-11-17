@@ -1,18 +1,26 @@
 # Hardware
 
 
-*293 articles in the last 7 days*
+*212 articles in the last 7 days*
 
 
 ## Latest
 
 
-### TE Connectivity at OCP Summit 2026 The Interview
+### NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real
 
 *ServeTheHome | 2026-11-16*
 
 
-GPUs get the headlines, but connectors, cables and power racks are where AI data center limits show up, and TE Connectivity is cashing in.
+Co-packaged optics has been 'a few years away' for decades, but Lambda running it in a production cluster of more than 10,000 GPUs means AI networking now has to take it seriously.
+
+
+### Talking Venice with Mahesh Subramony at AMD In-Depth
+
+*AnandTech / Chips and Cheese | 2026-11-16*
+
+
+AMD's move to 2.5D packaging for Venice shows that moving data between chiplets now costs as much attention as compute, and the old ways of packaging chips have hit their limit.
 
 
 ### TCL QM7L Mini-LED TV Review (2026)
@@ -109,11 +117,3 @@ The explosive $7.5 billion narrative raises serious questions, but personal rela
 
 
 At $51.12, 8BitDo’s feature-rich controller is an easy recommendation—provided Switch 2 owners accept a firmware-update detour.
-
-
-### ‘Broken and shattered’ Nvidia CEO Jensen Huang surrendered during resignation meeting, report claims
-
-*Tom's Hardware | 2026-11-13*
-
-
-Employee loyalty may soften Jensen Huang’s fall, but it also exposes Nvidia’s dangerous dependence on one founder.

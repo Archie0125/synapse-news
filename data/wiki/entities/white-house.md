@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
-- **Just about anyone can rent access to White House IP addresses** (2026-11-06)
-  - The White House network apparently has a back door anyone can rent for a few dollars, and the likely culprit is just a sketchy app SDK.
+- **EFF’s AI Cybersecurity Policy Framework** (2026-11-16)
+  - EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
 
-- **A new bill could change how the US builds energy infrastructure** (2026-11-05)
-  - BAAJA could finally unclog US energy permitting, but because it is technology neutral, pipelines move as fast as solar farms.
+- **‘A Servant Class, Not a Working Class’: Stephen Miller’s Biographer on What Comes Next** (2026-11-13)
+  - Stephen Miller's promotion concentrates Trump's immigration agenda in an experienced operator, making congressional opposition important but hardly sufficient to restrain the White House.

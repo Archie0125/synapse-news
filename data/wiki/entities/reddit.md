@@ -1,7 +1,7 @@
 # Reddit
 
 
-*Mentioned in 6 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,9 +18,3 @@
 
 - **Google Home brings back sounds for Gemini, and I’m both elated and irritated [Video]** (2026-11-11)
   - Google restoring its playful timer sounds is a quiet admission that the Gemini migration stripped out personality, yet the new confirm tone repeats the mistake by sounding like an error.
-
-- **Reddit is (sort of) getting into the product reviews business** (2026-11-10)
-  - Reddit is turning the habit of adding 'reddit' to product searches into a product, a direct threat to affiliate review sites if it can stay free of manipulation.
-
-- **Reddit Is Convinced I'm a Robot. My Karma Is 1.** (2026-11-10)
-  - Reddit's bot filter flagging a karma-1 account isn't a bug; it's proof that growth hacking on platforms built around trust ends with you pasting comments at midnight.

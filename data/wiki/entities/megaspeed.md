@@ -1,7 +1,7 @@
 # Megaspeed
 
 
-*Mentioned in 17 articles*
+*Mentioned in 9 articles*
 
 
 ## Recent Mentions
@@ -31,23 +31,5 @@
 - **Congress to call Jensen Huang in to answer for alleged Chinese spy affair** (2026-11-11)
   - Jensen Huang's personal scandal is now a national security issue in Congress, and that puts Nvidia's ties to Washington at risk.
 
-- **Alice Huang reportedly instrumental in securing over $7.5 billion of Nvidia AI GPU imports during three-year relationship with Jensen Huang** (2026-11-10)
-  - If the reporting holds, Nvidia's China export problem wasn't a leaky supply chain. It was a governance failure that ran right up to the CEO.
-
-- **Nvidia CEO Jensen Huang’s affair with alleged Chinese spy: a timeline** (2026-11-10)
-  - Jensen Huang's affair is a personal scandal, but the alleged link to a $4.8 billion Nvidia chip buyer turns it into a national security question.
-
 - **NVIDIA shareholders are suing the company and CEO Jensen Huang** (2026-11-10)
   - NVIDIA's real exposure isn't the affair. It's the month between brushing off the Megaspeed link as routine and admitting a possible spy operation, and that gap is now a lawsuit.
-
-- **What could China get from Jensen Huang?** (2026-11-09)
-  - The Jensen Huang scandal matters less as gossip than as a stress test: one CEO may have had outsized sway over US chip export policy.
-
-- **Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang** (2026-11-09)
-  - The Nvidia spy scandal isn't only about one CEO's affair. A single executive sits at the center of U.S. AI chip policy, and that makes him a national security risk.
-
-- **The race is on to sue Nvidia** (2026-11-09)
-  - Within hours of a 4% stock dip, lawyers filed against Nvidia. The case turns on whether Nvidia's denials about Megaspeed misled investors.
-
-- **Jensen Huang’s affair with alleged Chinese spy puts Nvidia’s China ambitions under scrutiny** (2026-11-09)
-  - Huang's case for selling chips to China just lost credibility. It's hard to argue for open access when you may have been a spy's target.

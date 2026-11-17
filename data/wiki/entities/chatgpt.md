@@ -1,7 +1,7 @@
 # ChatGPT
 
 
-*Mentioned in 9 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
@@ -25,11 +25,5 @@
 - **Google Gemini coming to CarPlay** (2026-11-11)
   - Gemini finally reaches CarPlay as the last major holdout. In-car AI is now table stakes, and Apple's dashboard has become neutral ground for every chatbot.
 
-- **ChatGPT is getting verified AI ‘Business Agents’** (2026-11-10)
-  - ChatGPT's verified Business Agents look like customer service, but they're really the foundation of an AI-era ad marketplace.
-
 - **OpenAI rolls out new business profiles, making ChatGPT just a little bit more like Google** (2026-11-10)
   - ChatGPT's Business Hub is OpenAI quietly rebuilding Google's ad playbook: verified profiles and analytics first, sponsored placement almost certainly next.
-
-- **How to answer Claude Code or Codex from your phone** (2026-11-10)
-  - Coding agents now run without you for long stretches, then stall waiting for permission. Phone control fixes that, but each agent has its own app and setup.

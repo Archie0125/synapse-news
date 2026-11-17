@@ -1,7 +1,7 @@
 # JavaScript
 
 
-*Mentioned in 4 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,6 +15,3 @@
 
 - **Engineering a Unicode Text Transformer: Character Mapping in JavaScript** (2026-11-11)
   - Fancy Unicode text is a clever trick that is easy to build, but every cursive bio is quietly unreadable to screen readers and invisible to search.
-
-- **Store Timestamps in UTC, Display Them Locally** (2026-11-10)
-  - 'Store UTC' is half the advice; the real bug is treating a future local appointment as an instant, and most CRMs still get it wrong.

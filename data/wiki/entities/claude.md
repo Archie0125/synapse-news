@@ -1,7 +1,7 @@
 # Claude
 
 
-*Mentioned in 12 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
@@ -30,15 +30,3 @@
 
 - **OpenAI’s personal finance features for ChatGPT expands to Mac app** (2026-11-11)
   - Bringing ChatGPT Finances to the Mac is a small update with a bigger strategy behind it: OpenAI wants your bank data, and that data keeps users coming back.
-
-- **Security Flaws Across UK Government Sites Exposed ‘God-Tier’ Information** (2026-11-10)
-  - AI didn't find sophisticated UK government flaws. It found embarrassing ones, like leaked non-expiring credentials, that any routine health check should have caught.
-
-- **Anthropic has its own AI-powered office suite now** (2026-11-10)
-  - Anthropic's office suite is less about spreadsheets and more about an IPO story: proving Claude can win white-collar workers, not just engineers.
-
-- **Anthropic takes on Google and Microsoft with Claude Sheets** (2026-11-10)
-  - Claude Sheets isn't about spreadsheets; it's Anthropic trying to own the workspace instead of renting space inside Google's and Microsoft's suites.
-
-- **Making a €40 USB-C hub work as a Nintendo Switch 2 dock** (2026-11-09)
-  - This €40 dock hack shows Nintendo’s incompatibility is a firmware handshake problem, not a USB-C limitation—and determined users can route around it.

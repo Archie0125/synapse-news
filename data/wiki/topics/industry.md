@@ -1,18 +1,26 @@
 # Industry
 
 
-*383 articles in the last 7 days*
+*285 articles in the last 7 days*
 
 
 ## Latest
 
 
-### TE Connectivity at OCP Summit 2026 The Interview
+### NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real
 
 *ServeTheHome | 2026-11-16*
 
 
-GPUs get the headlines, but connectors, cables and power racks are where AI data center limits show up, and TE Connectivity is cashing in.
+Co-packaged optics has been 'a few years away' for decades, but Lambda running it in a production cluster of more than 10,000 GPUs means AI networking now has to take it seriously.
+
+
+### The open-source movement wants Jensen Huang back
+
+*MIT Technology Review | 2026-11-16*
+
+
+The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
 
 
 ### The Download: testing tech promises and searching for cognitive immortality
@@ -53,6 +61,14 @@ The best idea here isn't the AI. It's admitting the model should never hold the 
 
 
 Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
+
+
+### Talking Venice with Mahesh Subramony at AMD In-Depth
+
+*AnandTech / Chips and Cheese | 2026-11-16*
+
+
+AMD's move to 2.5D packaging for Venice shows that moving data between chiplets now costs as much attention as compute, and the old ways of packaging chips have hit their limit.
 
 
 ### Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle
@@ -117,11 +133,3 @@ Instacart's introductory discounts are useful, but convenience—not coupons—i
 
 
 Apple's Neuromancer finally has momentum, but its real challenge is making cyberpunk's blueprint feel new after Hollywood spent four decades borrowing from it.
-
-
-### Gametime Promo Code: Save on Tickets in November 2026
-
-*Wired | 2026-11-13*
-
-
-Gametime's $20 code sounds generous, but on a $200 minimum it is only 10 percent—comparison shopping still matters more than coupon theater.

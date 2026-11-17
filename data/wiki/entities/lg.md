@@ -1,7 +1,7 @@
 # LG
 
 
-*Mentioned in 7 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -24,6 +24,3 @@
 
 - **I asked every TV manufacturer 17 questions about how they spy on you** (2026-11-11)
   - Forcing TV makers into yes-or-no answers is the best privacy test yet, and the companies that declined to answer told you plenty.
-
-- **The Home Depot Best Early Black Friday Deals (2026)** (2026-11-09)
-  - Black Friday now starts before Halloween decorations come down, and Home Depot's early smart-appliance deals show retailers racing to lock in spending.

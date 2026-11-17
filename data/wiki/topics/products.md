@@ -1,10 +1,18 @@
 # Products
 
 
-*658 articles in the last 7 days*
+*457 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Put Gemini to work for you
+
+*Google AI Blog | 2026-11-17*
+
+
+Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
 
 
 ### New Ask Maps features to help with holiday travel and prep
@@ -13,6 +21,14 @@
 
 
 The holiday framing is fluff, but Ask Maps booking appointments for you is Google quietly turning Maps into an agent that controls local commerce.
+
+
+### Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy
+
+*EFF | 2026-11-16*
+
+
+Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
 
 
 ### Cloudflare Introduces Private Origins for Application Services
@@ -133,11 +149,3 @@ The new Apple TV remains excellent hardware, but shipping with a broken YouTube 
 
 
 Paprika 4 makes a credible case for subscriptions by funding meaningful cross-platform upgrades while preserving a genuinely useful free tier.
-
-
-### Microsoft&#8217;s massive Outlook outage continues
-
-*The Verge | 2026-11-13*
-
-
-A configuration change apparently disrupted Microsoft’s productivity empire for nearly two days, showing how one cloud fault can paralyze millions of workplaces.

@@ -1,10 +1,34 @@
 # Policy
 
 
-*102 articles in the last 7 days*
+*82 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies
+
+*EFF | 2026-11-17*
+
+
+EFF's podcast episode on the Snowden leaks is a solid history lesson, but it is a promotion for archival content, not news.
+
+
+### European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech
+
+*EFF | 2026-11-17*
+
+
+Giving the EU border agency 'trusted flagger' status would turn the DSA's user-protection system into a speech-policing tool aimed at migrants.
+
+
+### The open-source movement wants Jensen Huang back
+
+*MIT Technology Review | 2026-11-16*
+
+
+The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
 
 
 ### Building trustworthy AI by fencing it in, not predicting it
@@ -29,6 +53,30 @@ The EU's CRA is turning supply-chain security from a nice-to-have into a legal d
 
 
 The best idea here isn't the AI. It's admitting the model should never hold the keys, and that agents should earn autonomy one action class at a time.
+
+
+### EFF’s AI Cybersecurity Policy Framework
+
+*EFF | 2026-11-16*
+
+
+EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
+
+
+### Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving
+
+*EFF | 2026-11-16*
+
+
+EFF's holiday appeal for stock and DAF donations is ordinary nonprofit fundraising with no tech news value.
+
+
+### Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy
+
+*EFF | 2026-11-16*
+
+
+Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
 
 
 ### ‘A Servant Class, Not a Working Class’: Stephen Miller’s Biographer on What Comes Next
@@ -77,91 +125,3 @@ Employee loyalty may soften Jensen Huang’s fall, but it also exposes Nvidia’
 
 
 Meta’s alleged whisper campaign turned a disputed academic debate into a corporate-trust crisis, uniting researchers who otherwise disagree about social media’s harms.
-
-
-### Dropbox Shares How Its In-House Cookie Auditor Tests Consent Behaviour Across 200+ Web Surfaces
-
-*InfoQ | 2026-11-13*
-
-
-Dropbox shows that privacy compliance only scales when consent is tested like production code, not treated as a legal checkbox.
-
-
-### Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang
-
-*Engadget | 2026-11-13*
-
-
-Alleged chip-smuggling networks show export controls are only as strong as reseller tracing and end-use enforcement, not the rules written in Washington.
-
-
-### VITI Magazine FAQ: BIA for Dummies & Running an Ed25519 BIGF Gate in 50 Lines of Python
-
-*Dev.to | 2026-11-13*
-
-
-BIGF makes agent governance refreshingly concrete, but three thresholds and a signed token are a starting control—not a complete safety system.
-
-
-### The Corporate LLM Gateway: Why GPU-Hour Is the Wrong Metric
-
-*Dev.to | 2026-11-13*
-
-
-Cheap GPU-hours make attractive spreadsheets, but corporate LLM projects live or die on auditability, payment operations and provider resilience.
-
-
-### Node.js Account Deletion: Verified GDPR Erasure for User Avatar Images
-
-*Dev.to | 2026-11-13*
-
-
-A successful DELETE response is not GDPR erasure; defensible deletion requires a complete asset ledger, read-back verification, and durable evidence.
-
-
-### An EU Rule Puts a Minimum Charger Wattage on New Phone Boxes. For a Phone Camera on Permanent Power, It Is the Number to Check
-
-*Dev.to | 2026-11-13*
-
-
-The EU charger label turns obscure wattage into actionable information, but permanent phone-camera setups still need thermal and battery safeguards.
-
-
-### Silicon Valley Is Still Defending Jensen Huang
-
-*Wired | 2026-11-12*
-
-
-Silicon Valley’s defense of Jensen Huang shows founder worship can outlast serious governance alarms when one leader embodies an industry’s fortunes.
-
-
-### Jensen Huang’s $470 Billion Affair
-
-*Wired | 2026-11-12*
-
-
-Huang’s affair became a national-security and governance crisis because Nvidia’s chips, China policy, and founder-centric credibility were already inseparable.
-
-
-### Here’s How Google Says It’s Making Its Smart Glasses More Private
-
-*Wired | 2026-11-12*
-
-
-Google understands smart glasses have a trust problem, but privacy promises will mean little unless bystanders can clearly see and enforce recording boundaries.
-
-
-### Google Wanted Spirit Airlines Data. Flight Attendants Found a Way to Opt Out
-
-*Wired | 2026-11-12*
-
-
-Spirit workers’ opt-out deal exposes a glaring gap: companies can monetize workplace data long after employees lose meaningful control over it.
-
-
-### Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight
-
-*Wired | 2026-11-12*
-
-
-DeepMind’s union fight shows that ethical objections to military AI are evolving from employee dissent into a legally enforceable challenge to management.

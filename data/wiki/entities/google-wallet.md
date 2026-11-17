@@ -1,7 +1,7 @@
 # Google Wallet
 
 
-*Mentioned in 5 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,6 +18,3 @@
 
 - **Google Home update fixes Nest ‘Live View’ issues, improves Nest Hub and Gemini for speakers** (2026-11-11)
   - Google's latest Home update is mostly repair work: it fixes a broken Nest doorbell feed while Gemini, the feature it keeps promoting, is still stuck in early access.
-
-- **How does Google Wallet's notification feed work and can you disable it?** (2026-11-09)
-  - Google Wallet's new notification inbox brings gate changes and points updates into one place, but it also gives offers a way into an app that handles your money.

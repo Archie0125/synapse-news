@@ -1,7 +1,7 @@
 # iCloud+
 
 
-*Mentioned in 4 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,6 +15,3 @@
 
 - **Apple Invites app now lets hosts poll guests, plus new emoji effect added** (2026-11-11)
   - Apple Invites keeps getting small monthly updates, but polls and floating emoji won't turn an iCloud+ perk into a reason to subscribe.
-
-- **Apple starts offering $50 extended usage packs for AI features in Creator Studio** (2026-11-09)
-  - Apple's $50 AI usage packs show that generative AI isn't really unlimited in a subscription, and creative professionals are paying more for it first.

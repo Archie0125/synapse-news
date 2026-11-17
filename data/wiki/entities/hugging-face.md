@@ -1,14 +1,17 @@
 # Hugging Face
 
 
-*Mentioned in 6 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
 
 
-- **Hugging Face and OpenRouter join forces to make open-weight models easy to run** (2026-11-16)
-  - Hugging Face dropping its own router for OpenRouter is a smart admission that model hosting and inference routing are different businesses, and open-weight users win.
+- **The open-source movement wants Jensen Huang back** (2026-11-16)
+  - The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
+
+- **EFF’s AI Cybersecurity Policy Framework** (2026-11-16)
+  - EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
 
 - **llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem** (2026-11-13)
   - llama.cpp v1.0.0 matters less as a feature milestone than as a promise that local AI developers can finally build on clearer compatibility boundaries.

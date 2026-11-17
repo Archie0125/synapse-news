@@ -1,11 +1,14 @@
 # Gemini
 
 
-*Mentioned in 27 articles*
+*Mentioned in 24 articles*
 
 
 ## Recent Mentions
 
+
+- **Put Gemini to work for you** (2026-11-17)
+  - Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
 
 - **You can now set up Gemini’s Google Wallet integration for ‘personal finance insights’** (2026-11-13)
   - Gemini’s Wallet connector makes personal finance advice unusually practical, but convenience now depends on trusting Google and Plaid with an intimate map of spending.
@@ -48,6 +51,3 @@
 
 - **Google Gemini coming to CarPlay** (2026-11-11)
   - Gemini finally reaches CarPlay as the last major holdout. In-car AI is now table stakes, and Apple's dashboard has become neutral ground for every chatbot.
-
-- **Google rolling out Gemini app for CarPlay** (2026-11-11)
-  - Gemini on CarPlay puts Google's AI on Apple's dashboard while Siri is still catching up. iPhone drivers now have a better assistant than the one Apple ships.

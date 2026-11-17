@@ -1,7 +1,7 @@
 # Startups
 
 
-*101 articles in the last 7 days*
+*68 articles in the last 7 days*
 
 
 ## Latest

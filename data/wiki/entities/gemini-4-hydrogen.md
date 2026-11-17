@@ -1,11 +1,14 @@
 # Gemini 4 Hydrogen
 
 
-*Mentioned in 5 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
 
+
+- **Put Gemini to work for you** (2026-11-17)
+  - Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
 
 - **Google’s new Gemini model is better at understanding complicated questions** (2026-11-12)
   - Gemini 4 Hydrogen's real upgrade is not smarter chat but turning Google Search into a model-driven answer engine with richer interfaces.

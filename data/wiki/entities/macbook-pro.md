@@ -1,7 +1,7 @@
 # MacBook Pro
 
 
-*Mentioned in 8 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -24,9 +24,3 @@
 
 - **CleanupBuddy 2.0 expands beyond the keyboard with new display cleaning features** (2026-11-10)
   - CleanupBuddy 2.0 is a tiny utility, but its private on-device Apple Intelligence use is a better template for indie AI features than most big-company launches.
-
-- **Our favorite gear to elevate your new MacBook Pro setup** (2026-11-09)
-  - The new touchscreen MacBook Pro's 'must-have' list includes an external keyboard and trackpad, so many buyers will rarely be close enough to touch the screen.
-
-- **How to customize or disable the touchscreen on the new MacBook Pro** (2026-11-09)
-  - The fact that the new MacBook Pro's headline touchscreen gets a 'how to turn it off' guide in launch week says a lot about who it's actually for.

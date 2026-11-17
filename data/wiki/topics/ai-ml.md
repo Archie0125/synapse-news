@@ -1,10 +1,42 @@
 # AI & ML
 
 
-*287 articles in the last 7 days*
+*211 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Datadog Brings Production Experimentation to AI Agent Observability
+
+*InfoQ | 2026-11-17*
+
+
+Datadog is admitting what agent builders already know: offline evals don't reflect real traffic, and A/B testing in production is the only check that holds up.
+
+
+### Put Gemini to work for you
+
+*Google AI Blog | 2026-11-17*
+
+
+Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
+
+
+### NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real
+
+*ServeTheHome | 2026-11-16*
+
+
+Co-packaged optics has been 'a few years away' for decades, but Lambda running it in a production cluster of more than 10,000 GPUs means AI networking now has to take it seriously.
+
+
+### The open-source movement wants Jensen Huang back
+
+*MIT Technology Review | 2026-11-16*
+
+
+The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
 
 
 ### The Download: testing tech promises and searching for cognitive immortality
@@ -79,14 +111,6 @@ The best idea here isn't the AI. It's admitting the model should never hold the 
 Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
 
 
-### Hugging Face and OpenRouter join forces to make open-weight models easy to run
-
-*Hugging Face Blog | 2026-11-16*
-
-
-Hugging Face dropping its own router for OpenRouter is a smart admission that model hosting and inference routing are different businesses, and open-weight users win.
-
-
 ### New Ask Maps features to help with holiday travel and prep
 
 *Google AI Blog | 2026-11-16*
@@ -95,41 +119,17 @@ Hugging Face dropping its own router for OpenRouter is a smart admission that mo
 The holiday framing is fluff, but Ask Maps booking appointments for you is Google quietly turning Maps into an agent that controls local commerce.
 
 
-### Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle
+### EFF’s AI Cybersecurity Policy Framework
 
-*InfoQ | 2026-11-15*
-
-
-Uber is right that IAM can't stop a rogue agent. Its framework treats behavior as the new permission layer, but it is heavy machinery most companies can't copy.
+*EFF | 2026-11-16*
 
 
-### Anthropic Outlines Its AI-Powered Code Review Process for Claude Code
-
-*InfoQ | 2026-11-15*
+EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
 
 
-Anthropic doubled merged PRs while reverts fell over 40%, but its real innovation is deciding which code still needs a human.
+### Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy
+
+*EFF | 2026-11-16*
 
 
-### Jensen Huang and the End of the Founder Fairy Tale
-
-*Wired | 2026-11-13*
-
-
-Nvidia's dominance has turned Jensen Huang into mythology, but family-mediated access and choreographed interviews expose the governance risk beneath the founder halo.
-
-
-### Even Black Friday Will Be More Expensive Than Usual
-
-*Wired | 2026-11-13*
-
-
-Black Friday's discount theater is colliding with real component inflation, so shoppers should judge final prices—not the size of the crossed-out percentage.
-
-
-### 1994 Jeep Cherokee owner hacks 32-year-old car with Claude AI to pass California smog tests
-
-*Tom's Hardware | 2026-11-13*
-
-
-AI proved most useful not as automotive magic, but as a patient technical partner helping expose and tune an otherwise opaque 32-year-old engine computer.
+Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.

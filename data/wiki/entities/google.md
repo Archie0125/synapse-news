@@ -1,11 +1,14 @@
 # Google
 
 
-*Mentioned in 88 articles*
+*Mentioned in 58 articles*
 
 
 ## Recent Mentions
 
+
+- **Put Gemini to work for you** (2026-11-17)
+  - Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
 
 - **New Ask Maps features to help with holiday travel and prep** (2026-11-16)
   - The holiday framing is fluff, but Ask Maps booking appointments for you is Google quietly turning Maps into an agent that controls local commerce.
@@ -48,6 +51,3 @@
 
 - **Google’s new Gemini model is better at understanding complicated questions** (2026-11-12)
   - Gemini 4 Hydrogen's real upgrade is not smarter chat but turning Google Search into a model-driven answer engine with richer interfaces.
-
-- **Google’s latest Search upgrade promises better answers to your most complicated questions** (2026-11-12)
-  - Hydrogen suggests Search’s real advantage will come from fast model routing, not always deploying the smartest model—if Google’s claims survive everyday queries.

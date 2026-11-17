@@ -1,7 +1,7 @@
 # SaaStr
 
 
-*Mentioned in 8 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
@@ -27,6 +27,3 @@
 
 - **Higgsfield Went From $1B to $1.35B in Run Rate in One Month. Now It’s Aiming for $2B by Year-End.** (2026-11-11)
   - Higgsfield's jump from $1B to $1.35B in run rate in one month is remarkable, but every figure comes from the company or its own investor.
-
-- **AI Startups May Have Fewer Sales Reps. But Not as a Percent of the Team. Has The Playbook Really Changed All That Much?** (2026-11-10)
-  - The claim that AI killed the sales team falls apart once you look at percentages, because AI cut support headcount, not sales headcount.

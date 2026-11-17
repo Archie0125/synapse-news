@@ -1,7 +1,7 @@
 # Elon Musk
 
 
-*Mentioned in 7 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -24,6 +24,3 @@
 
 - **Cash App founder's killer gets 16 years to life in prison** (2026-11-11)
   - Bob Lee's case is closed, but tech leaders who rushed to blame San Francisco never corrected themselves. The verdict exposed their narrative.
-
-- **Elon Musk’s Terafab targets 1 million wafers a month after 2032** (2026-11-10)
-  - A million wafers a month would put Terafab on par with Samsung's memory output. It's classic Musk ambition, but real equipment orders mean the industry is starting to take it seriously.

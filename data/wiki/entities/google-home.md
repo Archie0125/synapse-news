@@ -1,7 +1,7 @@
 # Google Home
 
 
-*Mentioned in 5 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,6 +18,3 @@
 
 - **Google Home brings back sounds for Gemini, and I’m both elated and irritated [Video]** (2026-11-11)
   - Google restoring its playful timer sounds is a quiet admission that the Gemini migration stripped out personality, yet the new confirm tone repeats the mistake by sounding like an error.
-
-- **Hunter is killing Google Home, Alexa controls for its smart ceiling fans** (2026-11-09)
-  - Hunter's move to Matter sounds like progress, but owners of older fans pay for it: their voice control simply stops working.

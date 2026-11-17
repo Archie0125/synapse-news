@@ -1,7 +1,7 @@
 # PostgreSQL
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **Five Bugs Hiding in a URL Shortener (and the Fix for Each)** (2026-11-12)
   - The three-box URL shortener diagram passes interviews and fails production. Testing traps against real concurrency is the lesson most tutorials skip.
-
-- **UUIDv4 Is Not Free: Why Random Primary Keys Are Silently Crushing Your Write Performance** (2026-11-10)
-  - UUIDv4 primary keys look safe in code review and then wreck your B-Tree at scale; time-ordered IDs like UUIDv7 should be the default now.

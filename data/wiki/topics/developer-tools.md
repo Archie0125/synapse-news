@@ -1,18 +1,18 @@
 # Dev Tools
 
 
-*280 articles in the last 7 days*
+*194 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Uno Platform 7.0 Adds WebGPU Backend, Apple TV and Reactor Support, and Retires Native Rendering
+### Datadog Brings Production Experimentation to AI Agent Observability
 
-*InfoQ | 2026-11-16*
+*InfoQ | 2026-11-17*
 
 
-Uno Platform 7.0 bets everything on Skia and WebGPU and drops native rendering. Cross-platform .NET is choosing consistency over native feel.
+Datadog is admitting what agent builders already know: offline evals don't reflect real traffic, and A/B testing in production is the only check that holds up.
 
 
 ### Uber’s Legal AI Agent Cuts Contract Review Time by 20% with Rules and RAG
@@ -85,14 +85,6 @@ A 257-character password logging into root sounds absurd, and that's the lesson.
 
 
 Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
-
-
-### Hugging Face and OpenRouter join forces to make open-weight models easy to run
-
-*Hugging Face Blog | 2026-11-16*
-
-
-Hugging Face dropping its own router for OpenRouter is a smart admission that model hosting and inference routing are different businesses, and open-weight users win.
 
 
 ### Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle

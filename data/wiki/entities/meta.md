@@ -1,7 +1,7 @@
 # Meta
 
 
-*Mentioned in 26 articles*
+*Mentioned in 18 articles*
 
 
 ## Recent Mentions

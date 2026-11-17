@@ -1,7 +1,7 @@
 # Pixel Tag
 
 
-*Mentioned in 11 articles*
+*Mentioned in 9 articles*
 
 
 ## Recent Mentions
@@ -31,11 +31,5 @@
 - **Pixel Tag, Google’s $30 Android-ready answer to Apple’s AirTag, is now available** (2026-11-10)
   - Pixel Tag is a solid AirTag clone that arrives years late; its real value is giving Android's Find Hub network a first-party device to rally around.
 
-- **Pixel Tag tidbits: Surprise NFC, Find Hub setup, & Bellroy keychain cases** (2026-11-10)
-  - The Pixel Tag's most interesting feature is the one Google never announced: NFC, which makes it the first Find Hub tracker you can simply tap to your phone.
-
 - **No, the Pixel Tag is not available today** (2026-11-10)
   - Google's Pixel Tag reviews went live before orders opened, and that gap is a reminder that hype can outrun the store page.
-
-- **Google Pixel Tag Initial Review: The gold standard for Find Hub trackers, whatever that’s worth** (2026-11-10)
-  - Pixel Tag is the best Android tracker so far, mostly because Google built in features third parties could only bolt on through separate apps.

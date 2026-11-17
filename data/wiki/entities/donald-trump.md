@@ -1,7 +1,7 @@
 # Donald Trump
 
 
-*Mentioned in 11 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
@@ -30,12 +30,3 @@
 
 - **The US is winning the AI race. Jensen Huang could have blown it** (2026-11-10)
   - Huang's admitted affair with a suspected Chinese spy shows that the AI race's biggest weakness may be one person who controls the chips, not the chips themselves.
-
-- **What could China get from Jensen Huang?** (2026-11-09)
-  - The Jensen Huang scandal matters less as gossip than as a stress test: one CEO may have had outsized sway over US chip export policy.
-
-- **Here’s what Trump said he knew about Jensen Huang** (2026-11-09)
-  - Trump's vagueness about when he learned of Jensen Huang's alleged spy entanglement is the real story: Washington apparently sat on a national-security risk at America's most strategic chipmaker.
-
-- **Everything we know so far about the Nvidia spy scandal targeting CEO Jensen Huang** (2026-11-09)
-  - The Nvidia spy scandal isn't only about one CEO's affair. A single executive sits at the center of U.S. AI chip policy, and that makes him a national security risk.

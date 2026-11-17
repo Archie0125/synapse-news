@@ -1,7 +1,7 @@
 # 9to5Mac
 
 
-*Mentioned in 4 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,6 +15,3 @@
 
 - **iPhone Duo one week later: The future, or not for me?** (2026-11-11)
   - If a reviewer has to force themselves to unfold the iPhone Duo, the hinge isn't the problem. The use case is.
-
-- **9to5Mac Daily: November 9, 2026 – Apple software development, iOS 28** (2026-11-10)
-  - A daily Apple podcast teases iOS 28 and Apple's software process, but the show notes contain no actual stories, so the headline is promising more than it delivers.

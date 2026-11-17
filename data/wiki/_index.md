@@ -1,12 +1,12 @@
 # Synapse Knowledge Base
 
 
-*Last updated: 2026-11-16*
+*Last updated: 2026-11-17*
 
 
 ## Today's Digest
 
-- [Daily Digest 2026-11-16](daily/2026-11-16.md)
+- [Daily Digest 2026-11-17](daily/2026-11-17.md)
 
 
 ## Recent Analysis

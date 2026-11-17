@@ -1,10 +1,18 @@
 # Cybersecurity
 
 
-*88 articles in the last 7 days*
+*66 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies
+
+*EFF | 2026-11-17*
+
+
+EFF's podcast episode on the Snowden leaks is a solid history lesson, but it is a promotion for archival content, not news.
 
 
 ### Podcast: Getting CRA Compliant Hardens the Code and Gets Your Company Closer to Digital Sovereignty
@@ -29,6 +37,14 @@ AWS making microVM isolation one free YAML field is a quiet but huge bet that un
 
 
 A 257-character password logging into root sounds absurd, and that's the lesson. Narrow edge-case bugs become real breaches once attackers find default images that match.
+
+
+### EFF’s AI Cybersecurity Policy Framework
+
+*EFF | 2026-11-16*
+
+
+EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
 
 
 ### Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle
@@ -149,19 +165,3 @@ Secure Exclaves show Apple is treating ambient sensing as a security problem, bu
 
 
 Proton Pass's discount is compelling, but the sponsored pitch matters less than whether encrypted vaults and email protection fit your actual habits.
-
-
-### Apple’s HomeView Tries Face Authentication Without FaceID
-
-*Wired | 2026-11-12*
-
-
-HomeView makes shared computing feel effortless, but Apple is trading Face ID’s certainty for ambient recognition with a larger margin for error.
-
-
-### Humble Bundle redesign removes two-factor verification from settings
-
-*The Verge | 2026-11-12*
-
-
-Humble Bundle's prettier storefront has obscured account security controls, a redesign failure that no amount of visual polish can excuse.

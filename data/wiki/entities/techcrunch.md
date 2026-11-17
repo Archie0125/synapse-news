@@ -1,7 +1,7 @@
 # TechCrunch
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **Spotify’s AI DJ adds nine voices and a setting to reduce interruptions** (2026-11-10)
   - Spotify's most telling AI DJ upgrade isn't nine new voices; it's the setting that lets the DJ talk less, an admission that AI chatter has limits.
-
-- **Hotel giant Wyndham exposed customer data after app security lapse** (2026-11-09)
-  - Wyndham left a database password in its Android app and had no way for researchers to report it. Both are basic failures.

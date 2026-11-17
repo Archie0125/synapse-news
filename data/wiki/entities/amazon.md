@@ -1,11 +1,14 @@
 # Amazon
 
 
-*Mentioned in 33 articles*
+*Mentioned in 22 articles*
 
 
 ## Recent Mentions
 
+
+- **Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy** (2026-11-16)
+  - Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
 
 - **Even Black Friday Will Be More Expensive Than Usual** (2026-11-13)
   - Black Friday's discount theater is colliding with real component inflation, so shoppers should judge final prices—not the size of the crossed-out percentage.
@@ -48,6 +51,3 @@
 
 - **Early Black Friday deals now live on official Apple Magic accessories, AirTag 2, Pencil, more** (2026-11-11)
   - Amazon's early Black Friday Apple deals mostly match old lows; the $17.50 AirTag is the real impulse buy, and the rest is routine discounting.
-
-- **Deals: AirTag 2 $17.50 each, Magic Mouse, Trackpad, AirPods, TechWoven, MacBook Air $250 off, more** (2026-11-11)
-  - AirTag 2 at $17.50 on the same week Pixel Tag launches at $30 is no coincidence. Apple's ecosystem is fighting back on price before the holidays.

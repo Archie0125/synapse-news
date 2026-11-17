@@ -1,7 +1,7 @@
 # Sony
 
 
-*Mentioned in 11 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
@@ -28,14 +28,5 @@
 - **Sony cancels live-service shooter Fairgames** (2026-11-10)
   - Fairgames' cancellation is the latest proof that Sony's live-service bet was a strategy built on hope, with Helldivers 2 as the lone exception.
 
-- **What is the difference between rest mode and shutdown for your PlayStation 5?** (2026-11-10)
-  - Rest mode is the right default for anyone who plays most days, and full shutdown is mainly for long breaks or peace of mind.
-
 - **The best-selling game console of all time is over 25 years old** (2026-11-10)
   - The PS2's 25-year reign proves the best-selling console wins on timing and a killer side feature, not raw power, and the still-selling Switch is about to prove it again.
-
-- **GTA 6 is targeting 30 fps and has ray-tracing support on PS5 Pro** (2026-11-10)
-  - A 30fps target in 2026 tells us Rockstar spent the hardware budget on world density instead of smoothness, and PS5 Pro owners get only small upgrades.
-
-- **Samsung Galaxy S27 series camera specs leak, and they’re disappointing** (2026-11-09)
-  - If these leaked specs are right, the S27 Ultra's camera advantage is shrinking. Samsung is spreading its best hardware across more models instead of pushing the top end forward.

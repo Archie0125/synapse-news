@@ -1,7 +1,7 @@
 # Google Gemini
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **A Grok vibe-coding agent leaked sensitive SpaceXSI data** (2026-11-11)
   - Grok Build's 'secret' share links leaked thousands of users' data, including the company's own, because it put the random part of the URL where DNS logs it.
-
-- **Apple’s $50 Intelligence Usage Packs extend access to some AI features** (2026-11-09)
-  - Apple charging $49.99 for more Apple Intelligence use admits what it long avoided saying: cloud AI from OpenAI and Gemini costs money, and Apple won't absorb that cost for heavy users.

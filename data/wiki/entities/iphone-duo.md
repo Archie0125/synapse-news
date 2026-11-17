@@ -1,7 +1,7 @@
 # iPhone Duo
 
 
-*Mentioned in 6 articles*
+*Mentioned in 5 articles*
 
 
 ## Recent Mentions
@@ -21,6 +21,3 @@
 
 - **If you bought an iPhone Duo, have you kept or returned it? [Poll]** (2026-11-11)
   - The iPhone Duo's return wave suggests a great demo and something you want to use every day are two different things.
-
-- **iOS 27.3: Three new iPhone features coming soon** (2026-11-09)
-  - iOS 27.3's real story is the Health app, which Apple pulled from 27.2 and is now relaunching as an AI health coach.

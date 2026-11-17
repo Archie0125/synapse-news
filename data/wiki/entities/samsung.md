@@ -1,7 +1,7 @@
 # Samsung
 
 
-*Mentioned in 21 articles*
+*Mentioned in 14 articles*
 
 
 ## Recent Mentions
@@ -46,8 +46,5 @@
 - **Samsung Gallery now syncs with Google to back up your photos** (2026-11-11)
   - Samsung dropped Microsoft for Google in photo backup, and the winner is Google's cloud storage business, not Samsung's Gallery app.
 
-- **Elon Musk’s Terafab targets 1 million wafers a month after 2032** (2026-11-10)
-  - A million wafers a month would put Terafab on par with Samsung's memory output. It's classic Musk ambition, but real equipment orders mean the industry is starting to take it seriously.
-
-- **Smart home devices should work without the internet** (2026-11-10)
-  - A smart home that stops working when a vendor's server goes down is really a rental. This ten-year local-first setup shows the alternative works.
+- **Gemini Intelligence: New features, on more devices** (2026-11-10)
+  - Google is pushing Gemini Intelligence to more Android phones, but the real story is distribution: Google's AI advantage is being on every partner's device.

@@ -1,7 +1,7 @@
 # WIRED
 
 
-*Mentioned in 10 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
@@ -27,12 +27,3 @@
 
 - **Best Early Amazon Black Friday Deals (2026)** (2026-11-10)
   - Amazon's Black Friday now starts November 19, and many of its early 'deals' are prices these products have hit before.
-
-- **These WIRED-Tested Standing Desks Are Already on Sale for Black Friday** (2026-11-09)
-  - Standing desks aren't a health cure, but a 20 percent discount plus a walking pad is the most honest pitch for a New Year resolution.
-
-- **The Home Depot Best Early Black Friday Deals (2026)** (2026-11-09)
-  - Black Friday now starts before Halloween decorations come down, and Home Depot's early smart-appliance deals show retailers racing to lock in spending.
-
-- **The 9 Best TV Shows to Stream This Month (November 2026)** (2026-11-09)
-  - WIRED's November picks show tech anxiety is now prestige TV's favorite genre: crypto scandals, surveillance, and dystopia sell.

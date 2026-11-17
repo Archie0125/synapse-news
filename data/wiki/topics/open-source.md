@@ -1,18 +1,18 @@
 # Open Source
 
 
-*72 articles in the last 7 days*
+*49 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Uno Platform 7.0 Adds WebGPU Backend, Apple TV and Reactor Support, and Retires Native Rendering
+### The open-source movement wants Jensen Huang back
 
-*InfoQ | 2026-11-16*
+*MIT Technology Review | 2026-11-16*
 
 
-Uno Platform 7.0 bets everything on Skia and WebGPU and drops native rendering. Cross-platform .NET is choosing consistency over native feel.
+The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
 
 
 ### Podcast: Getting CRA Compliant Hardens the Code and Gets Your Company Closer to Digital Sovereignty
@@ -45,14 +45,6 @@ AWS building an emulator for coding agents, largely with agents, is the real sto
 
 
 A 257-character password logging into root sounds absurd, and that's the lesson. Narrow edge-case bugs become real breaches once attackers find default images that match.
-
-
-### Hugging Face and OpenRouter join forces to make open-weight models easy to run
-
-*Hugging Face Blog | 2026-11-16*
-
-
-Hugging Face dropping its own router for OpenRouter is a smart admission that model hosting and inference routing are different businesses, and open-weight users win.
 
 
 ### Node.js Brings Debounce, Throttle, and PKCS#12 Parsing Into Core Modules
@@ -165,3 +157,11 @@ finprim’s strongest argument is not API convenience but preventing quietly div
 
 
 A decades-old PostgreSQL type-confusion flaw undercuts the comfort of managed databases: outsourcing operations cannot neutralize a vulnerability embedded in the core engine.
+
+
+### Show HN: My $300 embroidery machine needed a subscription, so I built my own app
+
+*Hacker News | 2026-11-12*
+
+
+ZigZag turns a petty subscription wall into a compelling case for open, AI-assisted tools that return ownership of physical hardware to buyers.

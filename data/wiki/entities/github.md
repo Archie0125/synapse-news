@@ -1,7 +1,7 @@
 # GitHub
 
 
-*Mentioned in 11 articles*
+*Mentioned in 10 articles*
 
 
 ## Recent Mentions
@@ -36,6 +36,3 @@
 
 - **Found a cool repo on GitHub? Swap "hub" for "manual" and get it running** (2026-11-11)
   - Gitmanual's URL-swap trick is clever growth design, and its real bet is building manuals from rules instead of AI, so they don't make things up.
-
-- **Git security vulnerabilities announced** (2026-11-10)
-  - Six Git vulnerabilities, including code execution on recursive clone, are a reminder that the most trusted tool in your stack still needs routine patching.

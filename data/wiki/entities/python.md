@@ -1,7 +1,7 @@
 # Python
 
 
-*Mentioned in 7 articles*
+*Mentioned in 5 articles*
 
 
 ## Recent Mentions
@@ -21,9 +21,3 @@
 
 - **How to read and validate a CAS Registry Number (with a Python check-digit example)** (2026-11-12)
   - A CAS check digit catches typos but not wrong substances, and confusing 'well-formed' with 'correct' is how bad chemical data spreads.
-
-- **Python Pioneer and Timsort Creator Tim Peters Passes Away at 74** (2026-11-11)
-  - Tim Peters' reported death at 74 is a reminder that some of the most important engineering is invisible: Timsort and the Zen of Python affect far more code than flashier work.
-
-- **Cómo convertir la foto de una firma en un sello PDF transparente con Python** (2026-11-11)
-  - This guide uses measurements to show why a fixed threshold fails to remove the background from signature photos, and why estimating local paper brightness works better.

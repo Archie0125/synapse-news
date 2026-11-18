@@ -1,7 +1,7 @@
 # HomeView
 
 
-*Mentioned in 12 articles*
+*Mentioned in 11 articles*
 
 
 ## Recent Mentions
@@ -39,6 +39,3 @@
 
 - **Apple Home Collection accessories available for pre-order this Friday** (2026-11-12)
   - Apple is turning smart-home simplicity into a curated hardware strategy, but asking for pre-orders before naming the first products weakens an otherwise compelling pitch.
-
-- **9to5Mac Daily: November 10, 2026 – iOS 27.2.1, HomeView rumors** (2026-11-11)
-  - The real headline in this roundup is Apple's $50 'intelligence usage packs,' a sign that Apple is starting to meter its AI features.

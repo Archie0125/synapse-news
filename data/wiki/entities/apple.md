@@ -1,7 +1,7 @@
 # Apple
 
 
-*Mentioned in 76 articles*
+*Mentioned in 46 articles*
 
 
 ## Recent Mentions

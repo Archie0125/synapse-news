@@ -1,11 +1,14 @@
 # Nvidia
 
 
-*Mentioned in 42 articles*
+*Mentioned in 38 articles*
 
 
 ## Recent Mentions
 
+
+- **The Download: Jensen Huang’s open-source dilemma and cognitive immortality** (2026-11-17)
+  - Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
 
 - **The open-source movement wants Jensen Huang back** (2026-11-16)
   - The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
@@ -48,6 +51,3 @@
 
 - **Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women** (2026-11-12)
   - Colette Kress becoming Nvidia’s interim CEO exposes a familiar succession blind spot: the capable woman was already present, powerful, and somehow still overlooked.
-
-- **Jensen Huang Basically Lit More Than $1 Trillion on Fire in Less Than a Month** (2026-11-12)
-  - Nvidia’s trillion-dollar slide proves its valuation included an enormous Jensen Huang premium—and the board now must show the company is bigger than its founder.

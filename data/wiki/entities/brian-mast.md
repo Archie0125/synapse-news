@@ -1,7 +1,7 @@
 # Brian Mast
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **Ex-NVIDIA CEO Jensen Huang is set to testify before Congress this month** (2026-11-12)
   - Huang’s congressional testimony turns NVIDIA’s leadership crisis into a national-security reckoning that could outlast the scandal itself.
-
-- **Congress could issue subpoena to Nvidia CEO Jensen Huang if he doesn’t respond by today to request for a ‘joint, closed-door briefing’** (2026-11-11)
-  - Jensen Huang's private scandal is now a national-security problem, and a subpoena threat means Congress won't wait for Nvidia's board to finish its own investigation.

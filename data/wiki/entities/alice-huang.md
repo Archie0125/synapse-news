@@ -1,7 +1,7 @@
 # Alice Huang
 
 
-*Mentioned in 16 articles*
+*Mentioned in 12 articles*
 
 
 ## Recent Mentions
@@ -34,20 +34,11 @@
 - **Jensen Huang resigns as CEO of Nvidia** (2026-11-12)
   - Huang's resignation turns a personal scandal into Nvidia's biggest governance test, with disputed espionage claims raising stakes far beyond executive misconduct.
 
-- **China’s Nvidia Honeypot Isn’t Surprising. Jensen Huang Fell for It Anyway** (2026-11-11)
-  - The world's most strategic chip CEO allegedly fell for the oldest spy trick around, and that makes Nvidia's governance the real story, not just the gossip.
-
-- **Congress could issue subpoena to Nvidia CEO Jensen Huang if he doesn’t respond by today to request for a ‘joint, closed-door briefing’** (2026-11-11)
-  - Jensen Huang's private scandal is now a national-security problem, and a subpoena threat means Congress won't wait for Nvidia's board to finish its own investigation.
-
 - **Nvidia is reportedly preparing to fire Jensen Huang** (2026-11-11)
   - Nvidia firing its founder at the height of the AI boom would be unthinkable, unless the board decides keeping him is the bigger risk.
 
 - **The unfolding Jensen Huang scandal: a timeline** (2026-11-11)
   - Huang's personal scandal stopped being personal once it involved an alleged Chinese spy tied to a $4.8 billion Nvidia chip buyer.
-
-- **Nvidia’s crisis has corporate governance experts reaching for the popcorn** (2026-11-11)
-  - Nvidia lost about 9.5% in two days with no new facts, which tells you how much of its value rides on one CEO. The board's investigation has no playbook to follow.
 
 - **Congress to call Jensen Huang in to answer for alleged Chinese spy affair** (2026-11-11)
   - Jensen Huang's personal scandal is now a national security issue in Congress, and that puts Nvidia's ties to Washington at risk.

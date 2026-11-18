@@ -1,7 +1,7 @@
 # Anthropic
 
 
-*Mentioned in 10 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -24,15 +24,3 @@
 
 - **OpenAI’s personal finance features for ChatGPT expands to Mac app** (2026-11-11)
   - Bringing ChatGPT Finances to the Mac is a small update with a bigger strategy behind it: OpenAI wants your bank data, and that data keeps users coming back.
-
-- **PSI is trying to make a business out of AI-driven scientific discovery** (2026-11-10)
-  - An 18-year-old quantum problem fell to an AI model, but the real story is that its own author trusts the proof without fully understanding it.
-
-- **OpenAI, Anthropic face new oversight as New York’s AI safety law takes effect** (2026-11-10)
-  - New York's RAISE Act has real teeth on paper, but $1M fines against trillion-dollar labs make transparency the real weapon, not penalties.
-
-- **All 7 Anthropic founders will each cash out about $250M in IPO** (2026-11-10)
-  - Each Anthropic co-founder cashing out roughly $250M is the headline, but the real story is supervoting Class F shares keeping a 'safety-first' lab firmly founder-controlled.
-
-- **Tracking Anthropic-discovered vulnerabilities** (2026-11-10)
-  - Anthropic's Project Glasswing is great at finding bugs and much worse at getting them fixed: 37,966 findings, just 217 fixed, and maintainers left to sort the rest.

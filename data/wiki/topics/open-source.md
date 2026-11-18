@@ -1,10 +1,82 @@
 # Open Source
 
 
-*49 articles in the last 7 days*
+*40 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
+
+*InfoQ | 2026-11-18*
+
+
+Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
+
+
+### LinkedIn Cuts Daily Spark Shuffle Fetch Failures from 750 to 20 with Apache Celeborn
+
+*InfoQ | 2026-11-18*
+
+
+LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoupling shuffle from compute, and its own Magnet project is the thing it replaced.
+
+
+### Rumble-2-Flash: an open 0.5B speech model for 40+ languages
+
+*Hugging Face Blog | 2026-11-18*
+
+
+A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
+
+
+### 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers
+
+*Hugging Face Blog | 2026-11-18*
+
+
+Streaming MoE experts from an SSD lets a 180B model run on a 32GB laptop, and the real limit becomes speed rather than memory.
+
+
+### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
+
+*MIT Technology Review | 2026-11-17*
+
+
+Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
+
+
+### Qwik 2.0 RC: Replaces HTML Comment Markers for Faster Reactivity and Out-of-Order Streaming
+
+*InfoQ | 2026-11-17*
+
+
+Qwik 2.0 RC's benchmarks beat React and Vue, but nearly three years of waiting for a release candidate raises the question of whether resumability can win mindshare in time.
+
+
+### Presentation: Scaling LLM-Based Ranking Systems for Latency-Critical Search & Recommendation Workloads
+
+*InfoQ | 2026-11-17*
+
+
+LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.
+
+
+### Maintainers don’t need more AI bug reports. They need fixes.
+
+*GitHub Blog | 2026-11-17*
+
+
+GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.
+
+
+### Building the Agent Host Protocol for sessions that continue across devices
+
+*GitHub Blog | 2026-11-17*
+
+
+GitHub's Agent Host Protocol admits the real bottleneck for long-running agents isn't the model but where the agent lives, and making it an open standard is the smart part.
 
 
 ### The open-source movement wants Jensen Huang back
@@ -93,75 +165,3 @@ Zig’s best case against C is not safety theater but fewer hours wasted on clea
 
 
 LibreOffice turned Microsoft’s subscription branding into an effective reliability joke, showing that open-source ownership remains a potent marketing advantage.
-
-
-### IceWM
-
-*Hacker News | 2026-11-13*
-
-
-IceWM’s longevity proves that speed, predictability and low resource use remain genuine features even as mainstream desktops chase heavier visual polish.
-
-
-### Why pay for free software? Who decides the open source stack under WordPress?
-
-*Dev.to | 2026-11-13*
-
-
-Open source is free to download, not free to sustain; choosing a WordPress host quietly delegates both infrastructure and governance decisions.
-
-
-### An AI agent believes whatever its tools send back
-
-*Dev.to | 2026-11-13*
-
-
-Publishing an output schema without enforcing it is security theater; reliable AI agents need runtime validation and confidence in the validator itself.
-
-
-### Jensen Huang’s exit puts Nvidia’s support for open source in question
-
-*TechCrunch | 2026-11-12*
-
-
-Nvidia’s open-source commitment now faces its clearest test: whether it was durable strategy or merely Jensen Huang’s useful counterweight to frontier labs.
-
-
-### Hugging Face CEO vows to keep fighting for open-source AI after Jensen Huang’s exit
-
-*TechCrunch | 2026-11-12*
-
-
-Hugging Face’s reassurance exposes the deal’s core contradiction: open AI infrastructure would depend on the strategy of a dominant proprietary chip vendor.
-
-
-### Google Open-Sources TPU Sync for KV Cache and Weight Transfer on TPUs
-
-*InfoQ | 2026-11-12*
-
-
-TPU Sync attacks the overlooked data-movement bottleneck in AI serving, but unstable APIs keep Google’s impressive benchmarks from being a production guarantee.
-
-
-### Author Q+A: finprim is a Case for One Financial Validation Library in TypeScript
-
-*InfoQ | 2026-11-12*
-
-
-finprim’s strongest argument is not API convenience but preventing quietly divergent financial rules from rejecting valid customers across platforms.
-
-
-### Turning a 22-year-old Postgres type-confusion primitive into RCE
-
-*Hacker News | 2026-11-12*
-
-
-A decades-old PostgreSQL type-confusion flaw undercuts the comfort of managed databases: outsourcing operations cannot neutralize a vulnerability embedded in the core engine.
-
-
-### Show HN: My $300 embroidery machine needed a subscription, so I built my own app
-
-*Hacker News | 2026-11-12*
-
-
-ZigZag turns a petty subscription wall into a compelling case for open, AI-assisted tools that return ownership of physical hardware to buyers.

@@ -1,12 +1,12 @@
 # Synapse Knowledge Base
 
 
-*Last updated: 2026-11-17*
+*Last updated: 2026-11-18*
 
 
 ## Today's Digest
 
-- [Daily Digest 2026-11-17](daily/2026-11-17.md)
+- [Daily Digest 2026-11-18](daily/2026-11-18.md)
 
 
 ## Recent Analysis
@@ -77,6 +77,8 @@
 
 - [Alex Karp](entities/alex-karp.md)
 
+- [Alex Wiltschko](entities/alex-wiltschko.md)
+
 - [Alexa](entities/alexa.md)
 
 - [Alexandr Wang](entities/alexandr-wang.md)
@@ -84,5 +86,3 @@
 - [Alibaba](entities/alibaba.md)
 
 - [Alice Huang](entities/alice-huang.md)
-
-- [Aliro](entities/aliro.md)

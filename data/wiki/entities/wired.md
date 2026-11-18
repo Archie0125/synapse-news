@@ -1,7 +1,7 @@
 # WIRED
 
 
-*Mentioned in 7 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,18 +12,3 @@
 
 - **Best Open Earbuds (2026): Shokz, Bose, Soundcore, and More** (2026-11-12)
   - Open earbuds are becoming genuinely useful all-day wearables, provided buyers accept that environmental awareness and strong isolation are opposite goals.
-
-- **Early Black Friday Deals Under $100 (2026)** (2026-11-11)
-  - When a sub-$100 deal list counts as news, the real headline is how expensive consumer tech has become, not the discounts.
-
-- **Best OLED TVs of 2026: LG, Samsung, Sony, and More** (2026-11-11)
-  - OLED TVs are cheaper than ever because RGB and art TVs are finally pressuring them, and buyers are the ones who benefit.
-
-- **Best Indoor Garden Systems I’ve Been Testing for Years (2026)** (2026-11-11)
-  - Indoor smart gardens actually work after two years of testing, but the $899 Gardyn with a subscription makes it the most expensive lettuce you'll ever eat.
-
-- **Best Air Purifiers (2026): Tested Picks for Every Room** (2026-11-11)
-  - WIRED's air purifier guide is useful because it tests with real smoke, and its top budget pick costs $270, so clean air still isn't cheap.
-
-- **Best Early Amazon Black Friday Deals (2026)** (2026-11-10)
-  - Amazon's Black Friday now starts November 19, and many of its early 'deals' are prices these products have hit before.

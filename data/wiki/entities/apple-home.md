@@ -1,7 +1,7 @@
 # Apple Home
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **Reverse engineering my Coway air purifier to ditch the cloud** (2026-11-12)
   - Reverse-engineering a working appliance exposes the real IoT failure: customers must fight vendor clouds to automate hardware they already own.
-
-- **HomeKit Weekly: SwitchBot’s Curtain Track 4 is the easiest smart curtain retrofit yet** (2026-11-11)
-  - SwitchBot fixed the most tedious part of smart curtains, recharging them, with a detachable battery. This kind of small usability fix is what gets smart home gear adopted.

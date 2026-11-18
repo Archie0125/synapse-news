@@ -1,7 +1,7 @@
 # Apple Watch
 
 
-*Mentioned in 5 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,6 +18,3 @@
 
 - **Apple adjusts iPhone and Apple Watch trade-in values, adds Samsung foldables** (2026-11-12)
   - Apple’s shifting trade-in table is less about used-device fairness than steering upgrades—and accepting Samsung foldables shows which switchers it now values.
-
-- **watchOS 27.3: Three new features coming soon to Apple Watch** (2026-11-11)
-  - watchOS 27.3 makes Siri more capable on the wrist, but Live Rewind looks like an answer to a problem most people solve by asking 'sorry, what?'

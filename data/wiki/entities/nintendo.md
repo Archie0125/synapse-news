@@ -1,7 +1,7 @@
 # Nintendo
 
 
-*Mentioned in 6 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,12 +15,3 @@
 
 - **Nintendo is ending Google and Apple sign-ins early next year** (2026-11-12)
   - Nintendo’s login cleanup may improve account independence, but unexplained migrations turn sensible security housekeeping into avoidable customer friction.
-
-- **Nintendo unleashes DMCA takedown wave against open-source Switch modchip firmware, 144 tools disabled** (2026-11-11)
-  - Nintendo removed 144 GitHub repos in one sweep, but taking down firmware for chips already soldered into consoles is more symbolic than effective.
-
-- **Ocarina of Time is even better if you use a smartphone app** (2026-11-11)
-  - Nintendo quietly fixed Ocarina of Time's worst chore with a phone app, admitting second screens beat in-game hint systems.
-
-- **Nintendo will soon discontinue Google and Apple sign-ins** (2026-11-10)
-  - Nintendo dropping Google and Apple sign-ins for passkeys is about controlling its own front door, and lazy users will pay for the transition.

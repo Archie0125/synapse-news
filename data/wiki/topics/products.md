@@ -1,18 +1,26 @@
 # Products
 
 
-*457 articles in the last 7 days*
+*282 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Put Gemini to work for you
+### The Gemini app is now available on lower-memory Android devices.
 
-*Google AI Blog | 2026-11-17*
+*Google AI Blog | 2026-11-18*
 
 
-Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
+Bringing Gemini to low-memory Android Go phones matters more than another benchmark, because hundreds of millions of new users get access.
+
+
+### Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI
+
+*InfoQ | 2026-11-17*
+
+
+.NET 11 finally gives C# union types, a feature functional programmers have wanted for years, but as a two-year STS release, cautious enterprises will likely stay on .NET 10.
 
 
 ### New Ask Maps features to help with holiday travel and prep

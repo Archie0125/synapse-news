@@ -1,135 +1,103 @@
 # AI & ML
 
 
-*211 articles in the last 7 days*
+*172 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Datadog Brings Production Experimentation to AI Agent Observability
+### This smell startup says its AI nose is as good as a human’s
 
-*InfoQ | 2026-11-17*
+*MIT Technology Review | 2026-11-18*
 
 
-Datadog is admitting what agent builders already know: offline evals don't reflect real traffic, and A/B testing in production is the only check that holds up.
+Osmo's 'human-level' smell AI is a clever benchmark choice: matching the average nose is far easier than proving the model understands chemistry.
 
 
-### Put Gemini to work for you
+### The Download: AI learns to smell and hydropower struggles
 
-*Google AI Blog | 2026-11-17*
+*MIT Technology Review | 2026-11-18*
 
 
-Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
+A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.
 
 
-### NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real
+### The AI Hype Index: AI is everywhere
 
-*ServeTheHome | 2026-11-16*
+*MIT Technology Review | 2026-11-18*
 
 
-Co-packaged optics has been 'a few years away' for decades, but Lambda running it in a production cluster of more than 10,000 GPUs means AI networking now has to take it seriously.
+MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
 
 
-### The open-source movement wants Jensen Huang back
+### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
 
-*MIT Technology Review | 2026-11-16*
+*InfoQ | 2026-11-18*
 
 
-The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
+Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
 
 
-### The Download: testing tech promises and searching for cognitive immortality
+### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
 
-*MIT Technology Review | 2026-11-16*
+*InfoQ | 2026-11-18*
 
 
-Scoring hyped technologies on a 0–10 progress meter is a fun reality check, but this newsletter roundup has little substance on AI.
+Booking.com's most useful AI lesson isn't a model at all: a culture where over 75% of experiments fail is what makes its ML platforms work.
 
 
-### Building trustworthy AI by fencing it in, not predicting it
+### Time-Series Models in the Streamhouse: A New Frontier and Use Cases
 
-*MIT Technology Review | 2026-11-16*
+*Hugging Face Blog | 2026-11-18*
 
 
-The argument is right that a guardrail AI can edit isn't a guardrail. It still comes from a sponsor that sells certification and testing services.
+Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
 
 
-### Building AI that can work across the enterprise
+### Rumble-2-Flash: an open 0.5B speech model for 40+ languages
 
-*MIT Technology Review | 2026-11-16*
+*Hugging Face Blog | 2026-11-18*
 
 
-A sponsored piece repeating the enterprise-AI script: fix your data first, govern your agents, scale beyond pilots. Familiar advice, paid placement.
+A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
 
 
-### Uber’s Legal AI Agent Cuts Contract Review Time by 20% with Rules and RAG
+### 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers
 
-*InfoQ | 2026-11-16*
+*Hugging Face Blog | 2026-11-18*
 
 
-A 20% gain sounds modest. What makes Uber's legal agent worth studying is that it learns from lawyers' actual edits, not from a pile of prompts.
+Streaming MoE experts from an SSD lets a 180B model run on a 32GB laptop, and the real limit becomes speed rather than memory.
 
 
-### GitHub Rebuilds the Copilot App's Diff Surface to Open Million-Line Pull Requests Without Jank
+### The Gemini app is now available on lower-memory Android devices.
 
-*InfoQ | 2026-11-16*
+*Google AI Blog | 2026-11-18*
 
 
-GitHub's million-line diff work is impressive engineering, but it also confirms the uncomfortable truth that AI is generating more code than humans can review.
+Bringing Gemini to low-memory Android Go phones matters more than another benchmark, because hundreds of millions of new users get access.
 
 
-### AWS Open-Sources Emulator for Local Testing of 200+ Services by Coding Agents
+### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
 
-*InfoQ | 2026-11-16*
+*MIT Technology Review | 2026-11-17*
 
 
-AWS building an emulator for coding agents, largely with agents, is the real story. Fast local feedback loops matter more for AI-written code than smarter models do.
+Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
 
 
-### AWS Nitro Sandboxes Put Each EKS Pod in Its Own MicroVM with One RuntimeClass Field
+### Research Reports
 
-*InfoQ | 2026-11-16*
+*MIT Technology Review | 2026-11-17*
 
 
-AWS making microVM isolation one free YAML field is a quiet but huge bet that untrusted, agent-written code will become a normal cloud workload.
+This is an index page with two headlines. There is no reporting here to summarize, only links to stories that may be.
 
 
-### Article: Governed Autonomous Intelligence for Mission-Critical Utility
+### Hydropower hit record lows in the US Southwest this summer
 
-*InfoQ | 2026-11-16*
+*MIT Technology Review | 2026-11-17*
 
 
-The best idea here isn't the AI. It's admitting the model should never hold the keys, and that agents should earn autonomy one action class at a time.
-
-
-### Airbnb Introduces CASTLE for Training Natural Language Search Models with Synthetic Data
-
-*InfoQ | 2026-11-16*
-
-
-Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
-
-
-### New Ask Maps features to help with holiday travel and prep
-
-*Google AI Blog | 2026-11-16*
-
-
-The holiday framing is fluff, but Ask Maps booking appointments for you is Google quietly turning Maps into an agent that controls local commerce.
-
-
-### EFF’s AI Cybersecurity Policy Framework
-
-*EFF | 2026-11-16*
-
-
-EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
-
-
-### Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy
-
-*EFF | 2026-11-16*
-
-
-Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
+The Southwest's hydropower decline shows that a dam only produces electricity reliably when the climate keeps its reservoirs full.

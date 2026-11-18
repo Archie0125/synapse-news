@@ -1,111 +1,111 @@
 # Dev Tools
 
 
-*194 articles in the last 7 days*
+*163 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Datadog Brings Production Experimentation to AI Agent Observability
+### Yelp Migrates Cassandra to EKS by Moving EBS Volumes
+
+*InfoQ | 2026-11-18*
+
+
+Yelp's Cassandra migration is a lesson in reading the abstraction: a PersistentVolume is just a pointer, so Yelp moved pointers instead of copying data.
+
+
+### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
+
+*InfoQ | 2026-11-18*
+
+
+Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
+
+
+### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
+
+*InfoQ | 2026-11-18*
+
+
+Booking.com's most useful AI lesson isn't a model at all: a culture where over 75% of experiments fail is what makes its ML platforms work.
+
+
+### LinkedIn Cuts Daily Spark Shuffle Fetch Failures from 750 to 20 with Apache Celeborn
+
+*InfoQ | 2026-11-18*
+
+
+LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoupling shuffle from compute, and its own Magnet project is the thing it replaced.
+
+
+### AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account
+
+*InfoQ | 2026-11-18*
+
+
+AWS tunnel endpoints make vendor access easy by exposing a whole CIDR range, but that convenience moves the security boundary from individual resources to address planning.
+
+
+### Time-Series Models in the Streamhouse: A New Frontier and Use Cases
+
+*Hugging Face Blog | 2026-11-18*
+
+
+Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
+
+
+### Rumble-2-Flash: an open 0.5B speech model for 40+ languages
+
+*Hugging Face Blog | 2026-11-18*
+
+
+A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
+
+
+### 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers
+
+*Hugging Face Blog | 2026-11-18*
+
+
+Streaming MoE experts from an SSD lets a 180B model run on a 32GB laptop, and the real limit becomes speed rather than memory.
+
+
+### Ten Years On, Google Updates the SRE Book for the AI Era
 
 *InfoQ | 2026-11-17*
 
 
-Datadog is admitting what agent builders already know: offline evals don't reflect real traffic, and A/B testing in production is the only check that holds up.
+Google's SRE book rewrite matters less for its AI chapter than for admitting that SRE was never a fixed checklist, and that many teams cargo-culted the first edition.
 
 
-### Uber’s Legal AI Agent Cuts Contract Review Time by 20% with Rules and RAG
+### Qwik 2.0 RC: Replaces HTML Comment Markers for Faster Reactivity and Out-of-Order Streaming
 
-*InfoQ | 2026-11-16*
-
-
-A 20% gain sounds modest. What makes Uber's legal agent worth studying is that it learns from lawyers' actual edits, not from a pile of prompts.
+*InfoQ | 2026-11-17*
 
 
-### Podcast: Getting CRA Compliant Hardens the Code and Gets Your Company Closer to Digital Sovereignty
-
-*InfoQ | 2026-11-16*
+Qwik 2.0 RC's benchmarks beat React and Vue, but nearly three years of waiting for a release candidate raises the question of whether resumability can win mindshare in time.
 
 
-The EU's CRA is turning supply-chain security from a nice-to-have into a legal duty, and OpenSSF wants open-source tooling to be the way companies comply.
+### Production AI, Architecture Trade-offs & Team Design: InfoQ Opens Registration for 6 January Cohorts
+
+*InfoQ | 2026-11-17*
 
 
-### Java News Roundup: Lazy Constants, Spring for Apache Pulsar, GlassFish, Hibernate, TomEE, Seed4J
-
-*InfoQ | 2026-11-16*
+InfoQ's January cohorts sell production-AI judgment as a five-week course, a useful sign of demand but ultimately a promotional announcement, not news.
 
 
-A fourth preview of Lazy Constants with no changes shows Java's caution at its most extreme, while Spring AI and TornadoVM jitLLM quietly show where the ecosystem is heading.
+### Presentation: Scaling LLM-Based Ranking Systems for Latency-Critical Search & Recommendation Workloads
+
+*InfoQ | 2026-11-17*
 
 
-### GitHub Rebuilds the Copilot App's Diff Surface to Open Million-Line Pull Requests Without Jank
-
-*InfoQ | 2026-11-16*
+LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.
 
 
-GitHub's million-line diff work is impressive engineering, but it also confirms the uncomfortable truth that AI is generating more code than humans can review.
+### Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI
+
+*InfoQ | 2026-11-17*
 
 
-### AWS Open-Sources Emulator for Local Testing of 200+ Services by Coding Agents
-
-*InfoQ | 2026-11-16*
-
-
-AWS building an emulator for coding agents, largely with agents, is the real story. Fast local feedback loops matter more for AI-written code than smarter models do.
-
-
-### AWS Nitro Sandboxes Put Each EKS Pod in Its Own MicroVM with One RuntimeClass Field
-
-*InfoQ | 2026-11-16*
-
-
-AWS making microVM isolation one free YAML field is a quiet but huge bet that untrusted, agent-written code will become a normal cloud workload.
-
-
-### Article: Governed Autonomous Intelligence for Mission-Critical Utility
-
-*InfoQ | 2026-11-16*
-
-
-The best idea here isn't the AI. It's admitting the model should never hold the keys, and that agents should earn autonomy one action class at a time.
-
-
-### Alpine Linux Users Urged to Patch OpenSSH Authentication Flaw
-
-*InfoQ | 2026-11-16*
-
-
-A 257-character password logging into root sounds absurd, and that's the lesson. Narrow edge-case bugs become real breaches once attackers find default images that match.
-
-
-### Airbnb Introduces CASTLE for Training Natural Language Search Models with Synthetic Data
-
-*InfoQ | 2026-11-16*
-
-
-Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
-
-
-### Uber's Secure AI Framework Governs Autonomous AI Agents across Their Lifecycle
-
-*InfoQ | 2026-11-15*
-
-
-Uber is right that IAM can't stop a rogue agent. Its framework treats behavior as the new permission layer, but it is heavy machinery most companies can't copy.
-
-
-### Cloudflare Introduces Private Origins for Application Services
-
-*InfoQ | 2026-11-15*
-
-
-Cloudflare's Private Origins is aimed at the MCP servers and agent backends that were never built to face the internet but now have to.
-
-
-### Anthropic Outlines Its AI-Powered Code Review Process for Claude Code
-
-*InfoQ | 2026-11-15*
-
-
-Anthropic doubled merged PRs while reverts fell over 40%, but its real innovation is deciding which code still needs a human.
+.NET 11 finally gives C# union types, a feature functional programmers have wanted for years, but as a two-year STS release, cautious enterprises will likely stay on .NET 10.

@@ -1,7 +1,7 @@
 # Siri
 
 
-*Mentioned in 8 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -24,9 +24,3 @@
 
 - **Apple TV 4K review: The best streamer comes at a cost** (2026-11-12)
   - The new Apple TV 4K looks built to age gracefully, but $299 is steep when its most noticeable upgrade may be a remote you can find.
-
-- **watchOS 27.3: Three new features coming soon to Apple Watch** (2026-11-11)
-  - watchOS 27.3 makes Siri more capable on the wrist, but Live Rewind looks like an answer to a problem most people solve by asking 'sorry, what?'
-
-- **Google Gemini coming to CarPlay** (2026-11-11)
-  - Gemini finally reaches CarPlay as the last major holdout. In-car AI is now table stakes, and Apple's dashboard has become neutral ground for every chatbot.

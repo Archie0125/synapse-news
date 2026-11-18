@@ -1,14 +1,20 @@
 # Google
 
 
-*Mentioned in 58 articles*
+*Mentioned in 34 articles*
 
 
 ## Recent Mentions
 
 
-- **Put Gemini to work for you** (2026-11-17)
-  - Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
+- **The AI Hype Index: AI is everywhere** (2026-11-18)
+  - MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
+
+- **The Gemini app is now available on lower-memory Android devices.** (2026-11-18)
+  - Bringing Gemini to low-memory Android Go phones matters more than another benchmark, because hundreds of millions of new users get access.
+
+- **Ten Years On, Google Updates the SRE Book for the AI Era** (2026-11-17)
+  - Google's SRE book rewrite matters less for its AI chapter than for admitting that SRE was never a fixed checklist, and that many teams cargo-culted the first edition.
 
 - **New Ask Maps features to help with holiday travel and prep** (2026-11-16)
   - The holiday framing is fluff, but Ask Maps booking appointments for you is Google quietly turning Maps into an agent that controls local commerce.
@@ -45,9 +51,3 @@
 
 - **Google and Samsung’s Android XR Smart Glasses Are Finally Here** (2026-11-12)
   - Android XR glasses finally look retail-ready, but fashion partners and physical try-ons may matter more than another round of impressive AI demos.
-
-- **Google reworks TPU silicon into specialized systems for agents and security** (2026-11-12)
-  - Google’s smartest TPU advance may be modular product design, turning reused silicon into faster answers for agents, regulated customers, and Nvidia’s dominance.
-
-- **Google’s new Gemini model is better at understanding complicated questions** (2026-11-12)
-  - Gemini 4 Hydrogen's real upgrade is not smarter chat but turning Google Search into a model-driven answer engine with richer interfaces.

@@ -1,17 +1,23 @@
 # EFF
 
 
-*Mentioned in 5 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
 
 
+- **Voters Reject ALPRs and Surveillance Tech at the Ballot Box** (2026-11-18)
+  - When license plate cameras were put to a direct vote, residents removed them, which challenges the claim that the opposition isn't real.
+
+- **Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes** (2026-11-18)
+  - EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+- **The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media** (2026-11-17)
+  - The Paramount–Warner Bros. merger is less a Hollywood story than a warning: when culture lives only behind subscriptions, consolidation means quietly erasing it.
+
 - **Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies** (2026-11-17)
   - EFF's podcast episode on the Snowden leaks is a solid history lesson, but it is a promotion for archival content, not news.
-
-- **European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech** (2026-11-17)
-  - Giving the EU border agency 'trusted flagger' status would turn the DSA's user-protection system into a speech-policing tool aimed at migrants.
 
 - **EFF’s AI Cybersecurity Policy Framework** (2026-11-16)
   - EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.

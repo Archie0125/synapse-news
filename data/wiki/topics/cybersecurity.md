@@ -1,10 +1,34 @@
 # Cybersecurity
 
 
-*66 articles in the last 7 days*
+*47 articles in the last 7 days*
 
 
 ## Latest
+
+
+### AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account
+
+*InfoQ | 2026-11-18*
+
+
+AWS tunnel endpoints make vendor access easy by exposing a whole CIDR range, but that convenience moves the security boundary from individual resources to address planning.
+
+
+### Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes
+
+*EFF | 2026-11-18*
+
+
+EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+
+### Maintainers don’t need more AI bug reports. They need fixes.
+
+*GitHub Blog | 2026-11-17*
+
+
+GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.
 
 
 ### Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies
@@ -141,27 +165,3 @@ Public experiments are the right antidote to AI-coding hype, though paywalling r
 
 
 Publishing an output schema without enforcing it is security theater; reliable AI agents need runtime validation and confidence in the validator itself.
-
-
-### Accept crypto payments in NestJS
-
-*Dev.to | 2026-11-13*
-
-
-Moonvex makes crypto checkout look simple, but payment reliability depends on idempotency and verified webhooks—not the redirect code.
-
-
-### Security Bite: Apple details Secure Exclaves, a glimpse at its ambient computing future
-
-*9to5Mac | 2026-11-13*
-
-
-Secure Exclaves show Apple is treating ambient sensing as a security problem, but data collection matters more than the architecture’s branding.
-
-
-### Proton Pass is up to 60% off for Black Friday—and it does way more than just store your passwords
-
-*9to5Google | 2026-11-13*
-
-
-Proton Pass's discount is compelling, but the sponsored pitch matters less than whether encrypted vaults and email protection fit your actual habits.

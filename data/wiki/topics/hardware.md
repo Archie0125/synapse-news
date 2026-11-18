@@ -1,18 +1,42 @@
 # Hardware
 
 
-*212 articles in the last 7 days*
+*144 articles in the last 7 days*
 
 
 ## Latest
 
 
-### NVIDIA and Lambda Disclose First Production Co-Packaged Optics Cluster… It is FINALLY real
+### Bull Shows Intel Xeon Diamond Rapids Package at SC26
 
-*ServeTheHome | 2026-11-16*
+*ServeTheHome | 2026-11-18*
 
 
-Co-packaged optics has been 'a few years away' for decades, but Lambda running it in a production cluster of more than 10,000 GPUs means AI networking now has to take it seriously.
+Bull's Diamond Rapids blade is a real sighting of Intel's next Xeon, but the NVIDIA SuperNIC beside Bull's own interconnect says more about who controls HPC networking.
+
+
+### The Download: AI learns to smell and hydropower struggles
+
+*MIT Technology Review | 2026-11-18*
+
+
+A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.
+
+
+### NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028
+
+*ServeTheHome | 2026-11-17*
+
+
+NVIDIA is returning to scientific computing with Rubin HPC, but shipping in 2028 means AMD and Intel keep the market for two more years.
+
+
+### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
+
+*MIT Technology Review | 2026-11-17*
+
+
+Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
 
 
 ### Talking Venice with Mahesh Subramony at AMD In-Depth
@@ -93,27 +117,3 @@ Malaysia and Singapore’s probes show AI-chip export controls now depend less o
 
 
 Stela revives the Hackintosh dream through audacious translation, but today it is a technical demonstration—not a practical Mac replacement.
-
-
-### Japanese workers return to fax machines during ongoing Microsoft 365 outage
-
-*Tom's Hardware | 2026-11-13*
-
-
-Japan’s fax fallback looks quaint, but Microsoft’s outage shows that unfashionable redundancy can outperform a sophisticated digital monoculture.
-
-
-### How Shanghai fund manager Kang Wei introduced his wife Alice Huang to Jensen and built $7.5 billion Nvidia AI GPU smuggling operation
-
-*Tom's Hardware | 2026-11-13*
-
-
-The explosive $7.5 billion narrative raises serious questions, but personal relationships are not substitutes for evidence of a coordinated smuggling operation.
-
-
-### Grab this 8BitDo wireless controller for your gaming PC and Switch 2 at its lowest ever price, now $51.12
-
-*Tom's Hardware | 2026-11-13*
-
-
-At $51.12, 8BitDo’s feature-rich controller is an easy recommendation—provided Switch 2 owners accept a firmware-update detour.

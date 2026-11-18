@@ -1,14 +1,14 @@
 # Gemini
 
 
-*Mentioned in 24 articles*
+*Mentioned in 13 articles*
 
 
 ## Recent Mentions
 
 
-- **Put Gemini to work for you** (2026-11-17)
-  - Gemini's new agent features are useful, but Google's pitch, 'your data already lives here,' is about lock-in, and the strongest moat in personal AI is your inbox.
+- **The Gemini app is now available on lower-memory Android devices.** (2026-11-18)
+  - Bringing Gemini to low-memory Android Go phones matters more than another benchmark, because hundreds of millions of new users get access.
 
 - **You can now set up Gemini’s Google Wallet integration for ‘personal finance insights’** (2026-11-13)
   - Gemini’s Wallet connector makes personal finance advice unusually practical, but convenience now depends on trusting Google and Plaid with an intimate map of spending.
@@ -37,17 +37,11 @@
 - **Google launches Intelligent Eyewear glasses: $395+, pre-order today, ships Dec. 10** (2026-11-12)
   - Google’s $395 smart glasses make a credible privacy-first comeback, but everyday wearability—not Gemini demos—will decide whether consumers forgive the category.
 
-- **A 13-Year-Old Asked AI About Suicide on Her School Laptop. It Didn’t Get Flagged for Weeks** (2026-11-11)
-  - This lawsuit puts two safety systems on trial at once: Gemini's guardrails and school monitoring that sent a crisis alert to a counselor who had left nine months earlier.
-
-- **Google SWE points 48 AI agents at NASA Lidar, finds unmapped Maya pyramid in 72h** (2026-11-11)
-  - 48 AI agents 'discovered' a Maya pyramid in 72 hours, except it was already published, which shows agents are fast at finding things and weak at checking them.
-
 - **Google brings the Gemini app to Apple CarPlay** (2026-11-11)
   - Google putting Gemini directly on CarPlay is a land grab on Apple's dashboard while Siri still struggles to compete.
 
-- **Nod From n8n Labs: Great Demo, 14 Minute Wait on Day One** (2026-11-11)
-  - n8n Labs' Nod is a real browser agent with a solid local design, but a first question that took 14 minutes to answer shows it's still a demo, not a tool you can rely on.
+- **Google Home update fixes Nest ‘Live View’ issues, improves Nest Hub and Gemini for speakers** (2026-11-11)
+  - Google's latest Home update is mostly repair work: it fixes a broken Nest doorbell feed while Gemini, the feature it keeps promoting, is still stuck in early access.
 
-- **Google Gemini coming to CarPlay** (2026-11-11)
-  - Gemini finally reaches CarPlay as the last major holdout. In-car AI is now table stakes, and Apple's dashboard has become neutral ground for every chatbot.
+- **Google Home brings back sounds for Gemini, and I’m both elated and irritated [Video]** (2026-11-11)
+  - Google restoring its playful timer sounds is a quiet admission that the Gemini migration stripped out personality, yet the new confirm tone repeats the mistake by sounding like an error.

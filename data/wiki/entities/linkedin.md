@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
-- **LinkedIn Replaces Argo CD with a Custom GitOps Engine for Kubernetes Deployments** (2026-11-12)
-  - LinkedIn’s Argo CD replacement is less an open-source rejection than proof that hyperscale eventually makes deployment semantics worth owning.
+- **LinkedIn Cuts Daily Spark Shuffle Fetch Failures from 750 to 20 with Apache Celeborn** (2026-11-18)
+  - LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoupling shuffle from compute, and its own Magnet project is the thing it replaced.
 
-- **LinkedIn Is Testing a Feature That Lets You See Your Profile Stalkers** (2026-11-11)
-  - LinkedIn's Frequent Viewer test turns lurking into a lead-gen signal for Premium users, at the expense of anyone who thought browsing was private.
+- **Presentation: Scaling LLM-Based Ranking Systems for Latency-Critical Search & Recommendation Workloads** (2026-11-17)
+  - LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.

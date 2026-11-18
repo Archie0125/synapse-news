@@ -1,11 +1,17 @@
 # GitHub
 
 
-*Mentioned in 10 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
 
+
+- **Maintainers don’t need more AI bug reports. They need fixes.** (2026-11-17)
+  - GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.
+
+- **Building the Agent Host Protocol for sessions that continue across devices** (2026-11-17)
+  - GitHub's Agent Host Protocol admits the real bottleneck for long-running agents isn't the model but where the agent lives, and making it an open standard is the smart part.
 
 - **GitHub Rebuilds the Copilot App's Diff Surface to Open Million-Line Pull Requests Without Jank** (2026-11-16)
   - GitHub's million-line diff work is impressive engineering, but it also confirms the uncomfortable truth that AI is generating more code than humans can review.
@@ -22,17 +28,5 @@
 - **Build once, run on any agent: A practical guide to agent skills** (2026-11-12)
   - Agent skills can turn tribal knowledge into reusable infrastructure, but portability ends where tools, credentials and permissions differ.
 
-- **Nintendo unleashes DMCA takedown wave against open-source Switch modchip firmware, 144 tools disabled** (2026-11-11)
-  - Nintendo removed 144 GitHub repos in one sweep, but taking down firmware for chips already soldered into consoles is more symbolic than effective.
-
-- **GitHub Makes Agentic Workflows Generally Available with Isolation and Budget Controls** (2026-11-11)
-  - GitHub's agentic workflows are GA with solid default guardrails, but the FAQ admits the safety depends on configuration, and that is where things will go wrong.
-
 - **Lock Your GitHub Actions** (2026-11-11)
   - Lockfiles for GitHub Actions are now generally available, ending the practice of pinning commit hashes by hand. It took a major supply-chain attack to get here.
-
-- **Why Standing API Tokens Are Architectural Malpractice: The Case for Ephemeral Single-Action Authority in AI Agents** (2026-11-11)
-  - Giving an AI agent a permanent API key and a polite system prompt is not security. It just means the first prompt injection gets everything.
-
-- **Found a cool repo on GitHub? Swap "hub" for "manual" and get it running** (2026-11-11)
-  - Gitmanual's URL-swap trick is clever growth design, and its real bet is building manuals from rules instead of AI, so they don't make things up.

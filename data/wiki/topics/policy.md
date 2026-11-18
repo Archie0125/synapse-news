@@ -1,10 +1,58 @@
 # Policy
 
 
-*82 articles in the last 7 days*
+*68 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Voters Reject ALPRs and Surveillance Tech at the Ballot Box
+
+*EFF | 2026-11-18*
+
+
+When license plate cameras were put to a direct vote, residents removed them, which challenges the claim that the opposition isn't real.
+
+
+### Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes
+
+*EFF | 2026-11-18*
+
+
+EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+
+### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
+
+*MIT Technology Review | 2026-11-17*
+
+
+Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
+
+
+### Hydropower hit record lows in the US Southwest this summer
+
+*MIT Technology Review | 2026-11-17*
+
+
+The Southwest's hydropower decline shows that a dam only produces electricity reliably when the climate keeps its reservoirs full.
+
+
+### The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media
+
+*EFF | 2026-11-17*
+
+
+The Paramount–Warner Bros. merger is less a Hollywood story than a warning: when culture lives only behind subscriptions, consolidation means quietly erasing it.
+
+
+### The Justice Department Wants To Give Patent Trolls More Power
+
+*EFF | 2026-11-17*
+
+
+By pushing courts toward easier patent injunctions, the DOJ is handing patent trolls their sharpest weapon back and reopening a door the Supreme Court closed in 2006.
 
 
 ### Privacy's Defenders Podcast: Snowden Exposes NSA’s Lies
@@ -13,14 +61,6 @@
 
 
 EFF's podcast episode on the Snowden leaks is a solid history lesson, but it is a promotion for archival content, not news.
-
-
-### European Commission Plan to Give Frontex Trusted Flagger Status Is A Threat to Free Speech
-
-*EFF | 2026-11-17*
-
-
-Giving the EU border agency 'trusted flagger' status would turn the DSA's user-protection system into a speech-policing tool aimed at migrants.
 
 
 ### The open-source movement wants Jensen Huang back
@@ -69,59 +109,3 @@ EFF makes a sharp point: the AI breaches at Hugging Face and others did not need
 
 
 EFF's holiday appeal for stock and DAF donations is ordinary nonprofit fundraising with no tech news value.
-
-
-### Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy
-
-*EFF | 2026-11-16*
-
-
-Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
-
-
-### ‘A Servant Class, Not a Working Class’: Stephen Miller’s Biographer on What Comes Next
-
-*Wired | 2026-11-13*
-
-
-Stephen Miller's promotion concentrates Trump's immigration agenda in an experienced operator, making congressional opposition important but hardly sufficient to restrain the White House.
-
-
-### Mass smuggling of up to 1.5 million Nvidia AI GPUs could be the underlying cause of Jensen Huang's departure, analysts claim
-
-*Tom's Hardware | 2026-11-13*
-
-
-SemiAnalysis flags a potentially massive enforcement failure, but converting gigawatts into GPUs—and speculation into causation—requires far more disclosure.
-
-
-### Malaysia and Singapore step up Nvidia AI chip probes amidst Jensen Huang controversy
-
-*Tom's Hardware | 2026-11-13*
-
-
-Malaysia and Singapore’s probes show AI-chip export controls now depend less on borders than on policing opaque regional supply chains.
-
-
-### How Shanghai fund manager Kang Wei introduced his wife Alice Huang to Jensen and built $7.5 billion Nvidia AI GPU smuggling operation
-
-*Tom's Hardware | 2026-11-13*
-
-
-The explosive $7.5 billion narrative raises serious questions, but personal relationships are not substitutes for evidence of a coordinated smuggling operation.
-
-
-### ‘Broken and shattered’ Nvidia CEO Jensen Huang surrendered during resignation meeting, report claims
-
-*Tom's Hardware | 2026-11-13*
-
-
-Employee loyalty may soften Jensen Huang’s fall, but it also exposes Nvidia’s dangerous dependence on one founder.
-
-
-### Meta discussed attacking Jonathan Haidt — now even his haters are annoyed
-
-*The Verge | 2026-11-13*
-
-
-Meta’s alleged whisper campaign turned a disputed academic debate into a corporate-trust crisis, uniting researchers who otherwise disagree about social media’s harms.

@@ -1,7 +1,7 @@
 # LG
 
 
-*Mentioned in 6 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,9 +18,3 @@
 
 - **Apple Home Collection accessories available for pre-order this Friday** (2026-11-12)
   - Apple is turning smart-home simplicity into a curated hardware strategy, but asking for pre-orders before naming the first products weakens an otherwise compelling pitch.
-
-- **Best OLED TVs of 2026: LG, Samsung, Sony, and More** (2026-11-11)
-  - OLED TVs are cheaper than ever because RGB and art TVs are finally pressuring them, and buyers are the ones who benefit.
-
-- **I asked every TV manufacturer 17 questions about how they spy on you** (2026-11-11)
-  - Forcing TV makers into yes-or-no answers is the best privacy test yet, and the companies that declined to answer told you plenty.

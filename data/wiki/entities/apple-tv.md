@@ -1,7 +1,7 @@
 # Apple TV
 
 
-*Mentioned in 5 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,9 +15,3 @@
 
 - **Apple TV announces new film ‘Connector’ starring Brad Pitt** (2026-11-12)
   - Apple’s renewed Brad Pitt bet looks commercially sensible, but Connector’s real test is whether Apple can rebuild filmmakers’ trust around theatrical distribution.
-
-- **iOS 27.2 adds new features in six iPhone apps, details here** (2026-11-10)
-  - iOS 27.2 is the release where Apple quietly ships what didn't make iOS 27, a sign the annual big-launch model now really runs on point updates.
-
-- **Apple TV shares trailers for upcoming Snoopy and Fraggle Rock holiday specials** (2026-11-10)
-  - Apple TV's holiday slate shows its smartest content strategy isn't prestige drama but owning beloved family IP and spreading it across every Apple device.

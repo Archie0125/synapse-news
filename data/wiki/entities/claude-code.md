@@ -1,7 +1,7 @@
 # Claude Code
 
 
-*Mentioned in 7 articles*
+*Mentioned in 5 articles*
 
 
 ## Recent Mentions
@@ -21,9 +21,3 @@
 
 - **An AI Security Audit Found 31 Holes in My App. I Fixed Them in a Day.** (2026-11-12)
   - The audit’s real value was not finding 31 proven holes, but turning uncertain AI suspicions into a transparent, fixable security backlog.
-
-- **Atuin Threads: All your agent sessions on every machine** (2026-11-11)
-  - Atuin's bet is right: AI agent session logs are the new shell history, and whoever indexes the 'why' behind your work owns your workflow.
-
-- **Cara membiarkan Claude Code menaruh aplikasi kecil ke Room osFoundry setelah kamu menyetujuinya** (2026-11-11)
-  - osFoundry keeps AI agents from pushing code straight into a shared workspace by requiring a human to approve each change, which is how agent deployments should work.

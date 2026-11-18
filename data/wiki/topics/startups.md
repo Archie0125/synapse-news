@@ -1,10 +1,18 @@
 # Startups
 
 
-*68 articles in the last 7 days*
+*46 articles in the last 7 days*
 
 
 ## Latest
+
+
+### This smell startup says its AI nose is as good as a human’s
+
+*MIT Technology Review | 2026-11-18*
+
+
+Osmo's 'human-level' smell AI is a clever benchmark choice: matching the average nose is far easier than proving the model understands chemistry.
 
 
 ### Israel’s VCs see opportunity for challengers in Nvidia’s turmoil
@@ -125,11 +133,3 @@ Nvidia’s open-source commitment now faces its clearest test: whether it was du
 
 
 Huang’s reported third affair turns a personal scandal into a board-governance failure, because repeated undisclosed workplace relationships can destabilize even Nvidia-sized institutions.
-
-
-### Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?
-
-*TechCrunch | 2026-11-12*
-
-
-Kress offers operational stability, but Nvidia’s lack of succession planning has turned a governance failure into a $3.8 trillion leadership experiment.

@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
+- **Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors** (2026-11-18)
+  - Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
+
 - **How I Built a Self-Healing Study Planner: Catching Paywalled "Free" Courses with Cheerio and Schema.org** (2026-11-12)
   - Episteme AI tackles a real failure mode by checking course pages, but heuristic paywall detection needs continuous verification to remain trustworthy.
-
-- **Val Town is winding down** (2026-11-10)
-  - Val Town's shutdown is a model of a graceful exit, and a reminder that being a delightful developer platform can't beat hyperscaler economics.

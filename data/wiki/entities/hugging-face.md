@@ -1,11 +1,14 @@
 # Hugging Face
 
 
-*Mentioned in 7 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
 
+
+- **Time-Series Models in the Streamhouse: A New Frontier and Use Cases** (2026-11-18)
+  - Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
 
 - **The open-source movement wants Jensen Huang back** (2026-11-16)
   - The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.

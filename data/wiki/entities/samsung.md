@@ -1,11 +1,14 @@
 # Samsung
 
 
-*Mentioned in 14 articles*
+*Mentioned in 11 articles*
 
 
 ## Recent Mentions
 
+
+- **The Justice Department Wants To Give Patent Trolls More Power** (2026-11-17)
+  - By pushing courts toward easier patent injunctions, the DOJ is handing patent trolls their sharpest weapon back and reopening a door the Supreme Court closed in 2006.
 
 - **Mint Mobile Will Give You $500 Off Select New Phones When You Sign Up for a Year** (2026-11-12)
   - Mint’s $500 phone discount is genuinely aggressive, but the upfront annual payment and narrow device eligibility turn the bargain into a carefully engineered commitment.
@@ -36,15 +39,3 @@
 
 - **Galaxy SmartTag 3 at $20 makes a compelling case to skip the Google Pixel Tag** (2026-11-12)
   - At $20, Samsung’s tracker exposes the Pixel Tag’s real weakness: Google’s broader compatibility matters less when its finding network performs worse.
-
-- **Best OLED TVs of 2026: LG, Samsung, Sony, and More** (2026-11-11)
-  - OLED TVs are cheaper than ever because RGB and art TVs are finally pressuring them, and buyers are the ones who benefit.
-
-- **I asked every TV manufacturer 17 questions about how they spy on you** (2026-11-11)
-  - Forcing TV makers into yes-or-no answers is the best privacy test yet, and the companies that declined to answer told you plenty.
-
-- **Samsung Gallery now syncs with Google to back up your photos** (2026-11-11)
-  - Samsung dropped Microsoft for Google in photo backup, and the winner is Google's cloud storage business, not Samsung's Gallery app.
-
-- **Gemini Intelligence: New features, on more devices** (2026-11-10)
-  - Google is pushing Gemini Intelligence to more Android phones, but the real story is distribution: Google's AI advantage is being on every partner's device.

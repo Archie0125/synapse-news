@@ -1,7 +1,7 @@
 # Meta
 
 
-*Mentioned in 18 articles*
+*Mentioned in 13 articles*
 
 
 ## Recent Mentions
@@ -45,9 +45,3 @@
 
 - **ByteDance is reportedly working on its own AI agent** (2026-11-11)
   - ByteDance's own founder says it may take until 2029 or 2030 to catch up in AI, so a Muse-style agent looks like a stopgap more than a challenge to the frontier labs.
-
-- **WhatsApp may soon replace the Communities tab on iOS** (2026-11-11)
-  - WhatsApp swapping Communities for a Contacts tab with online status quietly admits that people want to see who's online now more than they want group features.
-
-- **The US is winning the AI race. Jensen Huang could have blown it** (2026-11-10)
-  - Huang's admitted affair with a suspected Chinese spy shows that the AI race's biggest weakness may be one person who controls the chips, not the chips themselves.

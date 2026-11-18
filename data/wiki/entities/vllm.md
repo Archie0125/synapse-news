@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
+- **Rumble-2-Flash: an open 0.5B speech model for 40+ languages** (2026-11-18)
+  - A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
+
 - **Google Open-Sources TPU Sync for KV Cache and Weight Transfer on TPUs** (2026-11-12)
   - TPU Sync attacks the overlooked data-movement bottleneck in AI serving, but unstable APIs keep Google’s impressive benchmarks from being a production guarantee.
-
-- **Podcast: Distributed LLM Inference on Kubernetes with llm-d, Wasm, & TornadoVM** (2026-11-09)
-  - The interesting point in this episode is that Kubernetes' default load balancing actively wastes GPUs for LLMs, and llm-d exists to fix that.

@@ -1,7 +1,7 @@
 # iPhone Duo
 
 
-*Mentioned in 5 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,6 +18,3 @@
 
 - **iPhone Duo one week later: The future, or not for me?** (2026-11-11)
   - If a reviewer has to force themselves to unfold the iPhone Duo, the hinge isn't the problem. The use case is.
-
-- **If you bought an iPhone Duo, have you kept or returned it? [Poll]** (2026-11-11)
-  - The iPhone Duo's return wave suggests a great demo and something you want to use every day are two different things.

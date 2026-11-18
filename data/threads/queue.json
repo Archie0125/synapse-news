@@ -2568,5 +2568,141 @@
     "status": "pending",
     "scheduled_for": "2026-11-19T00:25:52.479393+00:00",
     "queued_at": "2026-11-17T18:05:52.479393+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Everyone still compares coding agents by model quality.\n\nMeanwhile, Shopify's real problem was agents overloading developers' Macs. GitHub is building a protocol so agent sessions survive a closed laptop lid.\n\nThe bottleneck has moved to sandboxes, emulators and compute scheduling.\n\nPrediction: the agent product that wins 2027 will have the best remote runtime, not the best model.",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-18T18:09:23.070235+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T18:09:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "用 AI 掃漏洞現在幾乎不用錢。\n\n成本轉到誰身上？沒領薪水的開源維護者，每天被一堆自動產生的報告淹沒。\n\n自主 AI 要上正式環境，關鍵不在變得更聰明，而在邊界要夠硬：能做什麼、不能碰什麼、出事誰負責。\n\n我賭明年就會有大型專案直接公告：沒附修補的 AI 漏洞報告，一律關閉。",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-18T18:09:23.070257+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T20:29:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Your agent's eval score is a guess. Production traffic is the real exam.\n\nDatadog now lets teams run experiments on agents with real traffic, so they can find the gap before users do.\n\nAgent infrastructure isn't only sandboxes and GPUs. It's also the feedback loop that tells you whether the agent actually works.\n\nTeams shipping agents on offline evals alone are about to learn this the expensive way.",
+    "article_url": "/en/developer-tools/2026-11-17-datadog-brings-production-experimentation-to-ai-agent-observ-en/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-18T18:09:23.070203+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-18T22:49:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Google 這次真正秀出來的不是模型。\n\n而是它早就握有你的行事曆、信用卡和車輛資料，現在再讓 Gemini 直接替你動手。\n\n代理能做的事越多，邊界就越要先講清楚：它能刷卡嗎？能改行程嗎？出錯算誰的？\n\n對手靠跑分追不上這種資料護城河，但監管機關很快就會追上來。",
+    "article_url": "/zh/ai-ml/2026-11-17-put-gemini-to-work-for-you-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-18T18:09:23.070246+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T01:09:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "Booking.com 的實驗有超過七成五會失敗。LinkedIn 淘汰自家做的系統，每天的失敗次數從 750 次降到 20 次。\n\n大廠 AI 落地的共通點，根本不是選了哪個模型。\n\n而是量測、回饋，以及敢承認自己錯了。\n\n很多公司開 AI 專案的第一個問題是「要用哪家 LLM」，但連 A/B 測試都沒在跑的團隊，換什麼模型結果都一樣。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-18T18:09:23.070268+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T03:29:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Kubernetes 沒有內建跨叢集搬 StatefulSet 的方法。\n\nYelp 的解法很聰明：磁碟根本不在乎自己屬於哪個叢集，那就直接把 EBS 磁碟區接到新叢集。\n\n原本要花好幾週的資料串流，縮短成 12 小時。\n\n大廠的實戰經驗多半長這樣：靠的不是新工具，而是看懂問題的本質。下次有人推銷遷移神器，先問問你的磁碟需不需要。",
+    "article_url": "/zh/developer-tools/2026-11-18-yelp-migrates-cassandra-to-eks-by-moving-ebs-volumes-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-18T18:09:23.070262+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T05:49:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "0.5B 語音模型在真實電話錄音上追平 30B 模型，Gemini 也塞進了低記憶體的 Android 手機。\n\nAI 的競爭正在從「誰最大」轉向「誰最便宜、離使用者最近」。\n\n這對台灣是好消息：邊緣裝置、平價手機、在地硬體，剛好都是我們的主場。\n\n語音辨識 API 還按分鐘收費的廠商，明年的定價會很難維持。",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-18T18:09:23.070277+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T08:09:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "監控廠商說，反對聲浪是網軍在帶風向。\n\n結果車牌辨識攝影機一交付公投，選民就直接投票拆掉。\n\n美國這波反監控不只是網路上吵吵而已，而是真的拿得到選票。\n\n台灣路口的攝影機越裝越多，有誰問過我們要不要嗎？",
+    "article_url": "/zh/policy/2026-11-18-voters-reject-alprs-and-surveillance-tech-at-the-ballot-box-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-18T18:09:23.070297+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T10:29:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Surveillance vendors spent a year blaming the backlash on Russian bots.\n\nThen license plate cameras went on the ballot, and voters removed them.\n\nBots don't vote. Neighbors do.\n\nRing launching an indoor drone the same season is a company reading the room exactly wrong. The next ballot fight won't be about cameras on poles. It'll be about cameras inside homes.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-18T18:09:23.070304+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T12:49:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Open-source AI's loudest voice in Washington was the guy selling the GPUs.\n\nThat worked until the China chip revelations made him the least credible lobbyist in the room.\n\nIf a movement's best argument is one CEO's reputation, it depends on that one person.\n\nOpen-weights advocates will be scrambling for a new face before the next export-control bill drops. Most won't find one in time.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-18T18:09:23.070309+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T15:09:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "NVIDIA 和 Lambda 揭露了第一座量產級共同封裝光學（CPO）叢集，CPO 終於不只存在簡報裡了。\n\n新一代資料中心晶片比的已經不只是算力，還有封裝和互連。\n\n台灣供應鏈正好站在這場仗的中間，封裝和光通訊模組都在這裡。\n\n下一個被市場重新估值的，可能不是晶片廠，而是做光通訊的那群人。",
+    "article_url": "/zh/hardware/2026-11-16-nvidia-and-lambda-disclose-first-production-co-packaged-opti-zh/",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-18T18:09:23.070318+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T17:29:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Intel's Diamond Rapids got the spotlight at SC26.\n\nThe telling detail was beside it: Bull put a Gen5 NIC for its own interconnect next to NVIDIA's Gen6 SuperNIC.\n\nEven home-grown European HPC networking now ships with a backup plan.\n\nGive it two years, and \"sovereign HPC\" will mean your own CPUs running on NVIDIA's network.",
+    "article_url": "/en/hardware/2026-11-18-bull-shows-intel-xeon-diamond-rapids-package-at-sc26-en/",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-18T18:09:23.070314+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T19:49:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "NVIDIA spent a whole generation tuning its GPUs for AI's low-precision math. Now it's announcing a science GPU that ships in 2028.\n\nThat gives AMD Venice and Intel Diamond Rapids a two-year window in FP64-heavy labs.\n\nThe real fight won't be over cores. It'll be over packaging and interconnects.\n\nBet: at least one major national lab picks AMD instead of waiting for Rubin HPC.",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-18T18:09:23.070327+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T22:09:23.073275+00:00",
+    "queued_at": "2026-11-18T18:09:23.073275+00:00"
   }
 ]

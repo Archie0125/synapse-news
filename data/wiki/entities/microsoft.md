@@ -1,11 +1,20 @@
 # Microsoft
 
 
-*Mentioned in 24 articles*
+*Mentioned in 23 articles*
 
 
 ## Recent Mentions
 
+
+- **Presentation: Scaling LLM-Based Ranking Systems for Latency-Critical Search & Recommendation Workloads** (2026-11-17)
+  - LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.
+
+- **Microsoft Releases .NET 11: C# 15 Union Types, Native AOT CLI Host, and CoreCLR by Default in MAUI** (2026-11-17)
+  - .NET 11 finally gives C# union types, a feature functional programmers have wanted for years, but as a two-year STS release, cautious enterprises will likely stay on .NET 10.
+
+- **Maintainers don’t need more AI bug reports. They need fixes.** (2026-11-17)
+  - GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.
 
 - **Japanese workers return to fax machines during ongoing Microsoft 365 outage** (2026-11-13)
   - Japan’s fax fallback looks quaint, but Microsoft’s outage shows that unfashionable redundancy can outperform a sophisticated digital monoculture.
@@ -42,12 +51,3 @@
 
 - **Nebius tests the neocloud playbook with $40 billion in planned spending** (2026-11-12)
   - Nebius’s $40 billion bet could validate neocloud financing, but contract-backed debt becomes a trap when delayed capacity pushes revenue rightward and costs upward.
-
-- **Microsoft’s Outlook email hit by new outage** (2026-11-12)
-  - Microsoft’s broad outage shows cloud productivity’s hidden single point of failure: one infrastructure incident can disable work, storage, security, and even status updates.
-
-- **Jensen Huang is out at Nvidia — who is Colette Kress, his interim replacement?** (2026-11-12)
-  - Kress offers operational stability, but Nvidia’s lack of succession planning has turned a governance failure into a $3.8 trillion leadership experiment.
-
-- **Azure Logic Apps Standard Gets a Local CLI in Preview** (2026-11-12)
-  - Azure Logic Apps finally gains a credible terminal-first workflow, but preview status means automation teams should experiment before standardizing on it.

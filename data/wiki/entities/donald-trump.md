@@ -1,7 +1,7 @@
 # Donald Trump
 
 
-*Mentioned in 8 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
@@ -27,6 +27,3 @@
 
 - **President Trump calls on Tim Cook to be next NVIDIA CEO** (2026-11-12)
   - Trump's Tim Cook endorsement is headline-ready but strategically hollow: Nvidia needs a credible semiconductor successor, not presidential fan casting.
-
-- **The US is winning the AI race. Jensen Huang could have blown it** (2026-11-10)
-  - Huang's admitted affair with a suspected Chinese spy shows that the AI race's biggest weakness may be one person who controls the chips, not the chips themselves.

@@ -1,11 +1,17 @@
 # Microsoft
 
 
-*Mentioned in 23 articles*
+*Mentioned in 20 articles*
 
 
 ## Recent Mentions
 
+
+- **.NET 11 : ASP.NET Core: Union Type Support, OpenAPI 3.2 by Default and Blazor AI Components** (2026-11-19)
+  - ASP.NET Core in .NET 11 is a solid, unglamorous upgrade, but the default OpenAPI 3.2 switch is a breaking change teams shouldn't ignore.
+
+- **Outage Chaos: When Tech is too Big to Fail** (2026-11-18)
+  - EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 - **Presentation: Scaling LLM-Based Ranking Systems for Latency-Critical Search & Recommendation Workloads** (2026-11-17)
   - LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.
@@ -45,9 +51,3 @@
 
 - **Here are the 25 original Xbox games you can now play on PC** (2026-11-12)
   - Bringing 25 original Xbox games to PC is meaningful preservation, although charging for digital copies makes Microsoft's promise feel commercially selective.
-
-- **25 years later, Xbox is trying to reinvent itself again** (2026-11-12)
-  - Xbox’s survival depends less on another console war than on rediscovering the platform-level boldness that made its original hardware matter.
-
-- **Nebius tests the neocloud playbook with $40 billion in planned spending** (2026-11-12)
-  - Nebius’s $40 billion bet could validate neocloud financing, but contract-backed debt becomes a trap when delayed capacity pushes revenue rightward and costs upward.

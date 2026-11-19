@@ -7,11 +7,11 @@
 ## Recent Mentions
 
 
-- **Voters Reject ALPRs and Surveillance Tech at the Ballot Box** (2026-11-18)
-  - When license plate cameras were put to a direct vote, residents removed them, which challenges the claim that the opposition isn't real.
-
 - **Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes** (2026-11-18)
   - EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+- **Outage Chaos: When Tech is too Big to Fail** (2026-11-18)
+  - EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 - **The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media** (2026-11-17)
   - The Paramount–Warner Bros. merger is less a Hollywood story than a warning: when culture lives only behind subscriptions, consolidation means quietly erasing it.

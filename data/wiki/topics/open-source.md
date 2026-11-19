@@ -1,10 +1,50 @@
 # Open Source
 
 
-*40 articles in the last 7 days*
+*34 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
+
+*InfoQ | 2026-11-19*
+
+
+AI coding's speed boost is a loan, not a gift: messy code eats the gains within two months, so code health is now an AI cost issue.
+
+
+### Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)
+
+*InfoQ | 2026-11-19*
+
+
+Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.
+
+
+### NetWasm 0.10 Speeds Up C# on WebAssembly, Now Faster Than Mono AOT
+
+*InfoQ | 2026-11-19*
+
+
+A small project beating Mono AOT at C# on WebAssembly is a real achievement, though it is winning on its own benchmarks so far.
+
+
+### Discord Rewrites Desktop and Mobile Clients in Rust Using Zed's GPU-Accelerated Rendering Framework
+
+*InfoQ | 2026-11-19*
+
+
+Discord dropping Electron for Rust and GPUI is the boldest native-app bet in years, and it could make bloated desktop apps feel indefensible.
+
+
+### The best things in open source are built together
+
+*GitHub Blog | 2026-11-19*
+
+
+GitHub's open-source love letter is mostly marketing, but 2.5 billion contributions show AI agents are inflating activity faster than communities can absorb it.
 
 
 ### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
@@ -29,6 +69,14 @@ LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoup
 
 
 A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
+
+
+### DaisyRose-27B: Pushing the Frontier of Post-Training Efficiency
+
+*Hugging Face Blog | 2026-11-18*
+
+
+DaisyRose-27B doubles a hard agent benchmark with just 1,200 tasks, which is impressive efficiency, but a 12% pass rate shows long-horizon agents are still early.
 
 
 ### 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers
@@ -117,51 +165,3 @@ AWS building an emulator for coding agents, largely with agents, is the real sto
 
 
 A 257-character password logging into root sounds absurd, and that's the lesson. Narrow edge-case bugs become real breaches once attackers find default images that match.
-
-
-### Node.js Brings Debounce, Throttle, and PKCS#12 Parsing Into Core Modules
-
-*InfoQ | 2026-11-14*
-
-
-Node.js putting debounce and throttle into core is a small change that quietly cuts the npm dependency sprawl the ecosystem has paid for with supply-chain risk for years.
-
-
-### macOS on PC becomes possible again thanks to Apple Silicon translator for x86-64
-
-*Tom's Hardware | 2026-11-13*
-
-
-Stela revives the Hackintosh dream through audacious translation, but today it is a technical demonstration—not a practical Mac replacement.
-
-
-### Google Open Sources Ambient Quality Agent (AQuA) to Diagnose Production AI Agent Failures
-
-*InfoQ | 2026-11-13*
-
-
-AQuA targets AI agents’ real reliability gap: technically successful requests can still fail users, and infrastructure dashboards cannot detect that alone.
-
-
-### llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem
-
-*Hugging Face Blog | 2026-11-13*
-
-
-llama.cpp v1.0.0 matters less as a feature milestone than as a promise that local AI developers can finally build on clearer compatibility boundaries.
-
-
-### Why Zig over C for Systems Programming
-
-*Hacker News | 2026-11-13*
-
-
-Zig’s best case against C is not safety theater but fewer hours wasted on cleanup plumbing while preserving low-level control and interoperability.
-
-
-### "LibreOffice works 365 days a year. Just saying."
-
-*Hacker News | 2026-11-13*
-
-
-LibreOffice turned Microsoft’s subscription branding into an effective reliability joke, showing that open-source ownership remains a potent marketing advantage.

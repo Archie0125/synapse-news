@@ -1,7 +1,7 @@
 # Meta Muse
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **You can now tempt fate and give your banking information to ChatGPT** (2026-11-13)
   - ChatGPT Wallet makes agentic shopping practical, but biometric approval cannot eliminate the deeper risk of an AI choosing the wrong product or seller.
-
-- **United is restricting AI agents from booking flights** (2026-11-11)
-  - United cites security and FAA rules to keep AI agents from booking flights, but the CEO's 'no new middleman' remark points to customer ownership as the real motive.

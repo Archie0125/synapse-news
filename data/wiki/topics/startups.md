@@ -1,18 +1,10 @@
 # Startups
 
 
-*46 articles in the last 7 days*
+*18 articles in the last 7 days*
 
 
 ## Latest
-
-
-### This smell startup says its AI nose is as good as a human’s
-
-*MIT Technology Review | 2026-11-18*
-
-
-Osmo's 'human-level' smell AI is a clever benchmark choice: matching the average nose is far easier than proving the model understands chemistry.
 
 
 ### Israel’s VCs see opportunity for challengers in Nvidia’s turmoil
@@ -63,30 +55,6 @@ Great sales reps win through customer understanding and product mastery, making 
 Palantir’s growth is extraordinary, but the post-earnings decline shows its valuation now demands perfection beyond even 96% revenue growth.
 
 
-### Synchron Pauses Trials of Its Brain Implant Due to Performance Issues
-
-*Wired | 2026-11-12*
-
-
-Synchron’s trial pause shows that a less invasive brain implant is compelling only if wireless convenience does not come at the cost of reliable performance.
-
-
-### Norwest pushes deeper into AI with new $4B fund
-
-*TechCrunch | 2026-11-12*
-
-
-Norwest’s $4 billion fund confirms AI’s reach, but such a broad mandate risks making capital abundant and genuine investment conviction scarce.
-
-
-### Nine Korean startups vie for a spot in Disrupt 2027’s Startup Battlefield 200 competition
-
-*TechCrunch | 2026-11-12*
-
-
-Voinosis has a compelling five-minute screening pitch, but clinical trust will depend on validation far beyond one 146-person study.
-
-
 ### Nectar launches an AI agent to automate creator discovery and outreach for brands
 
 *TechCrunch | 2026-11-12*
@@ -133,3 +101,27 @@ Nvidia’s open-source commitment now faces its clearest test: whether it was du
 
 
 Huang’s reported third affair turns a personal scandal into a board-governance failure, because repeated undisclosed workplace relationships can destabilize even Nvidia-sized institutions.
+
+
+### Google’s latest Search upgrade promises better answers to your most complicated questions
+
+*TechCrunch | 2026-11-12*
+
+
+Hydrogen suggests Search’s real advantage will come from fast model routing, not always deploying the smartest model—if Google’s claims survive everyday queries.
+
+
+### Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump
+
+*TechCrunch | 2026-11-12*
+
+
+The inquiry makes Nvidia’s China policy a governance crisis, but explosive allegations and a minority-led probe are not substitutes for documentary evidence.
+
+
+### $1 Billion ARR Is the New $100 Million. The Public B2B Companies Below It Show Why.
+
+*SaaStr | 2026-11-12*
+
+
+SaaStr’s $1 billion survival line captures AI-era scale pressure, but revenue size alone cannot rescue stagnant retention or weak product relevance.

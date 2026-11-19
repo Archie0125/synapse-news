@@ -1,18 +1,34 @@
 # Industry
 
 
-*223 articles in the last 7 days*
+*129 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Bull Shows Intel Xeon Diamond Rapids Package at SC26
+### What a billion-dollar deal says about the US battery market
 
-*ServeTheHome | 2026-11-18*
+*MIT Technology Review | 2026-11-19*
 
 
-Bull's Diamond Rapids blade is a real sighting of Intel's next Xeon, but the NVIDIA SuperNIC beside Bull's own interconnect says more about who controls HPC networking.
+Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
+
+
+### The Download: a living liver, a billion-dollar battery deal, and AI hype
+
+*MIT Technology Review | 2026-11-19*
+
+
+A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
+
+
+### QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer
+
+*InfoQ | 2026-11-19*
+
+
+Pinterest's data shows AI widens the gap between engineers: top performers gained 68% while the bottom half gained 14%, so staff engineers' real job is closing that gap.
 
 
 ### The AI Hype Index: AI is everywhere
@@ -21,14 +37,6 @@ Bull's Diamond Rapids blade is a real sighting of Intel's next Xeon, but the NVI
 
 
 MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
-
-
-### Yelp Migrates Cassandra to EKS by Moving EBS Volumes
-
-*InfoQ | 2026-11-18*
-
-
-Yelp's Cassandra migration is a lesson in reading the abstraction: a PersistentVolume is just a pointer, so Yelp moved pointers instead of copying data.
 
 
 ### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
@@ -53,6 +61,14 @@ LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoup
 
 
 Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
+
+
+### Outage Chaos: When Tech is too Big to Fail
+
+*EFF | 2026-11-18*
+
+
+EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 
 ### NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028
@@ -149,19 +165,3 @@ A 20% gain sounds modest. What makes Uber's legal agent worth studying is that i
 
 
 The best idea here isn't the AI. It's admitting the model should never hold the keys, and that agents should earn autonomy one action class at a time.
-
-
-### Airbnb Introduces CASTLE for Training Natural Language Search Models with Synthetic Data
-
-*InfoQ | 2026-11-16*
-
-
-Airbnb's CASTLE gets around search's cold-start problem by using booking behavior as ground truth. It is clever, but synthetic queries are only as honest as the LLM writing them.
-
-
-### Talking Venice with Mahesh Subramony at AMD In-Depth
-
-*AnandTech / Chips and Cheese | 2026-11-16*
-
-
-AMD's move to 2.5D packaging for Venice shows that moving data between chiplets now costs as much attention as compute, and the old ways of packaging chips have hit their limit.

@@ -1,7 +1,7 @@
 # Cybersecurity
 
 
-*47 articles in the last 7 days*
+*30 articles in the last 7 days*
 
 
 ## Latest
@@ -21,6 +21,14 @@ AWS tunnel endpoints make vendor access easy by exposing a whole CIDR range, but
 
 
 EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+
+### Outage Chaos: When Tech is too Big to Fail
+
+*EFF | 2026-11-18*
+
+
+EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 
 ### Maintainers don’t need more AI bug reports. They need fixes.
@@ -157,11 +165,3 @@ A successful DELETE response is not GDPR erasure; defensible deletion requires a
 
 
 Public experiments are the right antidote to AI-coding hype, though paywalling raw data weakens the project’s promise of reproducible accountability.
-
-
-### An AI agent believes whatever its tools send back
-
-*Dev.to | 2026-11-13*
-
-
-Publishing an output schema without enforcing it is security theater; reliable AI agents need runtime validation and confidence in the validator itself.

@@ -1,11 +1,14 @@
 # Amazon
 
 
-*Mentioned in 9 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
 
+
+- **Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)** (2026-11-19)
+  - Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.
 
 - **Amazon Ring’s New Indoor Surveillance Drone Is Not Compatible with Privacy** (2026-11-16)
   - Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
@@ -21,15 +24,3 @@
 
 - **The Oura Ring 4 is almost as good as the newer model, but $150 cheaper** (2026-11-12)
   - At $249, the Oura Ring 4 makes the newer model's premium difficult to justify when the core sensors and software remain essentially unchanged.
-
-- **A power bank that can quickly charge three gadgets is just $49** (2026-11-12)
-  - At $49, EcoFlow’s 140W power bank is unusually compelling, provided buyers accept bringing their own cables and checking the Prime-only deal.
-
-- **Deals: HomeView discount, M5 iPad Pro $300 off, Magic Keyboard, AirTag 2 all-time low, more** (2026-11-12)
-  - The standout Apple discounts are real, but a sprawling Black Friday roundup still rewards price verification more than impulse buying.
-
-- **Meta is losing its longtime head of  infrastructure** (2026-11-11)
-  - Meta is replacing its longtime infrastructure chief with an AWS veteran, a sign that its AI compute effort is starting to look like a cloud business.
-
-- **United is restricting AI agents from booking flights** (2026-11-11)
-  - United cites security and FAA rules to keep AI agents from booking flights, but the CEO's 'no new middleman' remark points to customer ownership as the real motive.

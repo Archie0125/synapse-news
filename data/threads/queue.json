@@ -2704,5 +2704,152 @@
     "status": "pending",
     "scheduled_for": "2026-11-19T22:09:23.073275+00:00",
     "queued_at": "2026-11-18T18:09:23.073275+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "AI made writing code cheap. It did not make your team faster.\n\nWith agents, your best engineer can now ship as much as the whole team. That's not a win. That's a bus factor of one.\n\nAnd your pipeline still ships at the old speed. The bottleneck didn't disappear. It moved to review, testing and ops.\n\nPrediction: by mid-2027, code health per token becomes a staff-level metric. Teams that ignore it will spend 2028 rewriting.",
+    "article_url": "/en/ai-ml/2026-11-19-qcon-san-francisco-2026-use-ai-to-multiply-your-team-as-a-st-en/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-19T18:06:30.682832+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T18:06:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "NVIDIA 發表 Rubin HPC，2028 年才上市，卻現在就先公布。\n\n為什麼這麼早？因為硬體路線圖已經不只是給客戶看，也是給政府看的。\n\n同時 AMD 的 Venice 押注 2.5D 封裝，五角大廈砸大錢救電池。算力的瓶頸早就不在電晶體，而在資料搬運，以及供應鏈站哪一邊。\n\n對台灣來說，封裝產能就是地緣政治籌碼。\n2028 年最搶手的不會是 GPU，而是能把 GPU 包起來的產線。",
+    "article_url": "/zh/hardware/2026-11-17-nvidia-announces-rubin-hpc-science-focused-server-gpu-to-arr-zh/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-19T18:06:30.682938+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T20:26:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "AI 讓寫 code 變便宜了，但上線並沒有因此變快。\n\n你的 agent 一天吐出三倍程式碼，CI、code review、資安掃描還是照原本的速度跑。\n\n結果 PR 大塞車，資深工程師變成全職審稿員。\n\n更慘的是，如果不量程式碼健康度，兩個月後那些「三倍速」會全部變成技術債。\n\n現在大家在比誰 Copilot 用得兇，明年比的會是誰收拾得快。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-19T18:06:30.682875+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-19T22:46:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "AI agent 的瓶頸已經不在模型，而在它跑在哪裡。\n\nGitHub 做遠端環境，Vercel 推 agent 專用的 UI SDK，Shopify 開協定。大家搶的不是模型，是 agent 的「住所」。\n\nVercel 這步最狠：它給的不是元件庫，而是一套文法。以後前端多半由 agent 寫，誰定義原語，誰就定義什麼叫好的 UI。\n\n這是新一輪的平台戰爭，只是這次的使用者是 agent。\n我賭兩年內會出現 agent 版的 Docker，而且不會是這三家做的。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-19T18:06:30.682890+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T01:06:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Gemini 現在能在低記憶體的 Android 手機上跑了。\n\n這件事比任何跑分都重要。\n\n全球有好幾億人用的是幾千塊的手機，誰先預裝在上面，誰就拿到下一批 AI 使用者。\n\n同一週，0.5B 的語音模型在真實電話錄音上追平 30B，180B 的 MoE 也塞進了 32GB 筆電。\n\n模型越做越小，戰場就從資料中心搬到你的口袋。\n明年手機發表會最大的賣點會是「離線能跑哪個模型」，不是鏡頭。",
+    "article_url": "/zh/ai-ml/2026-11-17-put-gemini-to-work-for-you-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-19T18:06:30.682896+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T03:26:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Discord 用 Rust 加上 Zed 的 GPUI，重寫了桌面版和手機版。\n\n十年來我們都默認聊天 App 得包一整個瀏覽器，這個假設被戳破了。\n\n但時機點的關鍵其實是 AI。\n\n會直接拒絕爛 code 的編譯器，就是 AI agent 最需要的審查者。agent 寫錯 Rust，編譯器當場擋下；寫錯 JS，等使用者幫你抓。\n\nStaff 工程師用 AI 放大團隊，第一步就是讓工具先替你說不。\n下一個拋棄 Electron 的大廠，我押 Slack。",
+    "article_url": "/zh/ai-ml/2026-11-19-qcon-san-francisco-2026-use-ai-to-multiply-your-team-as-a-st-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-19T18:06:30.682922+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T05:46:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Everyone's racing to host long-running AI agents. GitHub, Vercel and Shopify are all shipping SDKs and remote environments.\n\nBut the hard part was never compute. It's state.\n\nKubernetes has no built-in way to move StatefulSets across clusters. Yelp realized the EBS volume never cared which cluster it lived in. Weeks of streaming became 12 hours.\n\nAgents that run for days are stateful workloads. Whoever makes agent state portable wins.",
+    "article_url": "/en/developer-tools/2026-11-18-yelp-migrates-cassandra-to-eks-by-moving-ebs-volumes-en/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-19T18:06:30.682883+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T08:06:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "An open 0.5B speech model matching a 30B one on real phone calls, in 40+ languages.\n\nThat's 60x smaller.\n\nIf it holds up, a lot of per-minute speech API pricing just lost its justification.\n\nThe 180B MoE squeezed into 32GB of RAM is a cool headline too, but tokens per second is still too slow for coding agents.\n\nThe next AI price war won't be fought on benchmarks. It'll be fought on cost per minute, and the incumbents are already losing it.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-19T18:06:30.682902+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T10:26:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "開源貢獻一年翻倍。\n\n是大家突然變熱心，還是 AI agent 開始狂開 PR？\n\n負責審 PR 的維護者心裡早就有答案。\n\n更麻煩的是那些沒驗證過的 bug report：寫得頭頭是道，實際上根本重現不了。維護者的時間被當成免費 QA。\n\n炒作指數說 AI 無所不在，開源專案大概是最先買單的地方。\n我猜明年會有大型專案規定：AI 產生的 PR 沒附可重現的測試，一律直接關掉。",
+    "article_url": "/zh/ai-ml/2026-11-18-the-ai-hype-index-ai-is-everywhere-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-19T18:06:30.682906+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T12:46:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "A community compiler is running Doom in C# on WebAssembly, and it's faster than Mono AOT.\n\nMicrosoft's Wasm team should be at least a little nervous.\n\nPut it next to Discord dropping Electron for Rust, .NET 11 adding union types and Qwik 2.0, and the pattern is obvious: the industry is done paying a performance tax for developer convenience.\n\nAI made code cheap, and that makes strict, fast runtimes cheap too.\nElectron's decade-long free pass expires in 2027.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-19T18:06:30.682925+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T15:06:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Open-source AI is losing Jensen Huang, its most powerful champion, right as Washington tightens the rules.\n\nWithout a voice like that, open weights start looking like a policy liability.\n\nMeanwhile maintainers are drowning in agent-written PRs nobody verified.\n\nOpen source is getting squeezed from both ends: too much volume from below, too little backing from above.\n\nThe projects still standing in 2027 will be the ones that learned to say no faster.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-19T18:06:30.682917+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T17:26:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "One company pushes one bad config. Flights get grounded and bank accounts freeze.\n\nWe keep calling these glitches. They're not.\n\nThey're single points of failure we wired into society because consolidation was efficient, right up until it wasn't.\n\nEFF's argument is blunt: outages, media mergers, patent trolls and mass surveillance share one root cause. Concentrated power, weak accountability.\n\nAfter the next big outage, watch who gets fined. My bet: nobody.",
+    "article_url": "/en/policy/2026-11-18-outage-chaos-when-tech-is-too-big-to-fail-en/",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-19T18:06:30.682928+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T19:46:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "US batteries didn't get rescued by climate policy. They got drafted.\n\nWhen the Pentagon is your biggest backer, the business model is defense, not the energy transition.\n\nThe same pattern is everywhere: chip packaging, HPC roadmaps, even Bull putting NVIDIA's SuperNIC next to its own interconnect as a backup plan.\n\nHardware strategy is national security strategy now.\nNext: an AI accelerator contract with a US-only supply chain clause, well before 2028.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-19T18:06:30.682941+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T22:06:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "美國的監控廠商說，反對車牌辨識的聲浪都是網軍在帶風向。\n\n結果攝影機一交付公投，選民就直接投票拆掉了。\n\n把爭議推給俄羅斯網軍，並沒有回應問題，只是在迴避問題。\n\n台灣路口的鏡頭只會越來越多，但我們幾乎沒討論過：資料存多久、誰能調閱、外包給哪家廠商。\n\n等哪天這題真的上了公投，結果大概會讓很多人嚇一跳。",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-19T18:06:30.682932+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T00:26:30.686194+00:00",
+    "queued_at": "2026-11-19T18:06:30.686194+00:00"
   }
 ]

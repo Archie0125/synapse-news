@@ -1,18 +1,34 @@
 # Hardware
 
 
-*144 articles in the last 7 days*
+*71 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Bull Shows Intel Xeon Diamond Rapids Package at SC26
+### What a billion-dollar deal says about the US battery market
 
-*ServeTheHome | 2026-11-18*
+*MIT Technology Review | 2026-11-19*
 
 
-Bull's Diamond Rapids blade is a real sighting of Intel's next Xeon, but the NVIDIA SuperNIC beside Bull's own interconnect says more about who controls HPC networking.
+Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
+
+
+### The Download: a living liver, a billion-dollar battery deal, and AI hype
+
+*MIT Technology Review | 2026-11-19*
+
+
+A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
+
+
+### A human liver has been kept alive outside the body for a record seven weeks
+
+*MIT Technology Review | 2026-11-19*
+
+
+Keeping a liver alive for seven weeks is a real milestone, but it's still unpublished, and the breakthrough is automation, not magic.
 
 
 ### The Download: AI learns to smell and hydropower struggles
@@ -21,6 +37,14 @@ Bull's Diamond Rapids blade is a real sighting of Intel's next Xeon, but the NVI
 
 
 A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.
+
+
+### Why your fine-tuning job takes longer than the FLOPs say
+
+*Hugging Face Blog | 2026-11-18*
+
+
+FLOP math is a comforting fiction for GPU scheduling, and this study of 272 real runs shows learned predictors beat it by a wide margin.
 
 
 ### NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028
@@ -109,11 +133,3 @@ SemiAnalysis flags a potentially massive enforcement failure, but converting gig
 
 
 Malaysia and Singapore’s probes show AI-chip export controls now depend less on borders than on policing opaque regional supply chains.
-
-
-### macOS on PC becomes possible again thanks to Apple Silicon translator for x86-64
-
-*Tom's Hardware | 2026-11-13*
-
-
-Stela revives the Hackintosh dream through audacious translation, but today it is a technical demonstration—not a practical Mac replacement.

@@ -1,18 +1,18 @@
 # Policy
 
 
-*68 articles in the last 7 days*
+*45 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Voters Reject ALPRs and Surveillance Tech at the Ballot Box
+### What a billion-dollar deal says about the US battery market
 
-*EFF | 2026-11-18*
+*MIT Technology Review | 2026-11-19*
 
 
-When license plate cameras were put to a direct vote, residents removed them, which challenges the claim that the opposition isn't real.
+Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
 
 
 ### Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes
@@ -21,6 +21,14 @@ When license plate cameras were put to a direct vote, residents removed them, wh
 
 
 EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
+
+
+### Outage Chaos: When Tech is too Big to Fail
+
+*EFF | 2026-11-18*
+
+
+EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 
 ### The Download: Jensen Huang’s open-source dilemma and cognitive immortality

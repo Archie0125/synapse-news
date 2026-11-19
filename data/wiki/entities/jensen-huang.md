@@ -1,7 +1,7 @@
 # Jensen Huang
 
 
-*Mentioned in 42 articles*
+*Mentioned in 20 articles*
 
 
 ## Recent Mentions
@@ -43,11 +43,11 @@
 - **Silicon Valley Is Still Defending Jensen Huang** (2026-11-12)
   - Silicon Valley’s defense of Jensen Huang shows founder worship can outlast serious governance alarms when one leader embodies an industry’s fortunes.
 
-- **Meet Colette Kress, Nvidia’s New Interim CEO** (2026-11-12)
-  - Colette Kress is Nvidia’s safest stabilizer after Jensen Huang’s scandal, but preserving momentum will require strategic authority, not merely Wall Street credibility.
-
 - **Jensen Huang’s $470 Billion Affair** (2026-11-12)
   - Huang’s affair became a national-security and governance crisis because Nvidia’s chips, China policy, and founder-centric credibility were already inseparable.
 
 - **Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?** (2026-11-12)
   - Huang’s exit gives Nvidia’s rivals a rare opening, but competitors still need products and software—not scandal—to break the company’s AI-computing grip.
+
+- **Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women** (2026-11-12)
+  - Colette Kress becoming Nvidia’s interim CEO exposes a familiar succession blind spot: the capable woman was already present, powerful, and somehow still overlooked.

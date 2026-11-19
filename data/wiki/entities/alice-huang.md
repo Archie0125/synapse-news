@@ -1,7 +1,7 @@
 # Alice Huang
 
 
-*Mentioned in 12 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
@@ -19,26 +19,8 @@
 - **Jensen Huang Is Out. Will Nvidia’s Rivals Cash In?** (2026-11-12)
   - Huang’s exit gives Nvidia’s rivals a rare opening, but competitors still need products and software—not scandal—to break the company’s AI-computing grip.
 
-- **Jensen Huang Basically Lit More Than $1 Trillion on Fire in Less Than a Month** (2026-11-12)
-  - Nvidia’s trillion-dollar slide proves its valuation included an enormous Jensen Huang premium—and the board now must show the company is bigger than its founder.
-
 - **Jensen Huang was having a third affair, Reuters reports** (2026-11-12)
   - Huang’s reported third affair turns a personal scandal into a board-governance failure, because repeated undisclosed workplace relationships can destabilize even Nvidia-sized institutions.
 
-- **Five ways Jensen Huang’s ouster from Nvidia could damage the AI industry** (2026-11-12)
-  - Huang’s ouster threatens more than Nvidia’s roadmap because chip supply, AI policy, and geopolitical trust had become unusually concentrated around one executive.
-
 - **Democrats launch Nvidia investigation, write scathing letter on Huang’s ‘scheme’ with Trump** (2026-11-12)
   - The inquiry makes Nvidia’s China policy a governance crisis, but explosive allegations and a minority-led probe are not substitutes for documentary evidence.
-
-- **Jensen Huang resigns as CEO of Nvidia** (2026-11-12)
-  - Huang's resignation turns a personal scandal into Nvidia's biggest governance test, with disputed espionage claims raising stakes far beyond executive misconduct.
-
-- **Nvidia is reportedly preparing to fire Jensen Huang** (2026-11-11)
-  - Nvidia firing its founder at the height of the AI boom would be unthinkable, unless the board decides keeping him is the bigger risk.
-
-- **The unfolding Jensen Huang scandal: a timeline** (2026-11-11)
-  - Huang's personal scandal stopped being personal once it involved an alleged Chinese spy tied to a $4.8 billion Nvidia chip buyer.
-
-- **Congress to call Jensen Huang in to answer for alleged Chinese spy affair** (2026-11-11)
-  - Jensen Huang's personal scandal is now a national security issue in Congress, and that puts Nvidia's ties to Washington at risk.

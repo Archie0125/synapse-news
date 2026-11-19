@@ -1,11 +1,14 @@
 # Apple
 
 
-*Mentioned in 46 articles*
+*Mentioned in 23 articles*
 
 
 ## Recent Mentions
 
+
+- **Outage Chaos: When Tech is too Big to Fail** (2026-11-18)
+  - EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 - **macOS on PC becomes possible again thanks to Apple Silicon translator for x86-64** (2026-11-13)
   - Stela revives the Hackintosh dream through audacious translation, but today it is a technical demonstration—not a practical Mac replacement.
@@ -48,6 +51,3 @@
 
 - **Apple Maps in iOS 27 has hidden new feature I’ve been loving** (2026-11-13)
   - Apple Maps’ weekly Local Lists could make restaurant discovery feel alive, but burying the feature undermines its best chance to challenge established recommendation apps.
-
-- **Apple Home’s new video doorbell, smart cameras now available to order** (2026-11-13)
-  - Apple’s first Home Collection cameras sell ecosystem simplicity at luxury prices, testing whether Home app convenience can outweigh cheaper, more mature security options.

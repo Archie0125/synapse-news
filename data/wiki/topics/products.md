@@ -1,10 +1,18 @@
 # Products
 
 
-*282 articles in the last 7 days*
+*153 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Discord Rewrites Desktop and Mobile Clients in Rust Using Zed's GPU-Accelerated Rendering Framework
+
+*InfoQ | 2026-11-19*
+
+
+Discord dropping Electron for Rust and GPUI is the boldest native-app bet in years, and it could make bloated desktop apps feel indefensible.
 
 
 ### The Gemini app is now available on lower-memory Android devices.
@@ -149,11 +157,3 @@ With AI demand inflating core component costs, the smartest sub-$100 PC upgrades
 
 
 The new Apple TV remains excellent hardware, but shipping with a broken YouTube experience is an embarrassing failure of basic launch-day coordination.
-
-
-### My favorite recipe app just got a big upgrade — and a subscription fee
-
-*The Verge | 2026-11-13*
-
-
-Paprika 4 makes a credible case for subscriptions by funding meaningful cross-platform upgrades while preserving a genuinely useful free tier.

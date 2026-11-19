@@ -1,7 +1,7 @@
 # Anthropic
 
 
-*Mentioned in 6 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,12 +15,3 @@
 
 - **Elevated errors on claude.ai, Claude Code, and platform.claude.com** (2026-11-13)
   - Claude’s resolved authentication outage was brief, but its reach across chat, coding and platform tools exposes a dangerously concentrated failure domain.
-
-- **Critical RCE Vulnerability in Apache HTTP Server** (2026-11-12)
-  - Apache’s new RCE flaw is not yet exploited publicly, but its massive cloud exposure makes waiting for proof an irresponsible patch strategy.
-
-- **Anthropic IPO** (2026-11-12)
-  - Anthropic’s explosive growth makes a compelling IPO pitch, but public markets will test whether its safety mission survives quarterly pressure.
-
-- **OpenAI’s personal finance features for ChatGPT expands to Mac app** (2026-11-11)
-  - Bringing ChatGPT Finances to the Mac is a small update with a bigger strategy behind it: OpenAI wants your bank data, and that data keeps users coming back.

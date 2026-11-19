@@ -1,11 +1,14 @@
 # MIT Technology Review
 
 
-*Mentioned in 5 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
 
+
+- **The Download: a living liver, a billion-dollar battery deal, and AI hype** (2026-11-19)
+  - A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
 
 - **The Download: AI learns to smell and hydropower struggles** (2026-11-18)
   - A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.

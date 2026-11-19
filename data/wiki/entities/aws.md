@@ -1,7 +1,7 @@
 # AWS
 
 
-*Mentioned in 4 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,6 +15,3 @@
 
 - **AWS Nitro Sandboxes Put Each EKS Pod in Its Own MicroVM with One RuntimeClass Field** (2026-11-16)
   - AWS making microVM isolation one free YAML field is a quiet but huge bet that untrusted, agent-written code will become a normal cloud workload.
-
-- **AWS emulator** (2026-11-11)
-  - AWS's official local emulator, free and set up through an AI agent skill, puts direct pressure on third-party tools like LocalStack.

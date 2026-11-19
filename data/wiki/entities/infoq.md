@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
-- **Article: LLM Reliability Layers Under Test: Accuracy, Yield, and the Limits of Verification** (2026-11-10)
-  - Stacking more verification layers on an LLM mostly sorts its answers by trustworthiness. It rarely fixes wrong ones, so the extra layers can make a pipeline look more reliable than it is.
+- **Presentation: AI-Assisted Software Delivery: From Code to Production** (2026-11-19)
+  - AI made writing code cheap. This panel argues the hard part has moved downstream to testing, securing and operating it, and that's where teams aren't ready.
 
-- **Article: Agentic AI Architecture: Current Challenges and Future Opportunities** (2026-11-09)
-  - Agentic AI architecture is being sold as the next microservices, which should worry anyone who remembers how much complexity microservices brought with them.
+- **Production AI, Architecture Trade-offs & Team Design: InfoQ Opens Registration for 6 January Cohorts** (2026-11-17)
+  - InfoQ's January cohorts sell production-AI judgment as a five-week course, a useful sign of demand but ultimately a promotional announcement, not news.

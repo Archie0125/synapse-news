@@ -1,7 +1,7 @@
 # Python
 
 
-*Mentioned in 5 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,6 +18,3 @@
 
 - **An AI agent believes whatever its tools send back** (2026-11-13)
   - Publishing an output schema without enforcing it is security theater; reliable AI agents need runtime validation and confidence in the validator itself.
-
-- **How to read and validate a CAS Registry Number (with a Python check-digit example)** (2026-11-12)
-  - A CAS check digit catches typos but not wrong substances, and confusing 'well-formed' with 'correct' is how bad chemical data spreads.

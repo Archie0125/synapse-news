@@ -1,11 +1,14 @@
 # Google
 
 
-*Mentioned in 34 articles*
+*Mentioned in 19 articles*
 
 
 ## Recent Mentions
 
+
+- **Walter Isaacson on curiosity and creativity in the AI age.** (2026-11-19)
+  - A pleasant podcast promo about curiosity and teamwork that says nothing new or concrete about AI.
 
 - **The AI Hype Index: AI is everywhere** (2026-11-18)
   - MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
@@ -40,14 +43,11 @@
 - **Mint Mobile Will Give You $500 Off Select New Phones When You Sign Up for a Year** (2026-11-12)
   - Mint’s $500 phone discount is genuinely aggressive, but the upfront annual payment and narrow device eligibility turn the bargain into a carefully engineered commitment.
 
-- **Here’s How Google Says It’s Making Its Smart Glasses More Private** (2026-11-12)
-  - Google understands smart glasses have a trust problem, but privacy promises will mean little unless bystanders can clearly see and enforce recording boundaries.
-
-- **Google Wanted Spirit Airlines Data. Flight Attendants Found a Way to Opt Out** (2026-11-12)
-  - Spirit workers’ opt-out deal exposes a glaring gap: companies can monetize workplace data long after employees lose meaningful control over it.
-
 - **Google DeepMind Staff Tap the UK Government to Escalate Their Unionization Fight** (2026-11-12)
   - DeepMind’s union fight shows that ethical objections to military AI are evolving from employee dissent into a legally enforceable challenge to management.
 
-- **Google and Samsung’s Android XR Smart Glasses Are Finally Here** (2026-11-12)
-  - Android XR glasses finally look retail-ready, but fashion partners and physical try-ons may matter more than another round of impressive AI demos.
+- **Google’s new Gemini model is better at understanding complicated questions** (2026-11-12)
+  - Gemini 4 Hydrogen's real upgrade is not smarter chat but turning Google Search into a model-driven answer engine with richer interfaces.
+
+- **Google’s latest Search upgrade promises better answers to your most complicated questions** (2026-11-12)
+  - Hydrogen suggests Search’s real advantage will come from fast model routing, not always deploying the smartest model—if Google’s claims survive everyday queries.

@@ -1,7 +1,7 @@
 # Nvidia
 
 
-*Mentioned in 38 articles*
+*Mentioned in 18 articles*
 
 
 ## Recent Mentions
@@ -40,9 +40,6 @@
 - **Silicon Valley Is Still Defending Jensen Huang** (2026-11-12)
   - Silicon Valley’s defense of Jensen Huang shows founder worship can outlast serious governance alarms when one leader embodies an industry’s fortunes.
 
-- **Meet Colette Kress, Nvidia’s New Interim CEO** (2026-11-12)
-  - Colette Kress is Nvidia’s safest stabilizer after Jensen Huang’s scandal, but preserving momentum will require strategic authority, not merely Wall Street credibility.
-
 - **Jensen Huang’s $470 Billion Affair** (2026-11-12)
   - Huang’s affair became a national-security and governance crisis because Nvidia’s chips, China policy, and founder-centric credibility were already inseparable.
 
@@ -51,3 +48,6 @@
 
 - **Jensen Huang Didn’t Name His Own Replacement as One of Tech’s Most Powerful Women** (2026-11-12)
   - Colette Kress becoming Nvidia’s interim CEO exposes a familiar succession blind spot: the capable woman was already present, powerful, and somehow still overlooked.
+
+- **‘It’s a mistake’: reactions from tech leaders on Jensen Huang’s resignation** (2026-11-12)
+  - Tech leaders defending Jensen Huang are treating exceptional performance as exceptional immunity, precisely when Nvidia needs credible governance most.

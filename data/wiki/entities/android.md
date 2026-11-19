@@ -1,7 +1,7 @@
 # Android
 
 
-*Mentioned in 4 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,9 +12,3 @@
 
 - **Android Auto 18.2 update starts rolling out with more light mode teases** (2026-11-13)
   - Android Auto 18.2 looks uneventful, but fixing invisible reliability failures matters more to drivers than teasing another unfinished light mode.
-
-- **Google Wallet can finally unlock doors with digital home keys** (2026-11-12)
-  - Google Wallet’s home keys finally close an embarrassing Android gap, but sparse Aliro lock support keeps the convenience mostly theoretical.
-
-- **The iPhone Duo’s rocky launch is a reminder of how far Android foldables have come** (2026-11-12)
-  - The iPhone Duo’s beautiful hardware cannot hide immature software, giving seasoned Android foldables an unexpected advantage in the category Apple usually perfects late.

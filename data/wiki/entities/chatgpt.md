@@ -1,7 +1,7 @@
 # ChatGPT
 
 
-*Mentioned in 5 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -13,11 +13,5 @@
 - **You can now tempt fate and give your banking information to ChatGPT** (2026-11-13)
   - ChatGPT Wallet makes agentic shopping practical, but biometric approval cannot eliminate the deeper risk of an AI choosing the wrong product or seller.
 
-- **AI chatbots are recommending fake retail websites, study finds** (2026-11-12)
-  - AI shopping assistants are becoming storefront gatekeepers before they have solved the basic problem of reliably identifying the real store.
-
 - **Grok Bot for Mac adds integration with Apple Mail, Messages, Notes, and more** (2026-11-12)
   - Grok Bot’s Apple integrations make it far more useful, but access to messages, mail, location, and contacts turns convenience into a serious trust decision.
-
-- **OpenAI’s personal finance features for ChatGPT expands to Mac app** (2026-11-11)
-  - Bringing ChatGPT Finances to the Mac is a small update with a bigger strategy behind it: OpenAI wants your bank data, and that data keeps users coming back.

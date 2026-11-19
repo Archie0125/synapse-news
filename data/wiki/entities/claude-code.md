@@ -1,7 +1,7 @@
 # Claude Code
 
 
-*Mentioned in 5 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
@@ -15,9 +15,3 @@
 
 - **I write specs for a living. Claude Code built my NBA forecast** (2026-11-13)
   - Claude Code made a non-programmer’s NBA product possible, but the real leverage came from rigorous specifications, public accountability, and unusually heavy testing.
-
-- **How an AI agent schedules my social posts over MCP** (2026-11-12)
-  - Statuz shows agent automation becomes trustworthy when the server—not the model—owns timing, permissions, and publishing guardrails.
-
-- **An AI Security Audit Found 31 Holes in My App. I Fixed Them in a Day.** (2026-11-12)
-  - The audit’s real value was not finding 31 proven holes, but turning uncertain AI suspicions into a transparent, fixable security backlog.

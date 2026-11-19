@@ -1,18 +1,82 @@
 # AI & ML
 
 
-*172 articles in the last 7 days*
+*119 articles in the last 7 days*
 
 
 ## Latest
 
 
-### This smell startup says its AI nose is as good as a human’s
+### What a billion-dollar deal says about the US battery market
 
-*MIT Technology Review | 2026-11-18*
+*MIT Technology Review | 2026-11-19*
 
 
-Osmo's 'human-level' smell AI is a clever benchmark choice: matching the average nose is far easier than proving the model understands chemistry.
+Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
+
+
+### The Download: a living liver, a billion-dollar battery deal, and AI hype
+
+*MIT Technology Review | 2026-11-19*
+
+
+A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
+
+
+### A human liver has been kept alive outside the body for a record seven weeks
+
+*MIT Technology Review | 2026-11-19*
+
+
+Keeping a liver alive for seven weeks is a real milestone, but it's still unpublished, and the breakthrough is automation, not magic.
+
+
+### QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer
+
+*InfoQ | 2026-11-19*
+
+
+Pinterest's data shows AI widens the gap between engineers: top performers gained 68% while the bottom half gained 14%, so staff engineers' real job is closing that gap.
+
+
+### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
+
+*InfoQ | 2026-11-19*
+
+
+AI coding's speed boost is a loan, not a gift: messy code eats the gains within two months, so code health is now an AI cost issue.
+
+
+### Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)
+
+*InfoQ | 2026-11-19*
+
+
+Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.
+
+
+### Presentation: AI-Assisted Software Delivery: From Code to Production
+
+*InfoQ | 2026-11-19*
+
+
+AI made writing code cheap. This panel argues the hard part has moved downstream to testing, securing and operating it, and that's where teams aren't ready.
+
+
+### Walter Isaacson on curiosity and creativity in the AI age.
+
+*Google AI Blog | 2026-11-19*
+
+
+A pleasant podcast promo about curiosity and teamwork that says nothing new or concrete about AI.
+
+
+### The best things in open source are built together
+
+*GitHub Blog | 2026-11-19*
+
+
+GitHub's open-source love letter is mostly marketing, but 2.5 billion contributions show AI agents are inflating activity faster than communities can absorb it.
 
 
 ### The Download: AI learns to smell and hydropower struggles
@@ -47,57 +111,17 @@ Vercel's UI SDK is a bet that AI agents will build front ends from behavior prim
 Booking.com's most useful AI lesson isn't a model at all: a culture where over 75% of experiments fail is what makes its ML platforms work.
 
 
+### Why your fine-tuning job takes longer than the FLOPs say
+
+*Hugging Face Blog | 2026-11-18*
+
+
+FLOP math is a comforting fiction for GPU scheduling, and this study of 272 real runs shows learned predictors beat it by a wide margin.
+
+
 ### Time-Series Models in the Streamhouse: A New Frontier and Use Cases
 
 *Hugging Face Blog | 2026-11-18*
 
 
 Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
-
-
-### Rumble-2-Flash: an open 0.5B speech model for 40+ languages
-
-*Hugging Face Blog | 2026-11-18*
-
-
-A 0.5B open speech model that matches a 30B model on real call-center audio suggests speech recognition is a solved enough problem to compete on cost.
-
-
-### 180B Parameters, 32GB of RAM: Pushing MoE Inference to the Limit with Transformers
-
-*Hugging Face Blog | 2026-11-18*
-
-
-Streaming MoE experts from an SSD lets a 180B model run on a 32GB laptop, and the real limit becomes speed rather than memory.
-
-
-### The Gemini app is now available on lower-memory Android devices.
-
-*Google AI Blog | 2026-11-18*
-
-
-Bringing Gemini to low-memory Android Go phones matters more than another benchmark, because hundreds of millions of new users get access.
-
-
-### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
-
-*MIT Technology Review | 2026-11-17*
-
-
-Open-source AI tied its credibility to Jensen Huang. The China chip revelations show the risk of a movement depending on one champion.
-
-
-### Research Reports
-
-*MIT Technology Review | 2026-11-17*
-
-
-This is an index page with two headlines. There is no reporting here to summarize, only links to stories that may be.
-
-
-### Hydropower hit record lows in the US Southwest this summer
-
-*MIT Technology Review | 2026-11-17*
-
-
-The Southwest's hydropower decline shows that a dam only produces electricity reliably when the climate keeps its reservoirs full.

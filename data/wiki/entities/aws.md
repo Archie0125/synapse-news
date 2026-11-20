@@ -1,11 +1,14 @@
 # AWS
 
 
-*Mentioned in 3 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
 
+
+- **AWS Releases a Free Local Emulator of AWS Built Entirely by Agents** (2026-11-20)
+  - AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
 
 - **AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account** (2026-11-18)
   - AWS tunnel endpoints make vendor access easy by exposing a whole CIDR range, but that convenience moves the security boundary from individual resources to address planning.

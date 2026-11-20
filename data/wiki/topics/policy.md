@@ -1,10 +1,18 @@
 # Policy
 
 
-*45 articles in the last 7 days*
+*24 articles in the last 7 days*
 
 
 ## Latest
+
+
+### The Download: inside the quest to make our minds immortal
+
+*MIT Technology Review | 2026-11-20*
+
+
+The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.
 
 
 ### What a billion-dollar deal says about the US battery market
@@ -15,20 +23,20 @@
 Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
 
 
+### Outage Chaos: Who Turned Off All The Computer?
+
+*EFF | 2026-11-19*
+
+
+The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
+
+
 ### Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes
 
 *EFF | 2026-11-18*
 
 
 EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
-
-
-### Outage Chaos: When Tech is too Big to Fail
-
-*EFF | 2026-11-18*
-
-
-EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 
 ### The Download: Jensen Huang’s open-source dilemma and cognitive immortality
@@ -109,11 +117,3 @@ The best idea here isn't the AI. It's admitting the model should never hold the 
 
 
 EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
-
-
-### Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving
-
-*EFF | 2026-11-16*
-
-
-EFF's holiday appeal for stock and DAF donations is ordinary nonprofit fundraising with no tech news value.

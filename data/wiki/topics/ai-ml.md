@@ -1,10 +1,50 @@
 # AI & ML
 
 
-*119 articles in the last 7 days*
+*62 articles in the last 7 days*
 
 
 ## Latest
+
+
+### The Download: inside the quest to make our minds immortal
+
+*MIT Technology Review | 2026-11-20*
+
+
+The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.
+
+
+### Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities
+
+*InfoQ | 2026-11-20*
+
+
+Meta's TLX admits Triton's abstraction stopped matching modern GPUs, so peak Blackwell performance now demands control Triton deliberately hid.
+
+
+### Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
+
+*InfoQ | 2026-11-20*
+
+
+Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
+
+
+### AWS Releases a Free Local Emulator of AWS Built Entirely by Agents
+
+*InfoQ | 2026-11-20*
+
+
+AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
+
+
+### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
+
+*Hugging Face Blog | 2026-11-20*
+
+
+Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
 
 
 ### What a billion-dollar deal says about the US battery market
@@ -29,14 +69,6 @@ A newsletter roundup where the AI Hype Index is the throwaway item, and that's a
 
 
 Keeping a liver alive for seven weeks is a real milestone, but it's still unpublished, and the breakthrough is automation, not magic.
-
-
-### QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer
-
-*InfoQ | 2026-11-19*
-
-
-Pinterest's data shows AI widens the gap between engineers: top performers gained 68% while the bottom half gained 14%, so staff engineers' real job is closing that gap.
 
 
 ### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
@@ -71,6 +103,14 @@ AI made writing code cheap. This panel argues the hard part has moved downstream
 A pleasant podcast promo about curiosity and teamwork that says nothing new or concrete about AI.
 
 
+### Introducing Tool Retrieval in the Gemini API
+
+*Google AI Blog | 2026-11-19*
+
+
+Gemini's Tool Retrieval is a quiet but important admission: stuffing hundreds of tool schemas into context was always a tax on cost, latency and accuracy.
+
+
 ### The best things in open source are built together
 
 *GitHub Blog | 2026-11-19*
@@ -85,43 +125,3 @@ GitHub's open-source love letter is mostly marketing, but 2.5 billion contributi
 
 
 A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.
-
-
-### The AI Hype Index: AI is everywhere
-
-*MIT Technology Review | 2026-11-18*
-
-
-MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
-
-
-### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
-
-*InfoQ | 2026-11-18*
-
-
-Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
-
-
-### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
-
-*InfoQ | 2026-11-18*
-
-
-Booking.com's most useful AI lesson isn't a model at all: a culture where over 75% of experiments fail is what makes its ML platforms work.
-
-
-### Why your fine-tuning job takes longer than the FLOPs say
-
-*Hugging Face Blog | 2026-11-18*
-
-
-FLOP math is a comforting fiction for GPU scheduling, and this study of 272 real runs shows learned predictors beat it by a wide margin.
-
-
-### Time-Series Models in the Streamhouse: A New Frontier and Use Cases
-
-*Hugging Face Blog | 2026-11-18*
-
-
-Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.

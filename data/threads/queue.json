@@ -2851,5 +2851,152 @@
     "status": "pending",
     "scheduled_for": "2026-11-21T00:26:30.686194+00:00",
     "queued_at": "2026-11-19T18:06:30.686194+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "Google 把 Agent Substrate 跟 gVisor 捐給 CNCF。\n\n看起來很中立。但別忘了，當年 Kubernetes 也是 Google 捐的。\n\nAI 代理 90% 以上時間在發呆，卻一直佔著狀態。誰定義「怎麼讓它睡、怎麼叫醒它」，誰就拿到下一個十年的雲端帳單。\n\nVercel 搶 UI 原語，AWS 搶本地模擬，Google 搶執行層。\n\n我賭兩年內，agent runtime 會跟 container runtime 一樣無聊，也一樣好賺。",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-20T18:05:59.393667+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T18:05:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "AI made writing code cheap. It did not make shipping it cheap.\n\nAgents write 10x the code, but your pipeline still ships at the old speed. Maintainers are drowning in AI PRs. Code health starts rotting within two months.\n\nThe bottleneck didn't vanish. It moved to review, testing and delivery.\n\nPrediction: the hottest AI dev tool of 2027 won't write code. It'll be the one that rejects it.",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-20T18:05:59.393677+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T20:25:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "不動基礎權重，27B 模型從 39% 拉到 55%，token 還省一半。\n\nHugging Face 的 harness adapter 說穿了就是：與其換更大的模型，不如教模型學會用你的工具。\n\n這對台灣的中小團隊很關鍵。前沿模型的 API 帳單你可能付不起，但一個 LoRA 你養得起。\n\n前沿模型的護城河，正被便宜的開源打法一點一點挖空。",
+    "article_url": "/zh/ai-ml/2026-11-20-introducing-harness-adapters-adapt-your-favorite-model-to-yo-zh/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-20T18:05:59.393685+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-20T22:45:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Uber cut translation cache memory by up to 90%, and P99 latency stayed under 1ms.\n\nNo new database. No rewrite. Someone opened a profiler and admitted sync.Map was the wrong tool.\n\nMost 'scale problems' are measurement problems wearing a costume.\n\nBefore your team pitches next quarter's big migration, ask one thing: has anyone actually read the flame graph?",
+    "article_url": "/en/developer-tools/2026-11-20-uber-cuts-translation-cache-memory-by-up-to-90-while-keeping-en/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-20T18:05:59.393697+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T01:05:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "Discord 放棄 Electron，用 Rust 重寫桌面版跟手機版。\n\n十年來大家都默認聊天 App 就該包一整個 Chrome，吃掉 1GB 記憶體也沒人敢吭聲。\n\n以前的理由是「工程師的時間比記憶體貴」。現在 AI 讓重寫變便宜，雲端帳單卻越來越貴，這筆帳整個翻過來了。\n\n下一個被點名的，我猜是 Slack 跟 Teams。",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-20T18:05:59.393709+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T03:25:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Everyone's fighting over where AI agents run.\n\nGoogle handed gVisor to the CNCF. Vercel wants to own the UI grammar. AWS let agents build its own emulator.\n\nMeanwhile the cheapest win is the boring one: fit the model to the harness.\n\nA 27B model jumped from 39% to 55% with half the tokens, and nobody touched the base weights.\n\nThe standards war is about lock-in. Adapters are about leverage. By 2027, leverage wins.",
+    "article_url": "/en/ai-ml/2026-11-20-introducing-harness-adapters-adapt-your-favorite-model-to-yo-en/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-20T18:05:59.393635+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T05:45:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "AI 沒讓工程師的能力變平均，反而把差距拉成鴻溝。\n\n最強的那個人配上代理，一天的產出抵得上整個團隊，主管看了很開心。\n\n但他請假那週怎麼辦？他寫的東西有誰看得懂？\n\n產出全壓在一個人身上，這不叫效率，叫單點故障。\n\nStaff 工程師該用 AI 放大的是整個團隊，不是自己的 commit 數。",
+    "article_url": "/zh/ai-ml/2026-11-19-qcon-san-francisco-2026-use-ai-to-multiply-your-team-as-a-st-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-20T18:05:59.393673+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T08:05:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Five major outages in two weeks, and the conspiracy theories are already out.\n\nThe boring truth is worse. When everything runs on a handful of clouds, one bad Tuesday looks like the apocalypse.\n\nAnd your multi-region failover? If it has never carried real traffic, it's just an expensive comment in your Terraform.\n\nWho on your team is brave enough to kill us-east-1 on purpose?",
+    "article_url": "/en/policy/2026-11-19-outage-chaos-who-turned-off-all-the-computer-en/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-20T18:05:59.393723+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T10:25:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "很多團隊以為開了 PrivateLink 就算私有網路。\n\n結果 endpoint 一開，整段 CIDR 都露出來了。\n\n災難復原也一樣：架構圖上畫了兩個區域，卻一次都沒切換過。\n\n資安和韌性最大的敵人不是駭客，是「設定完就忘了」。\n\n年底前建議做一件事：挑個星期二，真的切一次 failover。會痛，但總比讓客戶幫你測好。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-20T18:05:59.393727+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T12:45:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "全世界蓋超級電腦的速度從沒這麼快，Top500 上的新系統卻從沒這麼少。\n\n原因很簡單：最大的 AI 叢集根本懶得跑 HPL。跑分沒有商業價值，公開規模還可能洩漏戰略。\n\n計分板不再記錄最大的玩家，就不算計分板了。\n\n而那些不上榜的機房裡，GPU 幾乎都來自同一個地方：台積電。",
+    "article_url": "/zh/hardware/2026-11-19-november-2026-top500-new-systems-are-few-and-far-between-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-20T18:05:59.393731+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T15:05:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Gemini running on low-memory phones. MoE models streamed off an SSD. Tool retrieval so models stop reading manuals they never open.\n\nSee the pattern? Every big breakthrough of 2026 is about doing less.\n\nScale was the story when compute was the moat. Now the moat is cost per useful answer.\n\nThe model that wins the market next year will probably lose the benchmark.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-20T18:05:59.393693+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T17:25:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "美國選民直接用公投否決了車牌辨識系統。\n\n這件事比表面上重要。監控科技通常是悄悄採購、悄悄上線，等大家發現時，整座城市都已經裝滿了。\n\n這次是公民在源頭就說不。\n\n台灣路口的鏡頭也越來越多，但資料存多久、誰能調閱，我們真的討論過嗎？\n\n下一次地方選舉，這應該要變成政見題。",
+    "article_url": "/zh/policy/2026-11-18-voters-reject-alprs-and-surveillance-tech-at-the-ballot-box-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-20T18:05:59.393714+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T19:45:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "US batteries didn't get rescued by climate policy. They got drafted.\n\nWhen a billion-dollar deal leans on the Pentagon as its anchor backer, the business model is defense, not decarbonization.\n\nCompute is heading the same way: AI clusters skip public benchmarks, and export rules decide who gets chips.\n\nHardware used to follow science and markets. Now it follows the threat assessment.\n\nNext to get drafted: the power grid.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-20T18:05:59.393735+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T22:05:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Media mergers. Easier patent injunctions. Flock cameras on every corner. A handful of clouds running everything.\n\nEach sounds like a separate policy fight. Together they tell one story: fewer chokepoints, more control, less room for users to walk away.\n\nOpen ecosystems don't die from one dramatic ruling. They die from a hundred reasonable-sounding consolidations.\n\nThe next antitrust fight won't be about prices. It'll be about exits.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-20T18:05:59.393719+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T00:25:59.396993+00:00",
+    "queued_at": "2026-11-20T18:05:59.396993+00:00"
   }
 ]

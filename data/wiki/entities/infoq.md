@@ -1,11 +1,17 @@
 # InfoQ
 
 
-*Mentioned in 2 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
 
+
+- **Presentation: Modernising Retail at Scale: Architecting a Cloud‑to‑Edge Platform for a Global Enterprise** (2026-11-20)
+  - Tesco's modernization talk offers real scale, with 5,000 stores and 6,000 technologists, but the excerpt reads more like a career story than a transferable architecture lesson.
+
+- **Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover** (2026-11-20)
+  - This failover guide's best line is its bluntest: a passive backup region that never carries real traffic is just an untested hypothesis wearing a reliability badge.
 
 - **Presentation: AI-Assisted Software Delivery: From Code to Production** (2026-11-19)
   - AI made writing code cheap. This panel argues the hard part has moved downstream to testing, securing and operating it, and that's where teams aren't ready.

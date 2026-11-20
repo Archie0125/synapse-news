@@ -1,10 +1,42 @@
 # Industry
 
 
-*129 articles in the last 7 days*
+*25 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Uber Cuts Translation Cache Memory by up to 90% While Keeping P99 Latency Below 1 MS
+
+*InfoQ | 2026-11-20*
+
+
+Uber's 90% memory cut came from boring engineering: profiling, swapping a fancy concurrent map for a plain one, and moving cold data to disk.
+
+
+### Presentation: Modernising Retail at Scale: Architecting a Cloud‑to‑Edge Platform for a Global Enterprise
+
+*InfoQ | 2026-11-20*
+
+
+Tesco's modernization talk offers real scale, with 5,000 stores and 6,000 technologists, but the excerpt reads more like a career story than a transferable architecture lesson.
+
+
+### Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover
+
+*InfoQ | 2026-11-20*
+
+
+This failover guide's best line is its bluntest: a passive backup region that never carries real traffic is just an untested hypothesis wearing a reliability badge.
+
+
+### November 2026 Top500 New Systems Are Few and Far Between
+
+*ServeTheHome | 2026-11-19*
+
+
+The Top500 is losing relevance: just 28 new systems signals that the real compute buildout is happening in AI clusters that no longer bother running HPL.
 
 
 ### What a billion-dollar deal says about the US battery market
@@ -23,20 +55,12 @@ Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon
 A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
 
 
-### QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer
+### Outage Chaos: Who Turned Off All The Computer?
 
-*InfoQ | 2026-11-19*
-
-
-Pinterest's data shows AI widens the gap between engineers: top performers gained 68% while the bottom half gained 14%, so staff engineers' real job is closing that gap.
+*EFF | 2026-11-19*
 
 
-### The AI Hype Index: AI is everywhere
-
-*MIT Technology Review | 2026-11-18*
-
-
-MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
+The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
 
 
 ### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
@@ -61,22 +85,6 @@ LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoup
 
 
 Running IBM's time-series models inside Confluent's data streams on CPUs targets the real enterprise problem, which is that a forecast is useless once it arrives too late.
-
-
-### Outage Chaos: When Tech is too Big to Fail
-
-*EFF | 2026-11-18*
-
-
-EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
-
-
-### NVIDIA Announces Rubin HPC: Science-Focused Server GPU to Arrive in 2028
-
-*ServeTheHome | 2026-11-17*
-
-
-NVIDIA is returning to scientific computing with Rubin HPC, but shipping in 2028 means AMD and Intel keep the market for two more years.
 
 
 ### Ten Years On, Google Updates the SRE Book for the AI Era
@@ -157,11 +165,3 @@ A sponsored piece repeating the enterprise-AI script: fix your data first, gover
 
 
 A 20% gain sounds modest. What makes Uber's legal agent worth studying is that it learns from lawyers' actual edits, not from a pile of prompts.
-
-
-### Article: Governed Autonomous Intelligence for Mission-Critical Utility
-
-*InfoQ | 2026-11-16*
-
-
-The best idea here isn't the AI. It's admitting the model should never hold the keys, and that agents should earn autonomy one action class at a time.

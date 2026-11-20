@@ -1,10 +1,42 @@
 # Open Source
 
 
-*34 articles in the last 7 days*
+*25 articles in the last 7 days*
 
 
 ## Latest
+
+
+### QCon San Francisco 2026: The Future of Apache Iceberg
+
+*InfoQ | 2026-11-20*
+
+
+Iceberg V4 is refreshingly honest about V3's mistakes, and adding vector data types signals open table formats now want a seat in the AI data stack.
+
+
+### Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
+
+*InfoQ | 2026-11-20*
+
+
+Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
+
+
+### AWS Releases a Free Local Emulator of AWS Built Entirely by Agents
+
+*InfoQ | 2026-11-20*
+
+
+AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
+
+
+### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
+
+*Hugging Face Blog | 2026-11-20*
+
+
+Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
 
 
 ### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
@@ -133,35 +165,3 @@ GitHub's Agent Host Protocol admits the real bottleneck for long-running agents 
 
 
 The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.
-
-
-### Podcast: Getting CRA Compliant Hardens the Code and Gets Your Company Closer to Digital Sovereignty
-
-*InfoQ | 2026-11-16*
-
-
-The EU's CRA is turning supply-chain security from a nice-to-have into a legal duty, and OpenSSF wants open-source tooling to be the way companies comply.
-
-
-### Java News Roundup: Lazy Constants, Spring for Apache Pulsar, GlassFish, Hibernate, TomEE, Seed4J
-
-*InfoQ | 2026-11-16*
-
-
-A fourth preview of Lazy Constants with no changes shows Java's caution at its most extreme, while Spring AI and TornadoVM jitLLM quietly show where the ecosystem is heading.
-
-
-### AWS Open-Sources Emulator for Local Testing of 200+ Services by Coding Agents
-
-*InfoQ | 2026-11-16*
-
-
-AWS building an emulator for coding agents, largely with agents, is the real story. Fast local feedback loops matter more for AI-written code than smarter models do.
-
-
-### Alpine Linux Users Urged to Patch OpenSSH Authentication Flaw
-
-*InfoQ | 2026-11-16*
-
-
-A 257-character password logging into root sounds absurd, and that's the lesson. Narrow edge-case bugs become real breaches once attackers find default images that match.

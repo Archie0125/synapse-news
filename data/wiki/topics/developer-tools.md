@@ -1,18 +1,74 @@
 # Dev Tools
 
 
-*126 articles in the last 7 days*
+*74 articles in the last 7 days*
 
 
 ## Latest
 
 
-### QCon San Francisco 2026: Use AI to Multiply Your Team as a Staff Engineer
+### Uber Cuts Translation Cache Memory by up to 90% While Keeping P99 Latency Below 1 MS
 
-*InfoQ | 2026-11-19*
+*InfoQ | 2026-11-20*
 
 
-Pinterest's data shows AI widens the gap between engineers: top performers gained 68% while the bottom half gained 14%, so staff engineers' real job is closing that gap.
+Uber's 90% memory cut came from boring engineering: profiling, swapping a fancy concurrent map for a plain one, and moving cold data to disk.
+
+
+### QCon San Francisco 2026: The Future of Apache Iceberg
+
+*InfoQ | 2026-11-20*
+
+
+Iceberg V4 is refreshingly honest about V3's mistakes, and adding vector data types signals open table formats now want a seat in the AI data stack.
+
+
+### Presentation: Modernising Retail at Scale: Architecting a Cloud‑to‑Edge Platform for a Global Enterprise
+
+*InfoQ | 2026-11-20*
+
+
+Tesco's modernization talk offers real scale, with 5,000 stores and 6,000 technologists, but the excerpt reads more like a career story than a transferable architecture lesson.
+
+
+### Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities
+
+*InfoQ | 2026-11-20*
+
+
+Meta's TLX admits Triton's abstraction stopped matching modern GPUs, so peak Blackwell performance now demands control Triton deliberately hid.
+
+
+### Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
+
+*InfoQ | 2026-11-20*
+
+
+Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
+
+
+### AWS Releases a Free Local Emulator of AWS Built Entirely by Agents
+
+*InfoQ | 2026-11-20*
+
+
+AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
+
+
+### Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover
+
+*InfoQ | 2026-11-20*
+
+
+This failover guide's best line is its bluntest: a passive backup region that never carries real traffic is just an untested hypothesis wearing a reliability badge.
+
+
+### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
+
+*Hugging Face Blog | 2026-11-20*
+
+
+Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
 
 
 ### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
@@ -45,51 +101,3 @@ AI made writing code cheap. This panel argues the hard part has moved downstream
 
 
 A small project beating Mono AOT at C# on WebAssembly is a real achievement, though it is winning on its own benchmarks so far.
-
-
-### .NET 11 : ASP.NET Core: Union Type Support, OpenAPI 3.2 by Default and Blazor AI Components
-
-*InfoQ | 2026-11-19*
-
-
-ASP.NET Core in .NET 11 is a solid, unglamorous upgrade, but the default OpenAPI 3.2 switch is a breaking change teams shouldn't ignore.
-
-
-### Discord Rewrites Desktop and Mobile Clients in Rust Using Zed's GPU-Accelerated Rendering Framework
-
-*InfoQ | 2026-11-19*
-
-
-Discord dropping Electron for Rust and GPUI is the boldest native-app bet in years, and it could make bloated desktop apps feel indefensible.
-
-
-### The best things in open source are built together
-
-*GitHub Blog | 2026-11-19*
-
-
-GitHub's open-source love letter is mostly marketing, but 2.5 billion contributions show AI agents are inflating activity faster than communities can absorb it.
-
-
-### Vercel Releases UI SDK for Agents to Compose UI from Reusable Behaviors
-
-*InfoQ | 2026-11-18*
-
-
-Vercel's UI SDK is a bet that AI agents will build front ends from behavior primitives, which makes accessibility and interaction logic the real product rather than the components.
-
-
-### Presentation: Behind Booking.com's AI Evolution: The Unpolished Story
-
-*InfoQ | 2026-11-18*
-
-
-Booking.com's most useful AI lesson isn't a model at all: a culture where over 75% of experiments fail is what makes its ML platforms work.
-
-
-### LinkedIn Cuts Daily Spark Shuffle Fetch Failures from 750 to 20 with Apache Celeborn
-
-*InfoQ | 2026-11-18*
-
-
-LinkedIn's Celeborn move shows the real win in big-data infrastructure is decoupling shuffle from compute, and its own Magnet project is the thing it replaced.

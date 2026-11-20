@@ -1,11 +1,14 @@
 # Hugging Face
 
 
-*Mentioned in 8 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
 
+
+- **Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost** (2026-11-20)
+  - Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
 
 - **Why your fine-tuning job takes longer than the FLOPs say** (2026-11-18)
   - FLOP math is a comforting fiction for GPU scheduling, and this study of 272 real runs shows learned predictors beat it by a wide margin.
@@ -21,12 +24,3 @@
 
 - **EFF’s AI Cybersecurity Policy Framework** (2026-11-16)
   - EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
-
-- **llama.cpp v1.0.0 : A stronger foundation for the local AI ecosystem** (2026-11-13)
-  - llama.cpp v1.0.0 matters less as a feature milestone than as a promise that local AI developers can finally build on clearer compatibility boundaries.
-
-- **Jensen Huang’s exit puts Nvidia’s support for open source in question** (2026-11-12)
-  - Nvidia’s open-source commitment now faces its clearest test: whether it was durable strategy or merely Jensen Huang’s useful counterweight to frontier labs.
-
-- **Edge0-145B: Frontier AI Capabilities on Your Own Computer** (2026-11-12)
-  - Edge0’s local 145B claim could reset on-device AI economics, but extraordinary memory and speed numbers deserve independent reproduction before celebration.

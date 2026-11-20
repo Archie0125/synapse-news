@@ -7,14 +7,14 @@
 ## Recent Mentions
 
 
+- **The Download: inside the quest to make our minds immortal** (2026-11-20)
+  - The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.
+
 - **The Download: a living liver, a billion-dollar battery deal, and AI hype** (2026-11-19)
   - A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
 
 - **The Download: AI learns to smell and hydropower struggles** (2026-11-18)
   - A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.
-
-- **The AI Hype Index: AI is everywhere** (2026-11-18)
-  - MIT Technology Review's hype index gets the vibe right, since AI now shows up everywhere uninvited, but a vibe check is no substitute for measuring what actually works.
 
 - **Research Reports** (2026-11-17)
   - This is an index page with two headlines. There is no reporting here to summarize, only links to stories that may be.

@@ -1,7 +1,7 @@
 # GitHub
 
 
-*Mentioned in 7 articles*
+*Mentioned in 4 articles*
 
 
 ## Recent Mentions
@@ -18,12 +18,3 @@
 
 - **GitHub Rebuilds the Copilot App's Diff Surface to Open Million-Line Pull Requests Without Jank** (2026-11-16)
   - GitHub's million-line diff work is impressive engineering, but it also confirms the uncomfortable truth that AI is generating more code than humans can review.
-
-- **IceWM** (2026-11-13)
-  - IceWM’s longevity proves that speed, predictability and low resource use remain genuine features even as mainstream desktops chase heavier visual polish.
-
-- **Edge0-145B: Frontier AI Capabilities on Your Own Computer** (2026-11-12)
-  - Edge0’s local 145B claim could reset on-device AI economics, but extraordinary memory and speed numbers deserve independent reproduction before celebration.
-
-- **Build once, run on any agent: A practical guide to agent skills** (2026-11-12)
-  - Agent skills can turn tribal knowledge into reusable infrastructure, but portability ends where tools, credentials and permissions differ.

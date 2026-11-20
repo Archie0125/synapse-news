@@ -1,10 +1,26 @@
 # Cybersecurity
 
 
-*30 articles in the last 7 days*
+*12 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
+
+*InfoQ | 2026-11-20*
+
+
+Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
+
+
+### Outage Chaos: Who Turned Off All The Computer?
+
+*EFF | 2026-11-19*
+
+
+The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
 
 
 ### AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account
@@ -21,14 +37,6 @@ AWS tunnel endpoints make vendor access easy by exposing a whole CIDR range, but
 
 
 EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
-
-
-### Outage Chaos: When Tech is too Big to Fail
-
-*EFF | 2026-11-18*
-
-
-EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 
 ### Maintainers don’t need more AI bug reports. They need fixes.
@@ -93,75 +101,3 @@ Uber is right that IAM can't stop a rogue agent. Its framework treats behavior a
 
 
 Cloudflare's Private Origins is aimed at the MCP servers and agent backends that were never built to face the internet but now have to.
-
-
-### Bitdefender Antivirus Plus Review: Undercutting the Competition
-
-*Wired | 2026-11-13*
-
-
-Bitdefender's strong lab scores make its value pitch credible, but a dated Mac app and 700-MB footprint keep it from being an effortless recommendation.
-
-
-### How Shanghai fund manager Kang Wei introduced his wife Alice Huang to Jensen and built $7.5 billion Nvidia AI GPU smuggling operation
-
-*Tom's Hardware | 2026-11-13*
-
-
-The explosive $7.5 billion narrative raises serious questions, but personal relationships are not substitutes for evidence of a coordinated smuggling operation.
-
-
-### Dropbox Shares How Its In-House Cookie Auditor Tests Consent Behaviour Across 200+ Web Surfaces
-
-*InfoQ | 2026-11-13*
-
-
-Dropbox shows that privacy compliance only scales when consent is tested like production code, not treated as a legal checkbox.
-
-
-### You can now tempt fate and give your banking information to ChatGPT
-
-*Engadget | 2026-11-13*
-
-
-ChatGPT Wallet makes agentic shopping practical, but biometric approval cannot eliminate the deeper risk of an AI choosing the wrong product or seller.
-
-
-### Bloomberg details web of Chinese AI companies with smuggled NVIDIA chips linked to Alice Huang
-
-*Engadget | 2026-11-13*
-
-
-Alleged chip-smuggling networks show export controls are only as strong as reseller tracing and end-use enforcement, not the rules written in Washington.
-
-
-### Your MCP Scanner Passed. Would Your Agent Still Follow a Poisoned Tool? A Canary Method for Testing AI Agents
-
-*Dev.to | 2026-11-13*
-
-
-Static MCP scanning is necessary but incomplete: only behavioral canaries reveal whether your exact agent stack turns poisoned instructions into real actions.
-
-
-### VITI Magazine FAQ: BIA for Dummies & Running an Ed25519 BIGF Gate in 50 Lines of Python
-
-*Dev.to | 2026-11-13*
-
-
-BIGF makes agent governance refreshingly concrete, but three thresholds and a signed token are a starting control—not a complete safety system.
-
-
-### Node.js Account Deletion: Verified GDPR Erasure for User Avatar Images
-
-*Dev.to | 2026-11-13*
-
-
-A successful DELETE response is not GDPR erasure; defensible deletion requires a complete asset ledger, read-back verification, and durable evidence.
-
-
-### I Stopped Believing AI Coding Claims. Now I Measure Them.
-
-*Dev.to | 2026-11-13*
-
-
-Public experiments are the right antidote to AI-coding hype, though paywalling raw data weakens the project’s promise of reproducible accountability.

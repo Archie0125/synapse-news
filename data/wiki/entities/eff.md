@@ -7,11 +7,11 @@
 ## Recent Mentions
 
 
+- **Outage Chaos: Who Turned Off All The Computer?** (2026-11-19)
+  - The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
+
 - **Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes** (2026-11-18)
   - EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.
-
-- **Outage Chaos: When Tech is too Big to Fail** (2026-11-18)
-  - EFF is right that outages are now a market-structure problem, not just an engineering one, but antitrust is a slow cure for fast failures.
 
 - **The Paramount-Warner Brothers Deal Could Usher in Another Age of Lost Media** (2026-11-17)
   - The Paramount–Warner Bros. merger is less a Hollywood story than a warning: when culture lives only behind subscriptions, consolidation means quietly erasing it.

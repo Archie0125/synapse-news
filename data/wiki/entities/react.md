@@ -1,7 +1,7 @@
 # React
 
 
-*Mentioned in 3 articles*
+*Mentioned in 2 articles*
 
 
 ## Recent Mentions
@@ -12,6 +12,3 @@
 
 - **Qwik 2.0 RC: Replaces HTML Comment Markers for Faster Reactivity and Out-of-Order Streaming** (2026-11-17)
   - Qwik 2.0 RC's benchmarks beat React and Vue, but nearly three years of waiting for a release candidate raises the question of whether resumability can win mindshare in time.
-
-- **One of the amazing react feature!!** (2026-11-13)
-  - React Context is a clean escape from prop drilling, but treating it as universal state management merely replaces visible plumbing with invisible coupling.

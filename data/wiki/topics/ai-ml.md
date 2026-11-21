@@ -1,10 +1,50 @@
 # AI & ML
 
 
-*62 articles in the last 7 days*
+*71 articles in the last 7 days*
 
 
 ## Latest
+
+
+### QCon San Francisco 2026: Scaling Tech by Aligning Humans
+
+*InfoQ | 2026-11-21*
+
+
+Netflix's lesson from scaling AI agents is that the bottleneck was getting people aligned, not the code.
+
+
+### Hebbia sees improvements in financial research with GPT-6 Astra
+
+*OpenAI Blog | 2026-11-20*
+
+
+Hebbia's GPT-6 Astra numbers look impressive, but a vendor-published customer story with unnamed competitors is marketing, not proof.
+
+
+### Combatting adversarial distillation
+
+*OpenAI Blog | 2026-11-20*
+
+
+OpenAI presents anti-distillation as a safety measure, and it is, but locking down chain-of-thought also protects its competitive moat.
+
+
+### Can AI help scientists identify promising drug candidates?
+
+*OpenAI Blog | 2026-11-20*
+
+
+OpenAI's MedChemBench shows that newer models barely improve on the previous generation, and the hardest step, choosing which compounds to test, remains weakest.
+
+
+### The most misunderstood graph in AI just got a major update
+
+*MIT Technology Review | 2026-11-20*
+
+
+METR's updated chart shows AI still improving exponentially on checkable tasks, but judgment-heavy work is where the hype outruns reality.
 
 
 ### The Download: inside the quest to make our minds immortal
@@ -39,12 +79,12 @@ Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land gr
 AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
 
 
-### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
+### Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup
 
 *Hugging Face Blog | 2026-11-20*
 
 
-Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
+Inkling 2 Mini runs some layers three times to act bigger than it is, a clever local-AI trick that so far rests mostly on vibe tests.
 
 
 ### What a billion-dollar deal says about the US battery market
@@ -77,51 +117,3 @@ Keeping a liver alive for seven weeks is a real milestone, but it's still unpubl
 
 
 AI coding's speed boost is a loan, not a gift: messy code eats the gains within two months, so code health is now an AI cost issue.
-
-
-### Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)
-
-*InfoQ | 2026-11-19*
-
-
-Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.
-
-
-### Presentation: AI-Assisted Software Delivery: From Code to Production
-
-*InfoQ | 2026-11-19*
-
-
-AI made writing code cheap. This panel argues the hard part has moved downstream to testing, securing and operating it, and that's where teams aren't ready.
-
-
-### Walter Isaacson on curiosity and creativity in the AI age.
-
-*Google AI Blog | 2026-11-19*
-
-
-A pleasant podcast promo about curiosity and teamwork that says nothing new or concrete about AI.
-
-
-### Introducing Tool Retrieval in the Gemini API
-
-*Google AI Blog | 2026-11-19*
-
-
-Gemini's Tool Retrieval is a quiet but important admission: stuffing hundreds of tool schemas into context was always a tax on cost, latency and accuracy.
-
-
-### The best things in open source are built together
-
-*GitHub Blog | 2026-11-19*
-
-
-GitHub's open-source love letter is mostly marketing, but 2.5 billion contributions show AI agents are inflating activity faster than communities can absorb it.
-
-
-### The Download: AI learns to smell and hydropower struggles
-
-*MIT Technology Review | 2026-11-18*
-
-
-A newsletter roundup that repackages the Osmo smell-AI story alongside unrelated hydropower news; the substance lives in the standalone articles.

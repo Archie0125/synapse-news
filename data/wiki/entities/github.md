@@ -1,11 +1,14 @@
 # GitHub
 
 
-*Mentioned in 4 articles*
+*Mentioned in 5 articles*
 
 
 ## Recent Mentions
 
+
+- **Grafana 13.3 Adds Shared Dashboard Variables and Notebooks** (2026-11-21)
+  - Grafana took five years to fix a problem users flagged in 2021. Shared variables are overdue, and Notebooks are the more interesting bet.
 
 - **The best things in open source are built together** (2026-11-19)
   - GitHub's open-source love letter is mostly marketing, but 2.5 billion contributions show AI agents are inflating activity faster than communities can absorb it.

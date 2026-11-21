@@ -1,10 +1,18 @@
 # Cybersecurity
 
 
-*12 articles in the last 7 days*
+*13 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Combatting adversarial distillation
+
+*OpenAI Blog | 2026-11-20*
+
+
+OpenAI presents anti-distillation as a safety measure, and it is, but locking down chain-of-thought also protects its competitive moat.
 
 
 ### Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale
@@ -15,12 +23,12 @@
 Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
 
 
-### Outage Chaos: Who Turned Off All The Computer?
+### EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill
 
-*EFF | 2026-11-19*
+*EFF | 2026-11-20*
 
 
-The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
+Burying Section 702 renewal in a must-pass bill would let Congress dodge a surveillance debate it has already failed to settle.
 
 
 ### AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account

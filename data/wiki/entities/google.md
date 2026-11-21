@@ -1,11 +1,14 @@
 # Google
 
 
-*Mentioned in 6 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
 
+
+- **How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug** (2026-11-21)
+  - Google's GKE outage needed three separate bugs to line up, a reminder that 'it's probably the network' is sometimes literally true, down to the kernel.
 
 - **Google Donates Agent Substrate and gVisor to the CNCF to Secure AI Agents at Scale** (2026-11-20)
   - Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.

@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
-- **Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost** (2026-11-20)
-  - Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
+- **Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup** (2026-11-20)
+  - Inkling 2 Mini runs some layers three times to act bigger than it is, a clever local-AI trick that so far rests mostly on vibe tests.
 
 - **Why your fine-tuning job takes longer than the FLOPs say** (2026-11-18)
   - FLOP math is a comforting fiction for GPU scheduling, and this study of 272 real runs shows learned predictors beat it by a wide margin.

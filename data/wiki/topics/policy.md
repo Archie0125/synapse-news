@@ -15,20 +15,20 @@
 The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.
 
 
+### EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill
+
+*EFF | 2026-11-20*
+
+
+Burying Section 702 renewal in a must-pass bill would let Congress dodge a surveillance debate it has already failed to settle.
+
+
 ### What a billion-dollar deal says about the US battery market
 
 *MIT Technology Review | 2026-11-19*
 
 
 Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon funding shows the motive has shifted from climate to geopolitics.
-
-
-### Outage Chaos: Who Turned Off All The Computer?
-
-*EFF | 2026-11-19*
-
-
-The November outage wave feels like a coordinated collapse, but EFF rightly warns that media pattern-seeking may be inflating a story about fragile, concentrated infrastructure.
 
 
 ### Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes

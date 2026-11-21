@@ -2998,5 +2998,152 @@
     "status": "pending",
     "scheduled_for": "2026-11-22T00:25:59.396993+00:00",
     "queued_at": "2026-11-20T18:05:59.396993+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "AI made writing code nearly free.\n\nIt did not make reviewing, testing, securing, or operating that code any cheaper.\n\nTeams pumping out 10x more code through the same deploy pipeline aren't 10x faster. They're building a 10x bigger pile of stuff nobody fully understands.\n\nThe bottleneck moved downstream. Most orgs are still measuring upstream.\n\nPrediction: 2027's hottest AI dev tool won't write code. It'll delete it.",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-21T18:05:14.977456+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T18:05:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "DDR6 頻寬提升 2.35 倍，DIMM 模組窄了 44%。\n\n重點不是變快，而是連記憶體條本身都要重新設計了。\n\nAI 時代真正卡脖子的早就不是 FLOPs，而是記憶體頻寬。只拿算力估訓練時間的團隊，幾乎都估得太樂觀。\n\n對台灣的模組廠和板廠來說，這是一次規格大洗牌，產線、測試、主機板生態都得跟著換。\n\n誰先吃下 DDR6 的設計紅利，誰就站上下一輪 AI 伺服器供應鏈的前排。",
+    "article_url": "/zh/hardware/2026-11-20-jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-zh/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-21T18:05:14.977491+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T20:25:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "For a decade we accepted that a chat app needs an entire browser to run.\n\nDiscord just moved off Electron to Rust and Zed's GPUI. That's not a framework swap. It's a statement.\n\nThe twist: Rust's strict compiler is the perfect reviewer for AI agents, so rewrites that used to take years are getting a lot cheaper.\n\nThe \"Electron is good enough\" era is ending. Slack, you're up.",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-21T18:05:14.977499+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-21T22:45:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "AI 讓最強的工程師一個人抵一整個團隊。\n\n聽起來很爽，但這叫單點故障，不叫生產力。\n\n程式碼變便宜了，成本沒消失，只是搬去 code review、測試、資安、維運，最後全部壓在那個最強的人身上。\n\nQCon 這場講 Staff 工程師怎麼用 AI，重點在「放大團隊」，不是放大自己。\n\n我賭明年最搶手的不是會用 AI 寫 code 的人，是審得動 AI code 的人。",
+    "article_url": "/zh/ai-ml/2026-11-19-qcon-san-francisco-2026-use-ai-to-multiply-your-team-as-a-st-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-21T18:05:14.977411+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T01:05:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "Google 把 gVisor 和 Agent Substrate 捐給 CNCF。\n\n看起來很大方，但別忘了 Kubernetes 當年也是這樣走過來的。\n\nAI 代理 90% 以上時間都在發呆，卻還佔著狀態。誰來定義代理怎麼睡、怎麼醒、怎麼被關進沙盒，誰就決定企業代理跑在哪裡。\n\n掛上 CNCF 招牌，標準看起來就很中立。但寫出第一版規格的人，永遠最清楚怎麼在自家雲上跑得最順。\n\n三年後回頭看，這次捐贈就是 agent 時代的 K8s 時刻。",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-21T18:05:14.977467+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T03:25:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "AI gets good at whatever you can grade automatically.\n\nCode that passes tests. Molecules it can explain after the fact. Benchmarks with answer keys.\n\nPicking which molecule to make next? Deciding which project to kill? That curve is still a lot slower.\n\nMETR's updated chart and MedChemBench point the same way: the gap isn't intelligence, it's verifiability.\n\nIf your job can't be auto-graded, you have more runway than the headlines suggest.",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-21T18:05:14.977477+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T05:45:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "不動基礎權重，27B 模型分數從 39% 拉到 55%，token 還省一半。\n\nHugging Face 的 Harness Adapter 證明一件事：很多時候不是模型太笨，是它跟你的 agent 框架不合。\n\n前沿模型在拚參數和算力，開源社群在拚「適配」，後者便宜太多了。\n\n明年企業選模型，問的不會是「哪個最強」，而是「哪個調得動」。",
+    "article_url": "/zh/ai-ml/2026-11-20-introducing-harness-adapters-adapt-your-favorite-model-to-yo-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-21T18:05:14.977480+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T08:05:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Hebbia 用 GPT-6 Astra 做金融研究，效能「顯著提升」。\n\n但這是廠商案例，不是獨立評測。\n\n真正值得看的不是分析變得多聰明，而是簡報上每個數字都能點回原始文件。能被驗證，投行才願意付錢。\n\nAI 在能檢查對錯的事情上進步飛快，在需要判斷的地方還在原地踏步。\n\n下次看到「顯著提升」，先問一句：分數是誰打的？",
+    "article_url": "/zh/ai-ml/2026-11-20-hebbia-sees-improvements-in-financial-research-with-gpt-6-as-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-21T18:05:14.977473+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T10:25:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "OpenAI is locking down chain-of-thought to stop \"adversarial distillation.\"\n\nIt's framed as safety. It's also a very convenient moat.\n\nSmall open models keep closing the gap with looped layers and smarter post-training. Hiding your reasoning traces is how you slow down the copycats.\n\nBoth things can be true. Only one of them gets a blog post.\n\nGive it a year before some lab calls its pricing strategy an \"alignment measure.\"",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-21T18:05:14.977488+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T12:45:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Your disaster recovery plan has never recovered from a disaster.\n\nUntil your second region carries real production traffic, it's just a very expensive comment in your Terraform.\n\nThat's why observability is moving from passive dashboards to the control plane. Grafana adding shared variables and notebooks sounds boring, but config drift is exactly what burns you mid-incident.\n\nThe best SRE teams of 2027 will fail over on a Tuesday afternoon. On purpose.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-21T18:05:14.977504+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T15:05:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "Everyone's racing to scale AI agents.\n\nNetflix found the hard part wasn't the agents. It was getting teams to agree on what the agents should do, who owns them, and what \"done\" means.\n\nRuntimes and sandboxes are turning into commodity infrastructure. Org alignment isn't, and nobody's donating that to the CNCF.\n\nThe companies that win the agent era will look boring from the outside: fewer tools, more agreements.",
+    "article_url": "/en/developer-tools/2026-11-21-qcon-san-francisco-2026-scaling-tech-by-aligning-humans-en/",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-21T18:05:14.977464+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T17:25:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "Triton promised you'd never have to think like CUDA again.\n\nMeta's TLX is the polite admission that on Blackwell, you still do. Just in Python.\n\nAbstractions work great until the hardware gets weird, and AI hardware is getting very weird: bandwidth limits, memory hierarchies, chip-specific features.\n\nThe \"write once, run fast everywhere\" dream is dying one GPU generation at a time.\n\nNext casualty: every roadmap built on pure FLOP math.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-21T18:05:14.977494+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T19:45:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Uber 翻譯快取的記憶體用量砍了九成，P99 還壓在 1ms 以下。\n\n沒換資料庫，也沒重寫架構，就是認真看 profiler，承認 sync.Map 用錯地方。\n\n大家都在吵要不要用 Rust 重寫，但多數「效能問題」其實是沒量測清楚的問題。\n\n效能重新變成競爭力是真的，但第一步永遠是先量，不是先換語言。\n\n你家服務上一次有人打開 profiler，是哪一季的事？",
+    "article_url": "/zh/developer-tools/2026-11-20-uber-cuts-translation-cache-memory-by-up-to-90-while-keeping-zh/",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-21T18:05:14.977497+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T22:05:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "每一層都通過了自己的測試，整個系統還是掛了。\n\nGoogle GKE 的 API timeout，最後追到 Linux kernel 的 TCP bug。沒有哪個元件單獨壞掉，壞的是元件之間的互動。\n\n現代雲端的可靠性，從來不是把每一層的 SLA 加起來就好。\n\n這波大斷線也一樣：沒被真實流量驗證過的韌性，都只是假設。\n\n下一次大規模斷線，八成又是某個「不可能出事」的底層。",
+    "article_url": "/zh/policy/2026-11-19-outage-chaos-who-turned-off-all-the-computer-zh/",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-21T18:05:14.977501+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T00:25:14.981090+00:00",
+    "queued_at": "2026-11-21T18:05:14.981090+00:00"
   }
 ]

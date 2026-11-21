@@ -1,18 +1,34 @@
 # Dev Tools
 
 
-*74 articles in the last 7 days*
+*73 articles in the last 7 days*
 
 
 ## Latest
 
 
-### Uber Cuts Translation Cache Memory by up to 90% While Keeping P99 Latency Below 1 MS
+### QCon San Francisco 2026: Scaling Tech by Aligning Humans
 
-*InfoQ | 2026-11-20*
+*InfoQ | 2026-11-21*
 
 
-Uber's 90% memory cut came from boring engineering: profiling, swapping a fancy concurrent map for a plain one, and moving cold data to disk.
+Netflix's lesson from scaling AI agents is that the bottleneck was getting people aligned, not the code.
+
+
+### How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug
+
+*InfoQ | 2026-11-21*
+
+
+Google's GKE outage needed three separate bugs to line up, a reminder that 'it's probably the network' is sometimes literally true, down to the kernel.
+
+
+### Grafana 13.3 Adds Shared Dashboard Variables and Notebooks
+
+*InfoQ | 2026-11-21*
+
+
+Grafana took five years to fix a problem users flagged in 2021. Shared variables are overdue, and Notebooks are the more interesting bet.
 
 
 ### QCon San Francisco 2026: The Future of Apache Iceberg
@@ -63,14 +79,6 @@ AWS's agent-written emulator is a bold proof of concept, but '200+ services' mea
 This failover guide's best line is its bluntest: a passive backup region that never carries real traffic is just an untested hypothesis wearing a reliability badge.
 
 
-### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
-
-*Hugging Face Blog | 2026-11-20*
-
-
-Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
-
-
 ### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
 
 *InfoQ | 2026-11-19*
@@ -85,19 +93,3 @@ AI coding's speed boost is a loan, not a gift: messy code eats the gains within 
 
 
 Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.
-
-
-### Presentation: AI-Assisted Software Delivery: From Code to Production
-
-*InfoQ | 2026-11-19*
-
-
-AI made writing code cheap. This panel argues the hard part has moved downstream to testing, securing and operating it, and that's where teams aren't ready.
-
-
-### NetWasm 0.10 Speeds Up C# on WebAssembly, Now Faster Than Mono AOT
-
-*InfoQ | 2026-11-19*
-
-
-A small project beating Mono AOT at C# on WebAssembly is a real achievement, though it is winning on its own benchmarks so far.

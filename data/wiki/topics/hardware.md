@@ -7,20 +7,20 @@
 ## Latest
 
 
+### JEDEC Previews DDR6 Memory Standard: 2.35x More Bandwidth, 44% Narrower DIMMs
+
+*ServeTheHome | 2026-11-20*
+
+
+DDR6 can't get enough bandwidth from faster pins alone, so JEDEC is redesigning the DIMM itself, a sign that memory is now the bottleneck.
+
+
 ### Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities
 
 *InfoQ | 2026-11-20*
 
 
 Meta's TLX admits Triton's abstraction stopped matching modern GPUs, so peak Blackwell performance now demands control Triton deliberately hid.
-
-
-### November 2026 Top500 New Systems Are Few and Far Between
-
-*ServeTheHome | 2026-11-19*
-
-
-The Top500 is losing relevance: just 28 new systems signals that the real compute buildout is happening in AI clusters that no longer bother running HPL.
 
 
 ### What a billion-dollar deal says about the US battery market

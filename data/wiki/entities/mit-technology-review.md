@@ -1,11 +1,14 @@
 # MIT Technology Review
 
 
-*Mentioned in 6 articles*
+*Mentioned in 7 articles*
 
 
 ## Recent Mentions
 
+
+- **The most misunderstood graph in AI just got a major update** (2026-11-20)
+  - METR's updated chart shows AI still improving exponentially on checkable tasks, but judgment-heavy work is where the hype outruns reality.
 
 - **The Download: inside the quest to make our minds immortal** (2026-11-20)
   - The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.

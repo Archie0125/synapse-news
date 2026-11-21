@@ -1,10 +1,26 @@
 # Products
 
 
-*7 articles in the last 7 days*
+*9 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Grafana 13.3 Adds Shared Dashboard Variables and Notebooks
+
+*InfoQ | 2026-11-21*
+
+
+Grafana took five years to fix a problem users flagged in 2021. Shared variables are overdue, and Notebooks are the more interesting bet.
+
+
+### Hebbia sees improvements in financial research with GPT-6 Astra
+
+*OpenAI Blog | 2026-11-20*
+
+
+Hebbia's GPT-6 Astra numbers look impressive, but a vendor-published customer story with unnamed competitors is marketing, not proof.
 
 
 ### Discord Rewrites Desktop and Mobile Clients in Rust Using Zed's GPU-Accelerated Rendering Framework

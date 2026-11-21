@@ -1,10 +1,26 @@
 # Open Source
 
 
-*25 articles in the last 7 days*
+*26 articles in the last 7 days*
 
 
 ## Latest
+
+
+### How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug
+
+*InfoQ | 2026-11-21*
+
+
+Google's GKE outage needed three separate bugs to line up, a reminder that 'it's probably the network' is sometimes literally true, down to the kernel.
+
+
+### Grafana 13.3 Adds Shared Dashboard Variables and Notebooks
+
+*InfoQ | 2026-11-21*
+
+
+Grafana took five years to fix a problem users flagged in 2021. Shared variables are overdue, and Notebooks are the more interesting bet.
 
 
 ### QCon San Francisco 2026: The Future of Apache Iceberg
@@ -31,12 +47,12 @@ Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land gr
 AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
 
 
-### Introducing harness adapters: adapt your favorite model to your harness to improve performance and cost
+### Welcome Inkling 2 Mini, Cutting-edge Performance for your Local Setup
 
 *Hugging Face Blog | 2026-11-20*
 
 
-Hugging Face's harness adapters show the cheapest agent upgrade may not be a bigger model, but a small LoRA teaching your model to stop overthinking in your harness.
+Inkling 2 Mini runs some layers three times to act bigger than it is, a clever local-AI trick that so far rests mostly on vibe tests.
 
 
 ### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
@@ -149,19 +165,3 @@ LinkedIn's LLM ranking talk is a reality check: understanding natural-language s
 
 
 GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.
-
-
-### Building the Agent Host Protocol for sessions that continue across devices
-
-*GitHub Blog | 2026-11-17*
-
-
-GitHub's Agent Host Protocol admits the real bottleneck for long-running agents isn't the model but where the agent lives, and making it an open standard is the smart part.
-
-
-### The open-source movement wants Jensen Huang back
-
-*MIT Technology Review | 2026-11-16*
-
-
-The campaign to bring back Jensen Huang is less about loyalty and more about open-source AI losing its most powerful lobbyist just as Washington tightens the rules.

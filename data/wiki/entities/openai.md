@@ -7,8 +7,8 @@
 ## Recent Mentions
 
 
-- **Hebbia sees improvements in financial research with GPT-6 Astra** (2026-11-20)
-  - Hebbia's GPT-6 Astra numbers look impressive, but a vendor-published customer story with unnamed competitors is marketing, not proof.
+- **Perplexity and Intelligence** (2026-11-22)
+  - OpenAI publishing its internal perplexity numbers is a rare transparency move; whether one loss metric can anchor industry-wide safety pacing is far less certain.
 
 - **Combatting adversarial distillation** (2026-11-20)
   - OpenAI presents anti-distillation as a safety measure, and it is, but locking down chain-of-thought also protects its competitive moat.

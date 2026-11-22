@@ -1,26 +1,42 @@
 # AI & ML
 
 
-*71 articles in the last 7 days*
+*72 articles in the last 7 days*
 
 
 ## Latest
 
 
-### QCon San Francisco 2026: Scaling Tech by Aligning Humans
+### Perplexity and Intelligence
 
-*InfoQ | 2026-11-21*
-
-
-Netflix's lesson from scaling AI agents is that the bottleneck was getting people aligned, not the code.
+*OpenAI Blog | 2026-11-22*
 
 
-### Hebbia sees improvements in financial research with GPT-6 Astra
-
-*OpenAI Blog | 2026-11-20*
+OpenAI publishing its internal perplexity numbers is a rare transparency move; whether one loss metric can anchor industry-wide safety pacing is far less certain.
 
 
-Hebbia's GPT-6 Astra numbers look impressive, but a vendor-published customer story with unnamed competitors is marketing, not proof.
+### Google Announces Agent Compute Engine for Secure AI Agent Execution
+
+*InfoQ | 2026-11-22*
+
+
+Google's Agent Compute Engine gets the key design right: the agent never holds the credentials. The real test is whether checkpoint-and-resume holds up at scale.
+
+
+### Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature
+
+*InfoQ | 2026-11-22*
+
+
+Claude Code's 'Don't ask again' traded safety for convenience: approved commands with embedded passwords ended up in public repos, and standard secret scanners didn't catch most of them.
+
+
+### AWS Lambda Now Runs GPU Inference with 48 Concurrent Invocations Sharing One Model per GPU
+
+*InfoQ | 2026-11-22*
+
+
+Lambda getting GPUs means serverless now covers inference too, but at EC2 rates plus a 9.75% fee, you pay extra to skip the ops work.
 
 
 ### Combatting adversarial distillation
@@ -101,19 +117,3 @@ Sila's billion-dollar Panasonic deal is a win for US batteries, but the Pentagon
 
 
 A newsletter roundup where the AI Hype Index is the throwaway item, and that's a fair sign of where real progress is happening this week.
-
-
-### A human liver has been kept alive outside the body for a record seven weeks
-
-*MIT Technology Review | 2026-11-19*
-
-
-Keeping a liver alive for seven weeks is a real milestone, but it's still unpublished, and the breakthrough is automation, not magic.
-
-
-### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
-
-*InfoQ | 2026-11-19*
-
-
-AI coding's speed boost is a loan, not a gift: messy code eats the gains within two months, so code health is now an AI cost issue.

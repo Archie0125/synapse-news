@@ -1,10 +1,18 @@
 # Products
 
 
-*9 articles in the last 7 days*
+*8 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Sabrent Voltik 252W 8-port USB PD 3.0 Charger Quick Look
+
+*ServeTheHome | 2026-11-22*
+
+
+Sabrent's 252W eight-port desk charger with a per-port display is handy, but it's a consumer gadget quick look, not a tech story.
 
 
 ### Grafana 13.3 Adds Shared Dashboard Variables and Notebooks
@@ -13,14 +21,6 @@
 
 
 Grafana took five years to fix a problem users flagged in 2021. Shared variables are overdue, and Notebooks are the more interesting bet.
-
-
-### Hebbia sees improvements in financial research with GPT-6 Astra
-
-*OpenAI Blog | 2026-11-20*
-
-
-Hebbia's GPT-6 Astra numbers look impressive, but a vendor-published customer story with unnamed competitors is marketing, not proof.
 
 
 ### Discord Rewrites Desktop and Mobile Clients in Rust Using Zed's GPU-Accelerated Rendering Framework
@@ -69,11 +69,3 @@ The holiday framing is fluff, but Ask Maps booking appointments for you is Googl
 
 
 Ring's AI-piloted indoor drone moves home surveillance from a fixed camera to a flying robot that learns your floor plan, and Ring's privacy record doesn't justify that trust.
-
-
-### Cloudflare Introduces Private Origins for Application Services
-
-*InfoQ | 2026-11-15*
-
-
-Cloudflare's Private Origins is aimed at the MCP servers and agent backends that were never built to face the internet but now have to.

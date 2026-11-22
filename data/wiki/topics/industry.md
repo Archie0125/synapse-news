@@ -7,12 +7,12 @@
 ## Latest
 
 
-### QCon San Francisco 2026: Scaling Tech by Aligning Humans
+### Perplexity and Intelligence
 
-*InfoQ | 2026-11-21*
+*OpenAI Blog | 2026-11-22*
 
 
-Netflix's lesson from scaling AI agents is that the bottleneck was getting people aligned, not the code.
+OpenAI publishing its internal perplexity numbers is a rare transparency move; whether one loss metric can anchor industry-wide safety pacing is far less certain.
 
 
 ### How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug

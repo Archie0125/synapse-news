@@ -3145,5 +3145,131 @@
     "status": "pending",
     "scheduled_for": "2026-11-23T00:25:14.981090+00:00",
     "queued_at": "2026-11-21T18:05:14.981090+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "The safest secret is the one your agent never sees.\n\nGoogle's Agent Compute Engine is built on that rule. Meanwhile, Claude Code's 'don't ask again' log was quietly turning into a list of production credentials.\n\nSame industry, two philosophies: isolate the secret, or trust the permission prompt.\n\nBy end of 2027, any agent platform that hands raw credentials to the model won't survive an enterprise security review.",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-22T18:04:01.416311+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T18:04:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "en",
+    "text": "OpenAI just published its own perplexity numbers and dared everyone else to do the same.\n\nSmart move. A shared scoreboard lets you argue for safety pacing without looking like you're kneecapping rivals.\n\nBut a loss curve measures prediction, not what RL unlocks later. The scariest capabilities show up after pretraining, not on this chart.\n\nNow watch which lab blinks first and publishes theirs.",
+    "article_url": "/en/ai-ml/2026-11-22-perplexity-and-intelligence-en/",
+    "schedule_priority": 1,
+    "generated_at": "2026-11-22T18:04:01.416319+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T20:24:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "大家都在問 AI 代理安不安全，但問題常常不在沙箱。\n\nNetflix 擴大代理規模時發現，最難的不是讓代理跑起來，而是讓團隊對「代理能碰什麼」取得共識。\n\n權限邊界沒人說得清楚，再好的隔離技術也只是裝飾。\n\n我賭明年企業代理出包，多數死因是組織流程，不是模型。",
+    "article_url": "/zh/developer-tools/2026-11-21-qcon-san-francisco-2026-scaling-tech-by-aligning-humans-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-22T18:04:01.416261+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-22T22:44:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "能自動打分數的事，AI 就學得飛快。\n\n寫程式、解數學題，曲線一路往上。但 MedChemBench 顯示，事後解釋分子很強，判斷下一個該合成哪個分子就開始抖。\n\n這不是小差距。大多數真實工作都是後者：沒有標準答案，只有判斷。\n\n下次看到「AI 取代某某職業」的新聞，先問一句：那份工作有沒有自動評分器？",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-22T18:04:01.416333+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T01:04:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Postgres 一直用最無聊的方式贏。\n\nPostgreSQL 19 加了線上 REPACK，那些要鎖表、排半夜維護時段的 VACUUM FULL，可能從此退休。再加上查詢計畫控制，DBA 終於能少跟 planner 吵架。\n\n沒有 AI 噱頭，只是少一次凌晨三點被 call。\n\n你家那個 VACUUM FULL 維護窗口，撐得過明年嗎？",
+    "article_url": "/zh/developer-tools/2026-11-22-postgresql-19-released-with-online-table-repacking-and-query-zh/",
+    "schedule_priority": 2,
+    "generated_at": "2026-11-22T18:04:01.416381+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T03:24:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "不動基礎權重，27B 模型從 39% 拉到 55%，token 還省一半。\n\nHugging Face 的 harness adapter 說穿了很簡單：模型不夠強，可能只是不熟你的 agent 框架。\n\n前沿實驗室忙著鎖思考鏈、防蒸餾，開源社群直接換條路繞過去。\n\n護城河挖得再深，對手根本不打算過河呢？",
+    "article_url": "/zh/ai-ml/2026-11-20-introducing-harness-adapters-adapt-your-favorite-model-to-yo-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-22T18:04:01.416341+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T05:44:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "OpenAI says locking down chain-of-thought stops adversarial distillation. A safety measure.\n\nIt's also the cheapest moat money can buy.\n\nBoth can be true. Only one half made the press release.\n\nMeanwhile Inkling 2 Mini is closing the gap on a laptop with looped layers. If your moat is hiding reasoning traces, you're betting rivals can't reinvent them. My bet: they do it within two quarters.",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-22T18:04:01.416347+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T08:04:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "Uber 省下九成記憶體，P99 還壓在 1 毫秒以下。\n\n靠的不是換資料庫，而是認真看 profiler，承認 sync.Map 用錯地方。\n\nGKE 那次 API timeout 也一樣，一路追到 Linux kernel 的 TCP bug。\n\n多數「規模問題」，其實是沒量測清楚的問題換了件衣服。你們團隊上次認真打開 profiler，是哪一年？",
+    "article_url": "/zh/developer-tools/2026-11-20-uber-cuts-translation-cache-memory-by-up-to-90-while-keeping-zh/",
+    "schedule_priority": 3,
+    "generated_at": "2026-11-22T18:04:01.416399+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T10:24:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "article_link",
+    "lang": "zh",
+    "text": "DDR6 頻寬提升 2.35 倍，模組還窄了 44%。\n\n記憶體產業不只是提速，而是連條子本身都重新設計，代表 AI 帶來的頻寬荒已經不是簡報上的假設。\n\n從 Lambda 開放 GPU 到 Meta 自己寫 GPU 編譯器擴充，整個堆疊都在為推論重排。\n\n台灣記憶體和模組廠要注意了：規格大換血，就是洗牌的開始。",
+    "article_url": "/zh/hardware/2026-11-20-jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-zh/",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-22T18:04:01.416352+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T12:44:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "AWS turned 'run a model on a GPU' into a Lambda config block. The 9.75% fee buys you never fighting CUDA versions again. Bargain.\n\nMeta went the other way: TLX admits that on Blackwell you still think like CUDA, just in Python.\n\nThat's the split. Most teams rent abstraction. A few go down to the kernel for the last 20%.\n\nPick wrong and you either overpay forever or hire GPU engineers you can't afford.",
+    "schedule_priority": 4,
+    "generated_at": "2026-11-22T18:04:01.416374+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T15:04:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "en",
+    "text": "This month's best data releases had zero hype.\n\nPostgres 19: online repacking. Grafana 13.3: shared variables to kill config drift. Iceberg V4: an open 'we didn't get everything right,' plus vector types.\n\nThat last one matters. When the table format stores vectors, standalone vector DBs lose their best argument.\n\nTwo years from now, 'vector database' is a feature checkbox, not a category.",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-22T18:04:01.416394+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T17:24:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
+  },
+  {
+    "type": "hot_take",
+    "lang": "zh",
+    "text": "你的災難復原計畫，從來沒有真的從災難中復原過。\n\n備援區域沒扛過真實流量之前，它只是 Terraform 裡一段很貴的註解。\n\nGoogle 的 GKE 事後檢討更狠：每一層都通過自己的測試，整體還是掛了，元兇藏在 kernel 的 TCP 裡。\n\n預言下一次大型雲端事故：不是沒有備援，而是切過去才發現從沒演練過。",
+    "schedule_priority": 5,
+    "generated_at": "2026-11-22T18:04:01.416405+00:00",
+    "status": "pending",
+    "scheduled_for": "2026-11-23T19:44:01.421674+00:00",
+    "queued_at": "2026-11-22T18:04:01.421674+00:00"
   }
 ]

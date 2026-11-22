@@ -1,11 +1,14 @@
 # AWS
 
 
-*Mentioned in 4 articles*
+*Mentioned in 5 articles*
 
 
 ## Recent Mentions
 
+
+- **AWS Lambda Now Runs GPU Inference with 48 Concurrent Invocations Sharing One Model per GPU** (2026-11-22)
+  - Lambda getting GPUs means serverless now covers inference too, but at EC2 rates plus a 9.75% fee, you pay extra to skip the ops work.
 
 - **AWS Releases a Free Local Emulator of AWS Built Entirely by Agents** (2026-11-20)
   - AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.

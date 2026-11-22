@@ -7,6 +7,22 @@
 ## Latest
 
 
+### Google Announces Agent Compute Engine for Secure AI Agent Execution
+
+*InfoQ | 2026-11-22*
+
+
+Google's Agent Compute Engine gets the key design right: the agent never holds the credentials. The real test is whether checkpoint-and-resume holds up at scale.
+
+
+### Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature
+
+*InfoQ | 2026-11-22*
+
+
+Claude Code's 'Don't ask again' traded safety for convenience: approved commands with embedded passwords ended up in public repos, and standard secret scanners didn't catch most of them.
+
+
 ### Combatting adversarial distillation
 
 *OpenAI Blog | 2026-11-20*
@@ -21,14 +37,6 @@ OpenAI presents anti-distillation as a safety measure, and it is, but locking do
 
 
 Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land grab: whoever defines the open agent runtime shapes where agents run.
-
-
-### EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill
-
-*EFF | 2026-11-20*
-
-
-Burying Section 702 renewal in a must-pass bill would let Congress dodge a surveillance debate it has already failed to settle.
 
 
 ### AWS PrivateLink Tunnel Endpoints Open a Whole CIDR Range to Another Account
@@ -101,11 +109,3 @@ EFF makes a sharp point: the AI breaches at Hugging Face and others did not need
 
 
 Uber is right that IAM can't stop a rogue agent. Its framework treats behavior as the new permission layer, but it is heavy machinery most companies can't copy.
-
-
-### Cloudflare Introduces Private Origins for Application Services
-
-*InfoQ | 2026-11-15*
-
-
-Cloudflare's Private Origins is aimed at the MCP servers and agent backends that were never built to face the internet but now have to.

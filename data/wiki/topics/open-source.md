@@ -1,10 +1,18 @@
 # Open Source
 
 
-*26 articles in the last 7 days*
+*27 articles in the last 7 days*
 
 
 ## Latest
+
+
+### PostgreSQL 19 Released with Online Table Repacking and Query Planning Controls
+
+*InfoQ | 2026-11-22*
+
+
+PostgreSQL 19 isn't flashy, but online REPACK and plan advice address two of the most common DBA pain points: maintenance downtime and planner surprises.
 
 
 ### How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug
@@ -157,11 +165,3 @@ Qwik 2.0 RC's benchmarks beat React and Vue, but nearly three years of waiting f
 
 
 LinkedIn's LLM ranking talk is a reality check: understanding natural-language search intent is the easy part, and serving it at 1.3 billion members' scale is where the engineering happens.
-
-
-### Maintainers don’t need more AI bug reports. They need fixes.
-
-*GitHub Blog | 2026-11-17*
-
-
-GitHub and Microsoft finally said it out loud: AI vulnerability scanning without verified fixes is spam, and their 99-report pilot proves curation beats volume.

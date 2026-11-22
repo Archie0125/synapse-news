@@ -1,14 +1,11 @@
 # EFF
 
 
-*Mentioned in 7 articles*
+*Mentioned in 6 articles*
 
 
 ## Recent Mentions
 
-
-- **EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill** (2026-11-20)
-  - Burying Section 702 renewal in a must-pass bill would let Congress dodge a surveillance debate it has already failed to settle.
 
 - **Surveillance Isn't Safety: A Comic About Organizing Against Flock and Other Foes** (2026-11-18)
   - EFF answers Flock's claim that the backlash is fake with a comic about real local organizing, which makes a better counterargument than a press release.

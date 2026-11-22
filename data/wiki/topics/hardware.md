@@ -1,18 +1,26 @@
 # Hardware
 
 
-*11 articles in the last 7 days*
+*12 articles in the last 7 days*
 
 
 ## Latest
 
 
-### JEDEC Previews DDR6 Memory Standard: 2.35x More Bandwidth, 44% Narrower DIMMs
+### Sabrent Voltik 252W 8-port USB PD 3.0 Charger Quick Look
 
-*ServeTheHome | 2026-11-20*
+*ServeTheHome | 2026-11-22*
 
 
-DDR6 can't get enough bandwidth from faster pins alone, so JEDEC is redesigning the DIMM itself, a sign that memory is now the bottleneck.
+Sabrent's 252W eight-port desk charger with a per-port display is handy, but it's a consumer gadget quick look, not a tech story.
+
+
+### AWS Lambda Now Runs GPU Inference with 48 Concurrent Invocations Sharing One Model per GPU
+
+*InfoQ | 2026-11-22*
+
+
+Lambda getting GPUs means serverless now covers inference too, but at EC2 rates plus a 9.75% fee, you pay extra to skip the ops work.
 
 
 ### Meta TLX, a Native GPU Compiler Extension Supporting Advanced Hardware Capabilities

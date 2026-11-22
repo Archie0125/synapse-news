@@ -1,18 +1,42 @@
 # Dev Tools
 
 
-*73 articles in the last 7 days*
+*75 articles in the last 7 days*
 
 
 ## Latest
 
 
-### QCon San Francisco 2026: Scaling Tech by Aligning Humans
+### PostgreSQL 19 Released with Online Table Repacking and Query Planning Controls
 
-*InfoQ | 2026-11-21*
+*InfoQ | 2026-11-22*
 
 
-Netflix's lesson from scaling AI agents is that the bottleneck was getting people aligned, not the code.
+PostgreSQL 19 isn't flashy, but online REPACK and plan advice address two of the most common DBA pain points: maintenance downtime and planner surprises.
+
+
+### Google Announces Agent Compute Engine for Secure AI Agent Execution
+
+*InfoQ | 2026-11-22*
+
+
+Google's Agent Compute Engine gets the key design right: the agent never holds the credentials. The real test is whether checkpoint-and-resume holds up at scale.
+
+
+### Claude Code Has Been Leaking Secrets Through Its "Don't Ask Again" Feature
+
+*InfoQ | 2026-11-22*
+
+
+Claude Code's 'Don't ask again' traded safety for convenience: approved commands with embedded passwords ended up in public repos, and standard secret scanners didn't catch most of them.
+
+
+### AWS Lambda Now Runs GPU Inference with 48 Concurrent Invocations Sharing One Model per GPU
+
+*InfoQ | 2026-11-22*
+
+
+Lambda getting GPUs means serverless now covers inference too, but at EC2 rates plus a 9.75% fee, you pay extra to skip the ops work.
 
 
 ### How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug
@@ -69,27 +93,3 @@ Google donating Agent Substrate and gVisor to CNCF is a Kubernetes-style land gr
 
 
 AWS's agent-written emulator is a bold proof of concept, but '200+ services' means little until independent fidelity tests show how closely it matches real AWS behavior.
-
-
-### Article: Building Reliability Into the Cloud: Observability as the Control Plane for Multi-Region Failover
-
-*InfoQ | 2026-11-20*
-
-
-This failover guide's best line is its bluntest: a passive backup region that never carries real traffic is just an untested hypothesis wearing a reliability badge.
-
-
-### Producing Healthy Code with Artificial Intelligence Costs Fewer Tokens
-
-*InfoQ | 2026-11-19*
-
-
-AI coding's speed boost is a loan, not a gift: messy code eats the gains within two months, so code health is now an AI cost issue.
-
-
-### Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)
-
-*InfoQ | 2026-11-19*
-
-
-Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.

@@ -1,11 +1,14 @@
 # Google
 
 
-*Mentioned in 7 articles*
+*Mentioned in 8 articles*
 
 
 ## Recent Mentions
 
+
+- **Google Announces Agent Compute Engine for Secure AI Agent Execution** (2026-11-22)
+  - Google's Agent Compute Engine gets the key design right: the agent never holds the credentials. The real test is whether checkpoint-and-resume holds up at scale.
 
 - **How Google Traced GKE API Timeouts to a Linux Kernel TCP Bug** (2026-11-21)
   - Google's GKE outage needed three separate bugs to line up, a reminder that 'it's probably the network' is sometimes literally true, down to the kernel.

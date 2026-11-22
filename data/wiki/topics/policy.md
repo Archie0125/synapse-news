@@ -1,10 +1,18 @@
 # Policy
 
 
-*24 articles in the last 7 days*
+*23 articles in the last 7 days*
 
 
 ## Latest
+
+
+### Perplexity and Intelligence
+
+*OpenAI Blog | 2026-11-22*
+
+
+OpenAI publishing its internal perplexity numbers is a rare transparency move; whether one loss metric can anchor industry-wide safety pacing is far less certain.
 
 
 ### The Download: inside the quest to make our minds immortal
@@ -13,14 +21,6 @@
 
 
 The 'mind immortality' push mixes real neuroscience, fig-leaf funding and AI avatars. An avatar that convinces your friends doesn't mean you survived.
-
-
-### EFF to Congress: Mass Surveillance Is Too Important to Shove into Must-Pass Bill
-
-*EFF | 2026-11-20*
-
-
-Burying Section 702 renewal in a must-pass bill would let Congress dodge a surveillance debate it has already failed to settle.
 
 
 ### What a billion-dollar deal says about the US battery market
@@ -117,3 +117,11 @@ The best idea here isn't the AI. It's admitting the model should never hold the 
 
 
 EFF makes a sharp point: the AI breaches at Hugging Face and others did not need new laws to prevent, because AI companies skipped basic security practices that already exist.
+
+
+### Donate Equity to Support Digital Rights: Stocks, DAFs, and Giving
+
+*EFF | 2026-11-16*
+
+
+EFF's holiday appeal for stock and DAF donations is ordinary nonprofit fundraising with no tech news value.

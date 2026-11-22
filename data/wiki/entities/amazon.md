@@ -1,11 +1,14 @@
 # Amazon
 
 
-*Mentioned in 2 articles*
+*Mentioned in 3 articles*
 
 
 ## Recent Mentions
 
+
+- **Sabrent Voltik 252W 8-port USB PD 3.0 Charger Quick Look** (2026-11-22)
+  - Sabrent's 252W eight-port desk charger with a per-port display is handy, but it's a consumer gadget quick look, not a tech story.
 
 - **Presentation: RIIIR: Rewrite It In *Idiomatic* Rust (with AI)** (2026-11-19)
   - Rust's strict compiler may be the best partner AI coding agents have, and the bigger idea here is that monolithic AI coding tools need open extension points.

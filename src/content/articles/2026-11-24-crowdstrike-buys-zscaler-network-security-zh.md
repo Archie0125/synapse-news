@@ -1,10 +1,11 @@
 ---
 title: CrowdStrike 擬以 439 億美元收購 Zscaler：補上網路這一塊，風險也可能綁在一起
-summary: CrowdStrike 計畫以全股票交易、約 439 億美元收購 Zscaler，交易完成後將跨入網路安全；分析師提醒企業，真正的代價會在續約時浮現，兩家的代理程式如果合併，一次出包就可能同時影響端點和存取。
+summary: CrowdStrike 計畫以全股票交易、約 439 億美元收購 Zscaler，交易完成後將跨入網路安全；Greyhound Research 分析師 Gogia 建議買方用第一次完整續約時的價格來評估，並警告共用更新管線可能讓一次有問題的版本同時衝擊兩層。
 category: industry
 publishedAt: '2026-11-23T16:45:01Z'
 lang: zh
 type: news
+safeForPublic: true
 featured: false
 trending: false
 sources:
@@ -25,7 +26,7 @@ relatedSlugs:
 - 2026-11-15-cohere-finding-shows-self-hosted-open-weight-models-still-ne-zh
 ---
 
-CrowdStrike 要花 439 億美元的股票，買下一家本來就合作得很密切的公司。依 CrowdStrike 自己的聲明，雙方共同客戶超過 2,000 家，已經做了 16 項整合。
+CrowdStrike 已同意以 439 億美元的全股票交易，收購本來就合作得很密切的 Zscaler。依 CrowdStrike 自己的聲明，雙方共同客戶超過 2,000 家，已經做了 16 項整合。
 
 ## 交易條件
 
@@ -35,13 +36,13 @@ CrowdStrike 要花 439 億美元的股票，買下一家本來就合作得很密
 
 這是 CrowdStrike 史上最大的一筆收購。Network World 說，規模超過 Google 以 320 億美元收購 Wiz、Palo Alto Networks 以 250 億美元收購 CyberArk，並表示這兩案都在今年稍早完成。CNBC 的寫法則是 Google 在去年宣布收購 Wiz 的計畫。
 
-截至上週五收盤，兩家合計市值超過 2,650 億美元，龍頭 Palo Alto Networks 是 2,820 億美元。CrowdStrike 表示，合併後的公司預計一開始的年度經常性收入（ARR）就會超過 100 億美元。CrowdStrike 同一天還公布了優於預期的第三財季：每股盈餘 34 美分、營收 15.8 億美元，LSEG 原本預估是 31 美分和 15.3 億美元。Zscaler 同日公布的第一財季成績也優於預期。
+截至上週五收盤，兩家合計市值超過 2,650 億美元，龍頭 Palo Alto Networks 是 2,820 億美元。CrowdStrike 表示，合併後的公司預計一開始的年度經常性收入（ARR）就會超過 100 億美元。CrowdStrike 週一還公布了優於預期的第三財季：每股盈餘 34 美分、營收 15.8 億美元，LSEG 原本預估是 31 美分和 15.3 億美元。Zscaler 週一公布的第一財季成績也優於預期。
 
 ## CrowdStrike 缺的就是這一塊
 
 Falcon 負責端點、身分與雲端安全，Zscaler 帶來雲端交付的網路安全、零信任存取，以及成熟的 SSE（安全服務邊緣）平台。CrowdStrike 把網路安全稱為「資安領域最大的單一可觸及市場區塊」。IDC 研究總監 Yih Khai Wong 直說，CrowdStrike 到現在都「缺少一個強大、自有的網路／SSE 層」。
 
-執行長 George Kurtz 把這筆交易包裝成 AI 故事：「有了 Zscaler，我們正在打造資安的作業系統：一個單一控制平面，用來部署 AI、管控 AI，並讓任何代理式應用都能安全運行。」 他還說：「我們看到一條路，能成為世界上前所未見最大的 AI 安全與資安公司。」 CNBC 報導，分析師認為這筆交易能讓 CrowdStrike 吃下更多客戶的資安預算，並大幅拉近和 Palo Alto 的差距。
+執行長 George Kurtz 把這筆交易包裝成 AI 故事：「有了 Zscaler，我們正在打造資安的作業系統：一個單一控制平面，用來部署 AI、管控 AI，並讓任何代理式應用都能安全運行。」 他還說：「我們看到一條路，能成為世界上前所未見最大的 AI 安全與資安公司。」 CNBC 報導，分析師認為這筆交易能讓 CrowdStrike 吃下更多客戶的資安預算，並縮小與 Palo Alto 之間原本相當大的差距。
 
 ## 真正的生意在合約上
 

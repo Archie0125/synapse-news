@@ -1,10 +1,11 @@
 ---
 title: CrowdStrike's $43.9 Billion Zscaler Deal Would Buy the Network Layer, and Could Concentrate the Risk
-summary: CrowdStrike agreed to buy Zscaler in a $43.9 billion all-stock deal to move into network security, while analysts tell buyers to look hard at renewal pricing and at whether the two companies' agents end up sharing one release pipeline.
+summary: CrowdStrike agreed to buy Zscaler in a $43.9 billion all-stock deal that would take it into network security once the deal closes. Greyhound Research's Gogia advises buyers to judge pricing at the first full renewal, and warns that a shared update pipeline could let one bad release hit both layers.
 category: industry
 publishedAt: '2026-11-23T16:45:01Z'
 lang: en
 type: news
+safeForPublic: true
 featured: false
 trending: false
 sources:
@@ -25,7 +26,7 @@ relatedSlugs:
 - 2026-11-15-cohere-finding-shows-self-hosted-open-weight-models-still-ne-en
 ---
 
-CrowdStrike is paying $43.9 billion in stock for a company it already works closely with. The two firms share more than 2,000 customers and have built 16 integrations, according to CrowdStrike's own statement.
+CrowdStrike agreed to buy Zscaler, a company it already works closely with, in a $43.9 billion all-stock deal. The two firms share more than 2,000 customers and have built 16 integrations, according to CrowdStrike's own statement.
 
 ## The terms
 

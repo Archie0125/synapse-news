@@ -30,6 +30,7 @@ import tempfile
 import threading
 import time
 import uuid
+from collections import Counter
 from contextlib import contextmanager
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
@@ -1007,6 +1008,308 @@ def verify(client, ledger: Ledger, step: str, d: dict, sources: list[dict]) -> l
     return fails
 
 
+SELFCHECK_SCHEMA = {
+    "type": "object", "additionalProperties": False, "required": ["checks", "edits"],
+    "properties": {
+        "checks": {"type": "array", "items": {
+            "type": "object", "additionalProperties": False, "required": ["id", "source", "qualifiers", "problem"],
+            "properties": {"id": {"type": "integer"}, "source": {"type": "string"},
+                           "qualifiers": {"type": "array", "items": {"type": "string"}},
+                           "problem": {"type": "string"}}}},
+        "edits": FIX_SCHEMA["properties"]["edits"],
+    },
+}
+
+
+def self_check(client, ledger: Ledger, step: str, d: dict, sources: list[dict]) -> dict:
+    """The writer re-reads its clean draft unit by unit against the sources, listing each source sentence's
+    qualifiers, and returns edits for the units that dropped one (the outside checker's most common
+    finding: hedges, conditions, metric and attribution). The article's exact fields go along, like fix()
+    does, so `old` can be copied from them: a unit's text is normalised ("device. [S1]" -> "device [S1].")."""
+    system = (PROMPTS / "api_selfcheck.md").read_text("utf-8")
+    units = G.sentences_for_review(d)
+    user = ("ARTICLE (JSON):\n" + json.dumps({k: d[k] for k in TEXT_FIELDS}, ensure_ascii=False)
+            + "\n\nUNITS (id, language, section heading, sources it cites, text):\n"
+            + "\n".join(f"{u['id']}. [{u['lang']}] [{u['where']}] [sources: {u['sources']}] {u['text']}" for u in units))
+    resp = call_model(client, ledger, step, WRITE_MODEL, system=system, messages=with_sources(sources, user),
+                      max_tokens=32_000, effort="high", schema=SELFCHECK_SCHEMA)
+    if resp.stop_reason in ("refusal", "max_tokens"):
+        raise RuntimeError(f"{step}: self-check stopped with {resp.stop_reason}")
+    return last_json(resp)
+
+
+def _field_units(field: str, text: str) -> list[tuple[str, str]]:
+    """(kind, text) units of one field, split exactly as sentences_for_review() splits them for the fact
+    check: a title or summary is one unit; a body is its headings and its sentences, line by line."""
+    if not field.startswith("body_"):
+        return [(field.split("_")[0], text)]
+    out = []
+    for line in text.splitlines():
+        s = line.strip()
+        if G._HEADING.match(s):
+            out.append(("heading", s.lstrip("# ").strip()))
+            continue
+        out += [("sentence", sent) for sent, _ in G.tagged_sentences(s)]
+    return out
+
+
+# A piece of a marker left behind ("[S2", "S1]") once every complete marker is removed.
+_MARKER_SCRAP = re.compile(r"\[\s*S\s*\d*(?![A-Za-z])|(?<![A-Za-z])S\d+\s*\]")
+
+
+def _tag_counts(text: str) -> Counter:
+    """The source numbers a unit cites, with how often (G.tag_numbers() is a set)."""
+    return Counter(int(n) for t in G._TAG.findall(text) for n in re.findall(r"\d+", t))
+
+
+_CLEAN_DEPTH = 24  # our own log entries nest 6 deep; anything deeper came from a model answer
+
+
+def _utf8_clean(x, depth: int = 0):
+    """A model answer can carry text that UTF-8 cannot hold (a lone surrogate from a "\\ud800" escape); the run
+    log is written as UTF-8, so everything kept from the self-check goes through this first. Nesting deeper than
+    _CLEAN_DEPTH is replaced by a fixed string, so a deliberately deep answer cannot exhaust the recursion."""
+    if isinstance(x, str):
+        return x.encode("utf-8", "replace").decode("utf-8")
+    if isinstance(x, (list, dict)) and depth >= _CLEAN_DEPTH:
+        return "[nested too deep; not kept]"
+    if isinstance(x, list):
+        return [_utf8_clean(v, depth + 1) for v in x]
+    if isinstance(x, dict):
+        return {_utf8_clean(k, depth + 1): _utf8_clean(v, depth + 1) for k, v in x.items()}
+    return x
+
+
+def _utf8_ok(x) -> bool:
+    return _utf8_clean(x) == x
+
+
+def tag_drift(before: dict, after: dict) -> list[str]:
+    """How `after` moved a sentence off its sources, compared with `before`, unit by unit and position by
+    position in each of the six text fields: a different number of units (the self-check may only rewrite
+    sentences, not add, drop, merge or split them); a unit whose kind changed (a sentence made a heading is
+    checked against any source instead of its own); a changed unit that lost or swapped one of its [S#]
+    markers, counted with repeats; a marker on a title, a summary or a heading; a unit with no text left (empty,
+    or only markers); a broken piece of a marker.
+    Also: any field other than the six text fields that changed (slug, category, tags...); a text field whose
+    line structure changed (see _line_shape: "\\n---" after a sentence turns it into a heading once rendered).
+    A body sentence (list items included) may gain markers, even one that had none: our gates and fact check
+    require a marker on every factual sentence, so a sentence the self-check made more specific needs one, and a
+    marked sentence is checked against the sources it names instead of any source, which is stricter, not looser
+    (Fable, round 3: forbidding it threw away all 12 edits of the 2026-11-26 replay)."""
+    out = [f"{k}: changed (only the six text fields may change)"
+           for k in sorted(set(before) | set(after), key=str) if k not in TEXT_FIELDS and before.get(k) != after.get(k)]
+    for field in TEXT_FIELDS:
+        if _line_shape(before.get(field, "")) != _line_shape(after.get(field, "")):
+            out.append(f"{field}: line structure changed (lines, blank lines, or what each line starts with)")
+            continue
+        b, a = _field_units(field, before.get(field, "")), _field_units(field, after.get(field, ""))
+        if len(b) != len(a):
+            out.append(f"{field}: {len(b)} sentences before, {len(a)} after (only rewrites are allowed)")
+            continue
+        for (kind_b, tb), (kind_a, ta) in zip(b, a):
+            where = f"{field}: \"{ta[:80]}\""
+            if kind_a != kind_b:  # checked before the text: "## " turns a cited sentence into an any-source heading
+                out.append(f"{where} turned a {kind_b} into a {kind_a}")
+                continue
+            if tb == ta:
+                continue
+            old_tags, new_tags = _tag_counts(tb), _tag_counts(ta)
+            if old_tags - new_tags:  # multiset: [S1][S1] -> [S1] counts as dropping one
+                out.append(f"{where} lost or swapped a source marker (was {sorted(old_tags.elements())}, "
+                           f"now {sorted(new_tags.elements())})")
+            elif new_tags and kind_a != "sentence":
+                out.append(f"{where} gained a source marker on a {kind_a}")
+            elif not re.search(r"\w", G.strip_tags(ta)):
+                out.append(f"{where} has no text left (nothing or only markers)")
+            elif _MARKER_SCRAP.search(G._TAG.sub("", ta)):
+                out.append(f"{where} has a broken source marker")
+    return out
+
+
+# A line that is only -, =, * or _ (and spaces): a thematic break, or a setext underline that makes the line above
+# it a heading when rendered.
+_RULE_LINE = re.compile(r"^\s*([-=*_])(\s*\1)*\s*$")
+# What a line can start with that changes its Markdown block: heading, list item, quote, numbered item, fenced code
+# (~~~ or three backticks), table row, HTML block, setext/emphasis characters, link reference definition.
+_LINE_START = re.compile(r"^(\s*)(#{1,6}(?=\s|$)|[-*+](?=\s|$)|>|\d+[.)](?=\s|$)|~{3,}|`{3,}|\||<|=+|_+|\[[^\]]*\]:)?")
+# Every character str.splitlines() treats as a line break, apart from "\n" itself.
+_ODD_BREAKS = re.compile("[\r\x0b\x0c\x1c\x1d\x1e\x85\u2028\u2029]")
+
+
+def _line_shape(text: str) -> list[str]:
+    """What each line of a field is, as Markdown sees it once the site strips the [S#] markers: blank, a rule line,
+    or text with its indent and its leading marker (see _LINE_START). Lines are split with splitlines(), as the
+    sentence split does, so "\\r---" or "\\x85---" count as new lines. Blank-line runs are collapsed and trailing
+    spaces dropped first, exactly as apply_edits() does, so its normalising never counts as a change."""
+    text = re.sub(r"[ \t]+\n", "\n", re.sub(r"\n{3,}", "\n\n", text)).strip()
+    shape = []
+    for line in text.splitlines():
+        line = G._TAG.sub("", line)  # "[S1] ## Heading" is published as "## Heading"
+        if not line.strip():
+            shape.append("blank")
+        elif _RULE_LINE.match(line):
+            shape.append("rule " + line.strip()[0])
+        else:
+            m = _LINE_START.match(line)
+            marker = re.sub(r"\d+", "N", m.group(2) or "")
+            marker = re.sub(r"\[[^\]]*\]:", "[ref]:", marker)
+            shape.append(f"text indent={len(m.group(1).expandtabs(4))} {marker}")
+    return shape
+
+
+def _unit_counts(d: dict) -> list[int]:
+    return [len(_field_units(f, d.get(f, ""))) for f in TEXT_FIELDS]
+
+
+def screen_self_check_edits(d: dict, edits: list[dict]) -> tuple[dict, list[dict]]:
+    """Applies the self-check's edits one by one; returns (draft, rejected [{edit, why}]). An edit is
+    rejected, not the whole set, when it targets anything but the six text fields, when its `old` is not in
+    the field exactly once, or when the draft after it
+    shows tag_drift() against the draft before it. Adding a marker to a marked sentence is allowed: the
+    2026-11-26 replay lost two good fixes that put a second source next to the first."""
+    rejected = []
+    for e in edits:
+        if not isinstance(e, dict) or e.get("field") not in TEXT_FIELDS:  # never slug, category, tags…
+            rejected.append({"edit": e, "why": f"not one of the six text fields: {e.get('field') if isinstance(e, dict) else e!r}"})
+            continue
+        if _ODD_BREAKS.search(str(e.get("new", ""))):
+            rejected.append({"edit": e, "why": "contains a line break other than \\n"})
+            continue
+        d2, problems = G.apply_edits(d, [e])
+        drift = [] if problems else tag_drift(d, d2)
+        if problems or drift:
+            rejected.append({"edit": e, "why": "; ".join(problems + drift)})
+            continue
+        d = d2
+    return d, rejected
+
+
+def self_check_summary(log: dict) -> str | None:
+    """One line for the run summary (and so for faq-daily-<date>.log): what the self-check did."""
+    if not log.get("self_check"):
+        return None
+    e = log["self_check"][-1]
+    rejected = len(e.get("rejected_edits") or [])
+    if e.get("error"):
+        return f"kept original: {e['error'].get('stage')} {e['error'].get('type')}"
+    result = e.get("result") or "unfinished"
+    short = {"edited": "edited", "no edits applied": "no edits"}.get(result)
+    return (short or f"kept original: {result}") + f" (rejected {rejected})"
+
+
+def self_checked(client, ledger, log, d, sources, extra_pool, articles, run_date, mode, en_words, zh_chars,
+                 tag: str) -> dict:
+    """A draft that already passed our gates and fact check, after the self-check's edits. The edited draft
+    must pass the same gates and fact check (two fix rounds allowed); if it does not, the clean draft is
+    kept as it was. Nothing here lowers a check: the outside checker still sees whichever draft comes out.
+    A model call that fails raises; run_daily() catches it and keeps the clean draft too.
+    `log["self_check"][-1]["stage"]` says which step was running."""
+    entry = {"candidate": tag, "stage": "self-check"}
+    log.setdefault("self_check", []).append(entry)
+    out = self_check(client, ledger, f"selfcheck:{tag}", d, sources)
+    entry["stage"] = "read the self-check's answer"
+    if not (isinstance(out, dict) and isinstance(out.get("checks"), list) and isinstance(out.get("edits"), list)):
+        # No per-sentence checks means the answer skipped the part that justifies its edits (Codex 1a).
+        entry["result"] = "answer invalid (checks or edits missing or not a list)"
+        return d
+    flagged = [c for c in out["checks"] if isinstance(c, dict) and c.get("problem")]
+    entry["flagged"], entry["edits"] = _utf8_clean(flagged), _utf8_clean(out["edits"])
+    if out["edits"] and not flagged:
+        entry["result"] = "answer invalid (edits without any check that names a problem)"
+        return d
+    unwritable = [e for e in out["edits"] if not _utf8_ok(e)]
+    d2, rejected = screen_self_check_edits(d, [e for e in out["edits"] if _utf8_ok(e)])
+    entry["rejected_edits"] = rejected + [{"edit": _utf8_clean(e), "why": "contains text UTF-8 cannot hold"}
+                                          for e in unwritable]
+    if d2 == d:
+        entry["result"] = "no edits applied"
+        return d
+    problems: list[str] = []
+    # Two fix rounds: our fact check is not deterministic and may flag an untouched sentence on the
+    # second look (2026-11-26 replay: one round threw away 12 good edits over such a sentence).
+    # The draft to adopt is compared with the clean draft every round: a fix() round edits freely and must
+    # not move a sentence off its sources either.
+    for round_no in (1, 2, 3):
+        entry["stage"] = f"gates/verify#{round_no}"
+        drift = tag_drift(d, d2)
+        if drift:
+            entry.setdefault("drift", []).append(drift)
+        fails = [f"markers: {x}" for x in drift] + problems + gates(d2, sources, extra_pool, articles, run_date,
+                                                                     mode, en_words, zh_chars)
+        if not fails:
+            fails = verify(client, ledger, f"selfcheck-verify:{tag}#{round_no}", d2, sources)
+        entry.setdefault("failures", []).append(fails)
+        if not fails:
+            entry["result"] = "edited"
+            return d2
+        if round_no == 3:
+            break
+        entry["stage"] = f"fix#{round_no}"
+        # verify()'s problem text is model output: cleaned, or writing it into the next prompt could fail
+        fixes = fix(client, ledger, f"selfcheck-fix:{tag}#{round_no}", d2, sources, _utf8_clean(fails))
+        # fix() may only touch the six text fields (a new slug could collide with a published file) and may not
+        # bring in a line break other than "\\n"; such edits are dropped before anything is applied.
+        other = [e for e in fixes if not (isinstance(e, dict) and e.get("field") in TEXT_FIELDS)
+                 or _ODD_BREAKS.search(str(e.get("new", "")))]
+        if other:
+            entry.setdefault("dropped_fix_edits", []).extend(_utf8_clean(other))
+        fixes = [e for e in fixes if e not in other]
+        problems = ["fix: an edit contains text UTF-8 cannot hold"] * sum(not _utf8_ok(e) for e in fixes)
+        applied = []
+        for e in (e for e in fixes if _utf8_ok(e)):
+            d3, p = G.apply_edits(d2, [e])
+            if p:
+                problems += p
+            else:
+                d2 = d3
+                applied.append(e)
+        entry.setdefault("fix_rounds", []).append({"round": round_no, "applied": _utf8_clean(applied),
+                                                   "problems": _utf8_clean(problems)})
+        if _unit_counts(d2) != _unit_counts(d):
+            # fix() deleted, split or merged a sentence: tag_drift can never accept this draft, so no more calls
+            entry.setdefault("drift", []).append(tag_drift(d, d2))
+            entry["result"] = "a fix round added, dropped, merged or split a sentence; kept the draft that passed before the self-check"
+            return d
+    entry["result"] = "edits failed our checks; kept the draft that passed before the self-check"
+    return d
+
+
+def run_self_check(client, ledger, log, d, sources, extra_pool, articles, run_date, tag: str) -> dict:
+    """run_daily's whole self-check step: returns the draft to publish and never raises an Exception.
+    Owner 2026-11-26: a new step must never block what already works. Every failure in here, a bug in our own
+    code included, keeps the clean draft `d`; the run summary line shows the stage and error type every day,
+    which is how a bug here gets noticed. Keeping the log is inside the protection too, and a draft that comes
+    out edited is checked once more against `d` (tag_drift, which covers the non-text fields, and UTF-8)."""
+    out = d
+    try:
+        out = self_checked(client, ledger, log, d, sources, extra_pool, articles, run_date, "daily", (450, 1100),
+                           (700, 2400), tag)
+        if out is not d and (tag_drift(d, out) or not _utf8_ok(out)):
+            raise RuntimeError("the draft to adopt failed the final check against the clean draft")
+    except Exception as e:  # noqa: BLE001
+        out = d
+        try:
+            if not log.get("self_check"):
+                log["self_check"] = [{"candidate": tag}]
+            entry = log["self_check"][-1]
+            entry.update(result="self-check failed; kept the draft that passed our checks",
+                         error={"stage": entry.get("stage", "self-check"), "type": type(e).__name__,
+                                "message": redact(str(e))[:300]})
+        except Exception:  # noqa: BLE001
+            log["self_check"] = [{"candidate": tag, "result": "self-check failed; kept the draft that passed our checks",
+                                  "error": {"stage": "self-check", "type": "unrecorded", "message": ""}}]
+    try:
+        kept = _utf8_clean(log.get("self_check") or [])
+        json.dumps(kept, ensure_ascii=False, default=str).encode("utf-8")  # what main() will write
+        log["self_check"] = kept
+    except Exception as e:  # noqa: BLE001
+        out = d
+        log["self_check"] = [{"candidate": tag, "result": "self-check failed; kept the draft that passed our checks",
+                              "error": {"stage": "keep the log", "type": type(e).__name__, "message": ""}}]
+    return out
+
+
 def gates(d: dict, sources: list[dict], extra_pool: list[str], articles: list[dict], run_date: date,
           mode: str, en_words: tuple[int, int], zh_chars: tuple[int, int]) -> list[str]:
     src = [s["text"] for s in sources]
@@ -1133,6 +1436,8 @@ def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: dat
         if d is None:
             clog["skipped"] = ["failed gates after one rewrite"]
             continue
+        d = run_self_check(client, ledger, log, d, good, extra, articles, run_date, tag)
+        log["_cache"]["drafts"].append({"candidate": tag, "attempt": "self-check", "draft": d, "failures": []})
         published = datetime.now(timezone.utc).replace(microsecond=0)
         spec = {"mode": "daily", "slug_base": f"{run_date.isoformat()}-{d['slug']}", "kind": "news",
                 "published": published.isoformat(), "run_date": run_date.isoformat(),
@@ -1591,8 +1896,13 @@ def main(argv: list[str] | None = None) -> int:
         # The whole log is masked once more on its way out, whichever path put text into it (Codex)
         (RUNS / f"{run_id}.json").write_text(redact(json.dumps(log, ensure_ascii=False, indent=1, default=str)),
                                              "utf-8")
-        print(redact(json.dumps({k: log.get(k) for k in ("run", "published", "day_result", "error", "source",
-                                                         "usd_this_run")}, ensure_ascii=False)))
+        summary = {k: log.get(k) for k in ("run", "published", "day_result", "error", "source", "usd_this_run")}
+        if log.get("self_check"):  # daily only; faq-daily.ps1 copies this line into its log
+            try:
+                summary["self_check"] = self_check_summary(log)
+            except Exception as e:  # noqa: BLE001  (the article is written by now; a summary bug must not fail the run)
+                summary["self_check"] = f"summary unavailable: {type(e).__name__}"
+        print(redact(json.dumps(summary, ensure_ascii=False)))
     return code
 
 

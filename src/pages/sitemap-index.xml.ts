@@ -1,12 +1,13 @@
 import { SITE } from '../data/site';
 import { CATEGORIES } from '../lib/categories';
-import { getPublicArticles } from '../lib/articles';
+import { getNewsSitemapArticles, getPublicArticles } from '../lib/articles';
 import { renderSitemapIndex, xmlResponse } from '../lib/sitemap';
 
 export const prerender = true;
 
 export async function GET() {
   const articles = await getPublicArticles();
+  const news = await getNewsSitemapArticles();
 
   const lastmodByCategory: Record<string, string> = {};
   let globalLastmod: string | undefined;
@@ -27,7 +28,8 @@ export async function GET() {
       loc: `${SITE.url}/sitemap-${c.slug}.xml`,
       lastmod: lastmodByCategory[c.slug],
     })),
-    { loc: `${SITE.url}/news-sitemap.xml`, lastmod: globalLastmod },
+    // An empty child sitemap reads as broken (see getNewsSitemapArticles); robots.txt still declares it.
+    ...(news.length > 0 ? [{ loc: `${SITE.url}/news-sitemap.xml`, lastmod: globalLastmod }] : []),
   ];
 
   return xmlResponse(renderSitemapIndex(sitemaps));

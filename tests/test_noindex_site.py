@@ -95,6 +95,11 @@ def test_noindex_article_is_in_no_sitemap(site):
             assert f"/{lang}/products/{SHOWN}-{lang}/" in maps[name], name
 
 
+def test_index_lists_news_sitemap_when_it_has_urls(site):
+    index = sitemaps(site)["sitemap-index.xml"]
+    assert "<loc>https://faq.com.tw/news-sitemap.xml</loc>" in index
+
+
 def test_category_sitemap_lastmod_is_modified_date(site):
     xml = sitemaps(site)["sitemap-products.xml"]
     entry = re.search(rf"<url><loc>[^<]*/en/products/{SHOWN}-en/</loc><lastmod>([^<]+)</lastmod>", xml)

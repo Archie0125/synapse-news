@@ -1,5 +1,5 @@
 import { SITE } from '../data/site';
-import { getSitemapArticles } from '../lib/articles';
+import { getNewsSitemapArticles } from '../lib/articles';
 
 export const prerender = true;
 
@@ -12,19 +12,10 @@ function xmlEscape(s: string): string {
     .replace(/'/g, '&apos;');
 }
 
+// Always built, even with no <url> (still a valid urlset): robots.txt declares this file directly,
+// so it must not 404. Only the sitemap index leaves it out while it is empty.
 export async function GET() {
-  const articles = await getSitemapArticles();
-  // Google News crawls articles published in the last ~2 days.
-  // Use start-of-day 2 days ago so midnight-timestamped articles are included.
-  const cutoff = new Date();
-  cutoff.setUTCHours(0, 0, 0, 0);
-  cutoff.setUTCDate(cutoff.getUTCDate() - 2);
-  const cutoffMs = cutoff.getTime();
-
-  const recent = articles
-    // Weekly recaps are type 'analysis' and are not news; keep them out of Google News.
-    .filter((a) => a.data.type === 'news' && a.data.publishedAt.getTime() >= cutoffMs)
-    .sort((a, b) => b.data.publishedAt.getTime() - a.data.publishedAt.getTime());
+  const recent = await getNewsSitemapArticles();
 
   const items = recent
     .map((a) => {

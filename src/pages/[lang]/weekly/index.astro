@@ -1,0 +1,45 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { LANGS, t, type Lang } from '../../../lib/i18n';
+import { getPublicArticles } from '../../../lib/articles';
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+// The pipeline names a recap `<date written>-ai-week-<week start>-<lang>`; every recap of a
+// backfill shares one publishedAt, so the week start in the slug is the only usable order.
+const WEEK_SLUG = /-ai-week-(\d{4}-\d{2}-\d{2})-(?:en|zh)$/;
+const weeks = (await getPublicArticles())
+  .filter(a => a.data.lang === lang && WEEK_SLUG.test(a.id))
+  .map(a => ({ article: a, weekStart: a.id.match(WEEK_SLUG)![1] }))
+  .sort((a, b) => b.weekStart.localeCompare(a.weekStart));
+---
+
+<BaseLayout title={t(lang, 'weekly.title')} description={t(lang, 'weekly.description')} lang={lang}>
+  <div class="container py-8 md:py-12 max-w-[720px] mx-auto">
+    <header class="mb-8">
+      <h1 class="font-headline text-3xl md:text-4xl mb-2">{t(lang, 'weekly.title')}</h1>
+      <p class="text-[var(--color-text-muted)]">{t(lang, 'weekly.description')}</p>
+      <div class="h-1 w-16 rounded mt-3 bg-[var(--color-accent)]"></div>
+    </header>
+
+    {weeks.length > 0 ? (
+      <ol id="weekly-list" class="space-y-6">
+        {weeks.map(({ article, weekStart }) => (
+          <li data-week-start={weekStart}>
+            <a href={`/${lang}/${article.data.category}/${article.id}/`} class="font-headline text-lg leading-snug hover:underline">
+              {article.data.title}
+            </a>
+            <p class="mt-1 text-sm text-[var(--color-text-muted)]">{article.data.summary}</p>
+          </li>
+        ))}
+      </ol>
+    ) : (
+      <p class="text-[var(--color-text-muted)] text-lg py-12 text-center">
+        {t(lang, 'category.no_articles')}
+      </p>
+    )}
+  </div>
+</BaseLayout>

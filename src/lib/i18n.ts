@@ -22,6 +22,7 @@ const translations = {
     'nav.home': 'Home',
     'nav.search': 'Search',
     'nav.all': 'All',
+    'nav.weekly': 'AI Week',
 
     // Categories
     'cat.ai-ml': 'AI & ML',
@@ -65,6 +66,10 @@ const translations = {
     'all.title': 'All Articles',
     'all.description': 'Browse every article published on this site.',
 
+    // AI Week series index
+    'weekly.title': 'AI Week',
+    'weekly.description': 'Every AI Week recap: the main AI news of each week, newest week first.',
+
     // Category page
     'category.no_articles': 'No articles yet. The pipeline will populate this category soon.',
 
@@ -90,6 +95,7 @@ const translations = {
     'nav.home': '首頁',
     'nav.search': '搜尋',
     'nav.all': '全部',
+    'nav.weekly': 'AI 週報',
 
     // Categories
     'cat.ai-ml': 'AI 與機器學習',
@@ -132,6 +138,10 @@ const translations = {
     // All articles page
     'all.title': '全部文章',
     'all.description': '瀏覽本站所有已發佈的文章。',
+
+    // AI Week series index
+    'weekly.title': 'AI 週報',
+    'weekly.description': '所有 AI 週報：每週重要的 AI 新聞整理，最新的一週排在最前面。',
 
     // Category page
     'category.no_articles': '目前尚無文章，管線將很快補充此分類的內容。',

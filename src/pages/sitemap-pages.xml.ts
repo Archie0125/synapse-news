@@ -13,8 +13,8 @@ export async function GET() {
       { loc: `${SITE.url}/en/${c.slug}/`, changefreq: 'daily', priority: 0.8 },
       { loc: `${SITE.url}/zh/${c.slug}/`, changefreq: 'daily', priority: 0.8 },
     ]),
-    { loc: `${SITE.url}/en/threads/`, changefreq: 'weekly', priority: 0.5 },
-    { loc: `${SITE.url}/zh/threads/`, changefreq: 'weekly', priority: 0.5 },
+    { loc: `${SITE.url}/en/weekly/`, changefreq: 'weekly', priority: 0.8 },
+    { loc: `${SITE.url}/zh/weekly/`, changefreq: 'weekly', priority: 0.8 },
   ];
 
   return xmlResponse(renderUrlset(entries));

@@ -26,7 +26,7 @@ const title = lang === 'zh' ? 'Threads 發文排程' : 'Threads Queue';
 const subtitle = lang === 'zh' ? '即將發佈到 Threads 的內容預覽' : 'Preview of upcoming Threads posts';
 ---
 
-<BaseLayout title={title} lang={lang}>
+<BaseLayout title={title} lang={lang} noindex>
   <div class="container py-8 md:py-12 max-w-[720px] mx-auto">
     <header class="mb-8">
       <h1 class="font-headline text-3xl md:text-4xl mb-2">{title}</h1>

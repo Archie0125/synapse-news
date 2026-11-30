@@ -12,6 +12,7 @@ lang: zh
 publishedAt: '2026-11-13T18:00:39+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: Hugging Face Blog
   url: https://huggingface.co/blog/nvidia/simready-assets-robot-pick-and-place

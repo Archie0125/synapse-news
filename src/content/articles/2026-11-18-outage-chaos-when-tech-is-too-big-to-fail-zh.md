@@ -12,6 +12,7 @@ lang: zh
 publishedAt: '2026-11-18T19:52:17+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/outage-chaos-when-tech-too-big-fail

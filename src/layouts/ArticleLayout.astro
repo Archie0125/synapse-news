@@ -28,6 +28,7 @@ interface Props {
   lang?: Lang;
   slug?: string;
   faqs?: FAQ[];
+  noindex?: boolean;
 }
 
 const {
@@ -44,6 +45,7 @@ const {
   lang = 'en',
   slug = '',
   faqs = [],
+  noindex = false,
 } = Astro.props;
 
 const readingTime = getReadingTimeLocalized(content, lang);
@@ -65,6 +67,7 @@ const wordCount = content
   sources={sources}
   faqs={faqs}
   wordCount={wordCount}
+  noindex={noindex}
 >
   <div id="reading-progress" class="reading-progress"></div>
   <script is:inline>

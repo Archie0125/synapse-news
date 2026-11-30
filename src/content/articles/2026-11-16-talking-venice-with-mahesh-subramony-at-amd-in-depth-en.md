@@ -18,6 +18,7 @@ lang: en
 publishedAt: '2026-11-16T20:32:28+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: AnandTech / Chips and Cheese
   url: https://chipsandcheese.com/p/talking-venice-with-mahesh-subramony

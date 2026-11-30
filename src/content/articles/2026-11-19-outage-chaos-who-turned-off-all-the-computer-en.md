@@ -20,6 +20,7 @@ lang: en
 publishedAt: '2026-11-19T23:30:50+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/outage-chaos-who-turned-all-computer

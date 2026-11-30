@@ -14,6 +14,7 @@ lang: zh
 publishedAt: '2026-11-14T19:00:44+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: ServeTheHome
   url: https://www.servethehome.com/amd-launches-epyc-embedded-9006-venice-gets-an-early-start-in-embedded/

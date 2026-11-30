@@ -14,6 +14,7 @@ lang: zh
 publishedAt: '2026-11-20T00:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: Hugging Face Blog
   url: https://huggingface.co/blog/harness-adapters-at-scale

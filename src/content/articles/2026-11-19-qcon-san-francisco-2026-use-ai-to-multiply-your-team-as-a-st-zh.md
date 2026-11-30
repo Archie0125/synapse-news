@@ -13,6 +13,7 @@ lang: zh
 publishedAt: '2026-11-19T13:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: InfoQ
   url: https://www.infoq.com/news/2026/11/ai-staff-engineer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

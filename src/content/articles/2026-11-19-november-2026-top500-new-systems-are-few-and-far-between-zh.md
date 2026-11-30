@@ -14,6 +14,7 @@ lang: zh
 publishedAt: '2026-11-19T17:48:48+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: ServeTheHome
   url: https://www.servethehome.com/november-2026-top500-new-systems-analysis/

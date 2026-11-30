@@ -21,6 +21,9 @@ const articles = defineCollection({
     // Only pipeline output that passed the editorial gate may bypass the
     // legacy production cutoff. Existing local preview drafts stay private.
     safeForPublic: z.boolean().default(false),
+    // Independent of safeForPublic: the page still builds (200, linkable from
+    // relatedSlugs) but gets robots noindex and is left out of every sitemap.
+    noindex: z.boolean().default(false),
     // Optional — pipeline doesn't emit these yet; present articles still validate
     modifiedAt: z.coerce.date().optional(),
     faqs: z.array(z.object({

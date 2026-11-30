@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-16T07:00:21+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: ServeTheHome
   url: https://www.servethehome.com/te-connectivity-at-ocp-summit-2026-the-interview/

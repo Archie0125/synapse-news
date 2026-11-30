@@ -21,6 +21,7 @@ lang: en
 publishedAt: '2026-11-17T21:08:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/justice-department-wants-give-patent-trolls-more-power

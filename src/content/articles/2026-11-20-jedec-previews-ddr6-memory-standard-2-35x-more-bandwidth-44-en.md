@@ -18,6 +18,7 @@ lang: en
 publishedAt: '2026-11-20T23:40:12+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: ServeTheHome
   url: https://www.servethehome.com/jedec-previews-ddr6-memory-standard-2-35x-more-bandwidth-44-narrower-dimms/

@@ -29,6 +29,7 @@ interface Props {
   sources?: Source[];
   faqs?: FAQ[];
   wordCount?: number;
+  noindex?: boolean;
 }
 
 const {
@@ -44,6 +45,7 @@ const {
   sources = [],
   faqs = [],
   wordCount,
+  noindex = false,
 } = Astro.props;
 
 const htmlLang = lang === 'zh' ? 'zh-TW' : 'en';
@@ -89,6 +91,7 @@ const fontHref = `https://fonts.googleapis.com/css2?${fontFamilies.join('&')}&di
     sources={sources}
     faqs={faqs}
     wordCount={wordCount}
+    noindex={noindex}
   />
   <OrganizationSchema />
   <Analytics />

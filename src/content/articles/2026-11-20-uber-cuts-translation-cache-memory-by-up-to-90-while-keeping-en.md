@@ -20,6 +20,7 @@ lang: en
 publishedAt: '2026-11-20T14:38:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: InfoQ
   url: https://www.infoq.com/news/2026/11/uber-go-translation-cache/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

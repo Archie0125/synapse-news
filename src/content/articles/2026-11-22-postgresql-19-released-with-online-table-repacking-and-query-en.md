@@ -20,6 +20,7 @@ lang: en
 publishedAt: '2026-11-22T12:54:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: InfoQ
   url: https://www.infoq.com/news/2026/11/postgresql-19-released/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

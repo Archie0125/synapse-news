@@ -18,6 +18,7 @@ lang: en
 publishedAt: '2026-11-18T14:42:44+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: MIT Technology Review
   url: https://www.technologyreview.com/2026/11/18/1148650/ai-hype-index-ai-is-everywhere/

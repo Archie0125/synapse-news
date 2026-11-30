@@ -16,3 +16,9 @@ export async function getPublicArticles() {
   const articles = await getCollection('articles');
   return articles.filter(isPublicArticle);
 }
+
+// Every sitemap lists only these; noindex articles keep their public page.
+export async function getSitemapArticles() {
+  const articles = await getPublicArticles();
+  return articles.filter((a) => !a.data.noindex);
+}

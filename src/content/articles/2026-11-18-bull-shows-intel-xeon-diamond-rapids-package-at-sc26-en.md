@@ -18,6 +18,7 @@ lang: en
 publishedAt: '2026-11-18T17:21:10+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: ServeTheHome
   url: https://www.servethehome.com/bull-shows-intel-xeon-diamond-rapids-package-at-sc26/

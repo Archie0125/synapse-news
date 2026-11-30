@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-17T17:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: Google AI Blog
   url: https://blog.google/innovation-and-ai/products/gemini-app/tasks-in-gemini-free-new-features/

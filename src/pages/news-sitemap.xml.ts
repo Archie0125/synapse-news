@@ -1,5 +1,5 @@
 import { SITE } from '../data/site';
-import { getPublicArticles } from '../lib/articles';
+import { getSitemapArticles } from '../lib/articles';
 
 export const prerender = true;
 
@@ -13,7 +13,7 @@ function xmlEscape(s: string): string {
 }
 
 export async function GET() {
-  const articles = await getPublicArticles();
+  const articles = await getSitemapArticles();
   // Google News crawls articles published in the last ~2 days.
   // Use start-of-day 2 days ago so midnight-timestamped articles are included.
   const cutoff = new Date();

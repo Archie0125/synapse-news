@@ -13,6 +13,7 @@ lang: zh
 publishedAt: '2026-11-15T02:42:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: InfoQ
   url: https://www.infoq.com/news/2026/11/cohere-open-weight-egress-risk/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

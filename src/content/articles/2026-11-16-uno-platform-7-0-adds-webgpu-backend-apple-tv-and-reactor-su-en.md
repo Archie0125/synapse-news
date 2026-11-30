@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-16T09:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: InfoQ
   url: https://www.infoq.com/news/2026/11/Uno-Platform-6-7-targets/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global

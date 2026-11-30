@@ -20,6 +20,7 @@ lang: en
 publishedAt: '2026-11-18T10:20:30+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: MIT Technology Review
   url: https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/

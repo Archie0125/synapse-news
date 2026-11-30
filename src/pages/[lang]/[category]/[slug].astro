@@ -35,6 +35,7 @@ const { Content } = await render(article);
   lang={lang}
   slug={article.id}
   faqs={article.data.faqs}
+  noindex={article.data.noindex}
 >
   <Content />
 </ArticleLayout>

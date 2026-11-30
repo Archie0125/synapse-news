@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-13T21:29:31+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/tech-companies-are-trying-shift-entire-concept-privacy-again

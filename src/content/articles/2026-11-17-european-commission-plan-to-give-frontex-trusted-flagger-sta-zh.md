@@ -12,6 +12,7 @@ lang: zh
 publishedAt: '2026-11-17T11:33:26+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/european-commission-plan-give-frontex-trusted-flagger-status-threat-free-speech

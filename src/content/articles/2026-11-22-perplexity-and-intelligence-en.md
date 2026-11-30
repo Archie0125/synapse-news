@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-22T00:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: OpenAI Blog
   url: https://openai.com/index/perplexity-and-intelligence

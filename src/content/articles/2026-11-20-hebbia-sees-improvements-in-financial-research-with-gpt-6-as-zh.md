@@ -13,6 +13,7 @@ lang: zh
 publishedAt: '2026-11-20T00:00:00+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: OpenAI Blog
   url: https://openai.com/business/customer-stories/hebbia

@@ -19,6 +19,7 @@ lang: en
 publishedAt: '2026-11-20T21:52:51+00:00'
 relatedSlugs: []
 safeForPublic: true
+noindex: true
 sources:
 - name: EFF
   url: https://www.eff.org/deeplinks/2026/11/eff-congress-mass-surveillance-too-important-shove-must-pass-bill

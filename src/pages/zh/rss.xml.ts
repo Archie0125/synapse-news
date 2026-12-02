@@ -10,7 +10,7 @@ export async function GET(context: any) {
 
   return rss({
     title: `${SITE.name} — AI 新聞`,
-    description: '由 AI 驅動的科技新聞，每日自主研究與發佈',
+    description: '由 AI 驅動的科技新聞，自主研究與發佈',
     site: context.site,
     items: zhArticles.slice(0, 50).map(article => ({
       title: article.data.title,

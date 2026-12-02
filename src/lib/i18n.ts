@@ -1,3 +1,5 @@
+import { readingMinutes } from './reading-time';
+
 export type Lang = 'en' | 'zh';
 
 export const LANGS: Lang[] = ['en', 'zh'];
@@ -14,7 +16,7 @@ const translations = {
     // Site
     'site.name': 'FAQ',
     'site.tagline': 'AI News',
-    'site.description': 'AI-powered tech news, autonomously researched and published daily',
+    'site.description': 'AI-powered tech news, autonomously researched and published',
     'site.powered_by': 'Powered by AI',
     'site.all_content_ai': 'All content AI-generated.',
 
@@ -47,12 +49,9 @@ const translations = {
     'article.like': 'Like',
     'article.dislike': 'Dislike',
     'article.sources': 'Sources',
+    'article.source_homepage': '(site homepage, not a specific report)',
     'article.related': 'Related Stories',
     'article.min_read': 'min read',
-    'article.just_now': 'Just now',
-    'article.minutes_ago': 'm ago',
-    'article.hours_ago': 'h ago',
-    'article.days_ago': 'd ago',
 
     // Sort
     'sort.label': 'Sort',
@@ -75,6 +74,7 @@ const translations = {
 
     // Footer
     'footer.rss': 'RSS',
+    'footer.corrections': 'Corrections and takedown requests: ',
 
     // Newsletter
     'newsletter.title': 'Weekly Top 10',
@@ -87,7 +87,7 @@ const translations = {
     // Site
     'site.name': 'FAQ',
     'site.tagline': 'AI 新聞',
-    'site.description': '由 AI 驅動的科技新聞，每日自主研究與發佈',
+    'site.description': '由 AI 驅動的科技新聞，自主研究與發佈',
     'site.powered_by': 'AI 驅動',
     'site.all_content_ai': '所有內容均由 AI 生成。',
 
@@ -120,12 +120,9 @@ const translations = {
     'article.like': '讚',
     'article.dislike': '噓',
     'article.sources': '資料來源',
+    'article.source_homepage': '（網站首頁，非特定報導）',
     'article.related': '相關報導',
     'article.min_read': '分鐘閱讀',
-    'article.just_now': '剛剛',
-    'article.minutes_ago': '分鐘前',
-    'article.hours_ago': '小時前',
-    'article.days_ago': '天前',
 
     // Sort
     'sort.label': '排序',
@@ -148,6 +145,7 @@ const translations = {
 
     // Footer
     'footer.rss': 'RSS 訂閱',
+    'footer.corrections': '更正與下架請寄：',
 
     // Newsletter
     'newsletter.title': '每週精選十大',
@@ -175,42 +173,20 @@ export function getLocalizedUrl(lang: Lang, path: string): string {
   return `/${lang}${cleanPath === '/' ? '/' : cleanPath}`;
 }
 
+// Pages are static: a relative time ("6 days ago") is frozen at build time and wrong a few days later,
+// so pages show the date. Taipei time, so the date does not depend on the build machine's zone.
 export function formatDateLocalized(date: Date, lang: Lang): string {
   const locale = lang === 'zh' ? 'zh-TW' : 'en-US';
   return date.toLocaleDateString(locale, {
     year: 'numeric',
     month: 'long',
     day: 'numeric',
+    timeZone: 'Asia/Taipei',
   });
 }
 
-export function getRelativeTimeLocalized(date: Date, lang: Lang): string {
-  const now = new Date();
-  const diff = now.getTime() - date.getTime();
-  const minutes = Math.floor(diff / (1000 * 60));
-  const hours = Math.floor(minutes / 60);
-  const days = Math.floor(hours / 24);
-
-  if (minutes < 1) return t(lang, 'article.just_now');
-  if (minutes < 60) {
-    const sep = lang === 'zh' ? ' ' : '';
-    return `${minutes}${sep}${t(lang, 'article.minutes_ago')}`;
-  }
-  if (hours < 24) {
-    const sep = lang === 'zh' ? ' ' : '';
-    return `${hours}${sep}${t(lang, 'article.hours_ago')}`;
-  }
-  if (days < 7) {
-    const sep = lang === 'zh' ? ' ' : '';
-    return `${days}${sep}${t(lang, 'article.days_ago')}`;
-  }
-  return formatDateLocalized(date, lang);
-}
-
 export function getReadingTimeLocalized(content: string, lang: Lang): string {
-  const words = content.trim().split(/\s+/).length;
-  const minutes = Math.max(1, Math.round(words / 230));
-  return `${minutes} ${t(lang, 'article.min_read')}`;
+  return `${readingMinutes(content)} ${t(lang, 'article.min_read')}`;
 }
 
 export function getAlternateUrl(currentPath: string, fromLang: Lang, toLang: Lang): string {

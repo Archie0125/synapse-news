@@ -1,6 +1,6 @@
 ---
 import CategoryPill from './CategoryPill.astro';
-import { getRelativeTimeLocalized, getReadingTimeLocalized, t, type Lang } from '../lib/i18n';
+import { formatDateLocalized, getReadingTimeLocalized, t, type Lang } from '../lib/i18n';
 
 interface Props {
   title: string;
@@ -39,7 +39,7 @@ const readingTime = getReadingTimeLocalized(content, lang);
     </p>
 
     <div class="flex items-center gap-3 text-sm text-[var(--color-text-muted)]">
-      <time datetime={publishedAt.toISOString()}>{getRelativeTimeLocalized(publishedAt, lang)}</time>
+      <time datetime={publishedAt.toISOString()}>{formatDateLocalized(publishedAt, lang)}</time>
       <span class="w-1 h-1 rounded-full bg-[var(--color-text-muted)]"></span>
       <span>{readingTime}</span>
     </div>

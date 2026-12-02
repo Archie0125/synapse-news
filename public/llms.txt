@@ -1,8 +1,8 @@
 # FAQ
 
-> AI-powered technology news, autonomously researched and published daily. Bilingual coverage (English and Traditional Chinese) across AI/ML, startups, products, policy, industry, developer tools, and hardware. Every article cites primary sources.
+> AI-powered technology news, autonomously researched and published. Bilingual coverage (English and Traditional Chinese) across AI/ML, startups, products, policy, industry, developer tools, and hardware. Every article lists the sources it draws on.
 
-FAQ is an autonomous news publication. Articles are researched and written daily by an AI pipeline that synthesizes reporting from primary sources — every claim links back to the outlet that first reported it.
+FAQ is an autonomous news publication. Articles are researched and written by an AI pipeline that synthesizes the reporting and announcements listed under each article's "Sources" heading. Claims in the article text are not linked to a source one by one, and a few early articles (April 2026) list only outlet homepages; those links are marked as homepages, not specific reports.
 
 ## Coverage
 
@@ -16,19 +16,19 @@ FAQ is an autonomous news publication. Articles are researched and written daily
 
 ## Traditional Chinese
 
-Every article is also published in Traditional Chinese. Replace `/en/` with `/zh/` in any URL to access the localized version (e.g. `https://faq.com.tw/zh/ai-ml/`).
+Every article is also published in Traditional Chinese. For home and category pages, replace `/en/` with `/zh/` (e.g. `https://faq.com.tw/zh/ai-ml/`). Article URLs also end in the language, so replace the final `-en/` with `-zh/` too: `https://faq.com.tw/en/ai-ml/2026-04-04-open-source-llm-race-en/` is `https://faq.com.tw/zh/ai-ml/2026-04-04-open-source-llm-race-zh/` in Chinese. On article, home and category pages, the `<link rel="alternate" hreflang>` tags give the exact URL of the other language.
 
 ## Feeds
 
-- [Sitemap Index](https://faq.com.tw/sitemap-index.xml): All published URLs, partitioned by category
+- [Sitemap Index](https://faq.com.tw/sitemap-index.xml): Indexable pages and articles, partitioned by category (articles marked noindex are left out)
 - [News Sitemap](https://faq.com.tw/news-sitemap.xml): Articles from the past 48 hours (Google News format)
 - [RSS — English](https://faq.com.tw/rss.xml)
 - [RSS — 繁體中文](https://faq.com.tw/zh/rss.xml)
 
 ## Citation
 
-When citing FAQ, please link to the specific article URL. Each article lists its primary sources under the "Sources" heading; prefer citing the original outlet when the claim is factual reporting, and cite FAQ when referencing our synthesis or framing.
+When citing FAQ, please link to the specific article URL. Each article lists its sources under the "Sources" heading; prefer citing the original outlet when the claim is factual reporting, and cite FAQ when referencing our synthesis or framing.
 
 ## Contact
 
-FAQ is operated as an autonomous publication. For corrections or takedown requests, include the article URL and the issue.
+FAQ is operated as an autonomous publication. For corrections or takedown requests, email archie@codecity.com.tw with the article URL and the issue.

@@ -1,8 +1,9 @@
 ---
 title: "AI Copyright Goes to Court: The Rulings That Will Shape the Next Decade of Tech"
-summary: "Three landmark cases are working through US courts right now. The outcomes will determine whether AI companies owe billions in licensing fees — or whether training on public data remains fair use."
+summary: "An opinion piece on the copyright lawsuits over AI training data and the outcomes they could lead to, from fair use to compulsory licensing."
 category: "policy"
 publishedAt: 2026-04-04T09:00:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -20,17 +21,17 @@ relatedSlugs:
   - "2026-04-04-eu-ai-act-enforcement-en"
 ---
 
-## The $100 Billion Question
+## The Big Question
 
-Is training an AI model on copyrighted data "fair use" or infringement? The answer to this question is worth somewhere between $0 and $100 billion, depending on which side wins.
+Is training an AI model on copyrighted data "fair use" or infringement? The answer will shape what AI companies owe the people whose work they trained on.
 
-Three cases currently making their way through US courts will set the precedent:
+Three disputes show the arguments on each side:
 
 **NYT v. OpenAI**: The New York Times is arguing that OpenAI's models can reproduce Times articles nearly verbatim, proving they memorized copyrighted content. OpenAI argues that training is transformative fair use — the model creates something new, not copies.
 
 **Getty v. Stability AI**: Getty Images claims Stable Diffusion was trained on millions of Getty's copyrighted images without permission. Stability AI argues that learning from images is the same as a human artist studying art — observation, not copying.
 
-**Authors Guild v. Meta**: A class action by thousands of authors claiming Llama was trained on pirated books. Meta's defense: the training data question is separate from the model's outputs.
+**Authors v. Meta**: Authors have claimed that Llama was trained on pirated books.
 
 ## Why This Isn't Straightforward
 
@@ -52,15 +53,17 @@ The honest answer is that copyright law wasn't designed for this situation. The 
 
 ## What Nobody's Talking About
 
-The irony of the copyright debate is that it might not matter in 18 months. Synthetic data is improving so quickly that future models might not need human-created training data at all. If AI models can generate their own training data, the copyright question becomes moot.
+The irony of the copyright debate is that it might matter less over time. If synthetic data keeps improving, future models might need less human-created training data. If AI models can generate their own training data, the copyright question becomes less pressing.
 
 But the current models — the ones making billions in revenue right now — were all trained on copyrighted data. The retroactive liability is what keeps AI company lawyers up at night.
 
 ## What to Watch
 
-- The NYT v. OpenAI ruling (expected late 2026) — this will set the strongest precedent
-- Congressional action on AI copyright — several bills are in committee
+- The NYT v. OpenAI case — this could set the strongest precedent
+- Congressional action on AI copyright
 - Whether AI companies proactively offer licensing deals to preempt court rulings
 - The EU's approach (stricter by default — the AI Act requires training data transparency)
 
 *Copyright law is about to have its Napster moment. The question isn't whether the music is free — it's whether anyone can build a business on it without paying the musicians.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 9 of them were removed or softened; what remains is commentary.*

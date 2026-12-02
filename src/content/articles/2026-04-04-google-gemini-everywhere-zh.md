@@ -1,8 +1,9 @@
 ---
-title: "Google 把 Gemini 塞進所有產品：天才佈局還是飢不擇食？"
-summary: "Gemini 現在在搜尋、Gmail、Docs、Android、Chrome、Maps 和 Photos 裡都有。Google 把 AI 塞進它擁有的每一個產品。問題是，無處不在等於有價值嗎？"
+title: "Google 的「Gemini 無所不在」策略：天才佈局還是飢不擇食？"
+summary: "一篇評論：Google 把 Gemini 放進從搜尋到 Gmail、Docs 的各種產品，無處不在究竟有沒有價值。"
 category: "products"
 publishedAt: 2026-04-04T09:35:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "zh"
 featured: true
 trending: true
@@ -22,13 +23,13 @@ relatedSlugs: []
 
 ## AI 無所不在，差異化無處可尋
 
-Google 的春季產品更新剛落地，主題一目了然：Gemini 在所有東西裡面。搜尋結果現在預設顯示「AI 總覽」。Gmail 在你讀信之前就擬好回覆。Google Docs 建議整段文字。Android 通知列幫你摘要一整天。Chrome 透過理解上下文自動填表。Maps 在你還沒問之前就預測你要去哪。
+Google 持續把 Gemini 放進它幾乎所有的產品，從搜尋的 AI 總覽，到 Gmail 和 Docs 的寫作協助。
 
 從技術角度看很厲害。但也引出了一個 Google 沒人想回答的問題：如果 AI 無所不在，那它到底在哪？
 
 ## 通路優勢是真的
 
-先給應有的肯定。Google 有一個所有 AI 新創都買不到的東西：**30 億使用者每天起床就打開 Google 的產品。**
+先給應有的肯定。Google 有一個所有 AI 新創都買不到的東西：**數十億每天起床就打開 Google 產品的使用者。**
 
 當 OpenAI 做一個聊天機器人然後期望人們主動來用時，Google 把 AI 注入到人們已經在用的工具裡。這不是小事。它意味著：
 
@@ -36,7 +37,7 @@ Google 的春季產品更新剛落地，主題一目了然：Gemini 在所有東
 - 海量訓練信號 — 數十億使用者互動產生回饋資料
 - 鎖定效果加強 — 每一個 AI 功能都讓 Google 生態系更有黏性
 
-Microsoft 在 Office 365 用 Copilot 做一樣的事，但 Google 的消費者觸及面更廣。光是 Android 就把 Gemini 放在 30 億支手機上。
+Microsoft 在 Office 365 用 Copilot 做一樣的事，但 Google 的消費者觸及面更廣。
 
 ## 問題：是功能，不是產品
 
@@ -54,7 +55,7 @@ Microsoft 在 Office 365 用 Copilot 做一樣的事，但 Google 的消費者�
 
 搜尋裡的 AI 總覽值得單獨討論，因為這牽涉到生存級的風險。
 
-Google 搜尋每年靠廣告賺大約 1750 億美元。AI 總覽直接回答使用者的問題，減少點擊進網站的需要。更少點擊 = 更少廣告曝光 = 營收侵蝕。
+搜尋廣告是 Google 最大的生意。AI 總覽直接回答使用者的問題，減少點進網站的需要。更少點擊 = 更少廣告曝光 = 營收被侵蝕。
 
 Google 本質上是在自我蠶食它的金雞母，因為它不得不這麼做。如果他們不在搜尋加 AI，其他人（Perplexity、ChatGPT 搜尋）就會變成資訊查詢的預設起點。
 
@@ -71,8 +72,10 @@ Google 的工程人才現在分散在數十個 Gemini 整合案上。每個團�
 ## 觀察重點
 
 - Google 下季的廣告營收 — 任何 AI 總覽蠶食的跡象都會嚇到華爾街
-- Google 會不會推出獨立的 Gemini 產品來正面對抗 ChatGPT
+- Gemini app 能不能正面對抗 ChatGPT
 - 使用者對 AI 功能的感受數據 — 人們在用還是在關掉？
 - 企業端：Google Workspace vs Microsoft 365 Copilot 在企業 AI 採用上的競爭
 
 *Google 的策略是賭最好的 AI 就是你不會注意到的 AI。OpenAI 的策略正好相反 — 最好的 AI 是那個你停不下來談論的。兩者不可能都對。*
+
+*更正（2026 年 12 月 2 日）：本頁列出的來源只是網站首頁，不是具體報導，依賴它們的數字與事實陳述無法查證，已刪除或改寫 7 處；保留的內容屬於評論。*

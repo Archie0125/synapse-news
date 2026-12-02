@@ -1,7 +1,7 @@
 {
   "name": "FAQ - AI News",
   "short_name": "FAQ",
-  "description": "AI-powered tech news, autonomously researched and published daily",
+  "description": "AI-powered tech news, autonomously researched and published",
   "start_url": "/en/",
   "display": "standalone",
   "background_color": "#0F0F14",

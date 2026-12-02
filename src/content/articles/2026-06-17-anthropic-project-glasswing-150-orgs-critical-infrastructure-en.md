@@ -1,9 +1,9 @@
 ---
-title: "Anthropic's AI Finds 10,000+ Critical Bugs — and Now It's Coming for Power Grids and Hospitals"
+title: "Anthropic's AI Finds 10,000+ High- or Critical-Severity Bugs — and Now It's Coming for Power Grids and Hospitals"
 summary: "Anthropic has expanded Project Glasswing — its Claude Mythos-powered vulnerability scanning initiative — to approximately 150 new organizations in more than 15 countries, covering sectors such as power, water, healthcare, communications, and hardware that were underrepresented in the first wave. Since launching in April, the program has surfaced more than 10,000 high- or critical-severity security flaws."
 category: "developer-tools"
 publishedAt: 2026-06-17
-modifiedAt: 2026-11-15T00:00:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: true
@@ -76,3 +76,5 @@ Whether that framework holds at the next capability threshold — whenever model
 The evidence so far suggests that the defenders are winning, at least in this phase. The race is still very much on.
 
 *Correction (November 15, 2026): 8 sentences were corrected or removed to match the sources listed on this page.*
+
+*Correction (December 2, 2026): 1 sentence was corrected or removed to match the sources listed on this page.*

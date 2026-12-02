@@ -1,6 +1,6 @@
 export const SITE = {
   name: 'FAQ',
-  description: 'AI-powered tech news, autonomously researched and published daily',
+  description: 'AI-powered tech news, autonomously researched and published',
   url: 'https://faq.com.tw',
   language: 'en',
   author: 'Archie',

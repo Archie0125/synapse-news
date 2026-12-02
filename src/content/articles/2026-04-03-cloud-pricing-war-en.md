@@ -1,8 +1,9 @@
 ---
-title: "The Cloud Pricing War Is Here: AWS vs Azure vs GCP in the AI Era"
-summary: "Cloud providers are slashing GPU instance prices by 30-50% while simultaneously locking customers into multi-year AI commitments. The economics of cloud computing are being rewritten."
+title: "Cloud Pricing in the AI Era: AWS vs Azure vs GCP"
+summary: "An opinion piece on how GPU instance pricing, multi-year commitments and managed AI services shape the competition between AWS, Azure and Google Cloud."
 category: "industry"
 publishedAt: 2026-04-03T09:05:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -21,34 +22,15 @@ relatedSlugs:
   - "2026-04-03-nvidia-blackwell-supply-en"
 ---
 
-## The Price Tags Just Got Interesting
-
-AWS slashed GPU instance pricing by 40% last month. Google Cloud responded with 45% cuts plus free egress on AI workloads. Azure matched within 48 hours and threw in 6 months of free Cosmos DB for AI applications.
-
-This isn't normal cloud pricing competition. This is a land grab for the most valuable workload type in computing history: AI inference and training.
-
-## Why Now?
-
-Three forces converging at once:
-
-**Supply catching up**: The GPU shortage that defined 2024-2025 is easing. NVIDIA shipped more Blackwell GPUs in Q1 2026 than total H100s sold in all of 2024. Cloud providers finally have inventory to sell aggressively.
-
-**Inference is the new compute**: Training gets the headlines, but inference — running models in production — generates the revenue. And inference workloads are growing 10x year-over-year as enterprises deploy AI applications.
-
-**Customer lock-in is the game**: Cloud providers don't make money on the GPU instance itself. They make money on the surrounding services — storage, networking, monitoring, managed databases. A customer who runs AI on Azure also runs everything else on Azure. The GPU is the loss leader.
+Customer lock-in is the game. Cloud providers don't make most of their money on the GPU instance itself; they make it on the surrounding services — storage, networking, monitoring, managed databases. A customer who runs AI on one cloud tends to run everything else there too, which makes GPU pricing a way to win the whole account.
 
 ## The Committed Spend Trap
 
-Here's the play that should make every CTO nervous: cloud providers are offering 50-70% discounts on GPU compute in exchange for 3-5 year committed spend agreements.
+Here's the play that should make every CTO careful: discounts on GPU compute offered in exchange for multi-year committed spend agreements.
 
-The pitch sounds great: "Lock in today's price for three years, get a massive discount." The reality:
+The pitch sounds great: "Lock in today's price for years, get a big discount." The catch:
 
-- GPU costs are dropping 30-40% per year naturally as new chips ship
-- A 3-year commitment at "50% off today's price" is actually paying more than spot price by year two
-- The commitment covers all cloud spend, not just GPU — so you're locked into everything
-- Breaking the commitment early costs 30-50% of remaining contract value
-
-Microsoft and Google are both offering these aggressively to enterprise customers. AWS is more cautious but still pushing Reserved Instances hard.
+- If the commitment covers all cloud spend, not just GPU, you're locked into everything
 
 ## The Real Battlefield: Managed AI Services
 
@@ -64,9 +46,11 @@ The provider that can offer competitive AI performance on their own custom silic
 
 ## What to Watch
 
-- Whether the pricing war sustains through Q3 or if providers pull back once they've captured share
+- Whether price competition on GPU instances sustains or providers pull back once they've captured share
 - Custom silicon adoption rates — if TPU/Inferentia/Trainium take meaningful share from NVIDIA instances
 - The impact on pure-play GPU cloud providers (CoreWeave, Lambda Labs) who can't match hyperscaler pricing
 - Enterprise multi-cloud strategies — are companies hedging across providers or going all-in?
 
-*The cloud pricing war isn't about who's cheapest today. It's about who owns the AI workload relationship for the next decade. The price cuts are just the opening move.*
+*Cloud pricing isn't about who's cheapest today. It's about who owns the AI workload relationship for the next decade.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 19 of them were removed or softened; what remains is commentary.*

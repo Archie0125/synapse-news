@@ -15,8 +15,8 @@ STATIC = REPO / ".vercel" / "output" / "static"
 ARTICLES = SRC / "content" / "articles"
 LANGS = ("en", "zh")
 SITE_DESCRIPTIONS = {
-    "en": "AI-powered tech news, autonomously researched and published daily",
-    "zh": "由 AI 驅動的科技新聞，每日自主研究與發佈",
+    "en": "AI-powered tech news, autonomously researched and published",
+    "zh": "由 AI 驅動的科技新聞，自主研究與發佈",
 }
 WEEK_FILE = re.compile(r"-ai-week-(\d{4}-\d{2}-\d{2})-(en|zh)\.md$")
 

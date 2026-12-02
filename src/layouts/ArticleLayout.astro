@@ -8,6 +8,7 @@ import ShareButtons from '../components/ShareButtons.astro';
 import ViewTracker from '../components/ViewTracker.astro';
 import ReactionButtons from '../components/ReactionButtons.astro';
 import { getReadingTimeLocalized, t, type Lang } from '../lib/i18n';
+import { countWords } from '../lib/reading-time';
 
 interface FAQ {
   question: string;
@@ -49,10 +50,7 @@ const {
 } = Astro.props;
 
 const readingTime = getReadingTimeLocalized(content, lang);
-// Approximate word count from markdown body (strip markdown tokens cheaply)
-const wordCount = content
-  ? content.replace(/[#*_`~>\-\[\]\(\)!]/g, ' ').trim().split(/\s+/).filter(Boolean).length
-  : undefined;
+const wordCount = content ? countWords(content) : undefined;
 ---
 
 <BaseLayout

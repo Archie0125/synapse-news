@@ -1,5 +1,5 @@
 ---
-import { getRelativeTimeLocalized, type Lang } from '../lib/i18n';
+import { formatDateLocalized, type Lang } from '../lib/i18n';
 
 interface Props {
   title: string;
@@ -22,7 +22,7 @@ const { title, category, publishedAt, slug, index, lang = 'en' } = Astro.props;
       {title}
     </h4>
     <time class="text-xs text-[var(--color-text-muted)]" datetime={publishedAt.toISOString()}>
-      {getRelativeTimeLocalized(publishedAt, lang)}
+      {formatDateLocalized(publishedAt, lang)}
     </time>
   </div>
 </a>

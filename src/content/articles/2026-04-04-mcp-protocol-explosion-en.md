@@ -1,8 +1,9 @@
 ---
 title: "MCP Is the New API: Why Model Context Protocol Is Quietly Reshaping AI Infrastructure"
-summary: "Anthropic's open protocol for connecting AI models to tools just crossed 10,000 community implementations. MCP might be the most important infrastructure standard since REST."
+summary: "An opinion piece arguing that Anthropic's Model Context Protocol, an open standard for connecting AI models to tools, could matter as much to AI as REST did to web APIs."
 category: "developer-tools"
 publishedAt: 2026-04-04T09:40:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: true
@@ -25,7 +26,7 @@ relatedSlugs:
 
 In November 2024, Anthropic quietly open-sourced the Model Context Protocol (MCP) — a standard for connecting AI models to external tools, data sources, and services. The AI community collectively shrugged.
 
-Eighteen months later, MCP has over 10,000 community-built implementations, native support in Claude Code, Cursor, Windsurf, and a dozen other AI tools, and is rapidly becoming the default way AI agents interact with the world.
+Since then, MCP has gained native support in Claude Code, Cursor, Windsurf and other AI tools, and is becoming a common way for AI agents to interact with the world.
 
 This is the most important infrastructure development in AI that almost nobody is talking about.
 
@@ -45,11 +46,11 @@ It's like how REST standardized web APIs. Before REST, every service had its own
 
 MCP's adoption curve is unusually steep for a protocol standard, and the reasons are instructive:
 
-**It's genuinely simple.** A basic MCP server is 50 lines of code. Compare this to building a custom OpenAI function calling integration (200+ lines, more if you handle edge cases).
+**It's genuinely simple.** A basic MCP server takes little code, far less than a custom integration for each AI tool.
 
 **Anthropic gave it away.** The protocol is fully open-source under MIT license. No vendor lock-in, no usage fees, no API keys. This removed the biggest adoption barrier.
 
-**Network effects kicked in.** Once Cursor adopted MCP, its 1M+ users could use any MCP server. Once Claude Code adopted it, Anthropic's entire user base had access. Each new client makes every existing server more valuable.
+**Network effects kicked in.** Once Cursor adopted MCP, its users could use any MCP server. Once Claude Code adopted it, Anthropic's entire user base had access. Each new client makes every existing server more valuable.
 
 **The community built the ecosystem.** GitHub, Slack, Notion, databases, cloud providers, monitoring tools — the community has built MCP servers for everything. You can now give an AI agent access to your entire tech stack through a few config lines.
 
@@ -59,22 +60,14 @@ MCP isn't just about making AI tools more useful. It's about making AI agents po
 
 An AI agent that can read your emails, check your calendar, update your project tracker, query your database, and deploy your code needs a standard way to interact with all these systems. Without MCP, you're writing custom glue code for each integration. With MCP, you plug in servers like Lego blocks.
 
-This is why the agent frameworks (LangChain, CrewAI, AutoGPT) are all adopting MCP. It's not a choice — it's the only standard that has critical mass.
-
-## The OpenAI Response
-
-OpenAI has notably not adopted MCP. They're pushing their own Responses API and tool-use patterns. This creates a fork in the ecosystem:
-
-- **MCP ecosystem**: Anthropic, Cursor, open-source agents, most developer tools
-- **OpenAI ecosystem**: ChatGPT plugins, GPT Actions, custom GPTs
-
-History suggests the open standard wins. But OpenAI has distribution advantages that can't be ignored. The outcome isn't decided yet.
+This is why agent frameworks are adding MCP support: it is the standard with the most momentum.
 
 ## What to Watch
 
-- Whether OpenAI adopts MCP or doubles down on proprietary tool integration
 - Enterprise MCP adoption — when companies standardize internal tools on MCP, the protocol becomes infrastructure
 - Security implications — MCP servers that give AI access to production databases need serious access controls
 - The emergence of MCP marketplaces — curated, verified servers for enterprise use
 
 *Every major platform shift has a protocol moment: HTTP for the web, REST for APIs, OAuth for auth. MCP might be that moment for AI. The companies building on it now will have a structural advantage when agents go mainstream.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 12 of them were removed or softened; what remains is commentary.*

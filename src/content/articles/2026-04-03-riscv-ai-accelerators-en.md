@@ -1,8 +1,9 @@
 ---
 title: "RISC-V AI Accelerators: The Dark Horse Nobody's Watching"
-summary: "While everyone fights over NVIDIA and AMD GPUs, a handful of startups are building AI chips on the open RISC-V architecture. They're years from maturity — but the implications for AI sovereignty are enormous."
+summary: "An opinion piece on AI chips built on the open RISC-V architecture: years from maturity, but potentially important for AI sovereignty."
 category: "hardware"
 publishedAt: 2026-04-03T09:15:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -30,7 +31,7 @@ For years, RISC-V was limited to microcontrollers and embedded devices. Now it's
 
 Several companies are building AI accelerators on RISC-V:
 
-**Esperanto Technologies** has ET-SoC-1, a 1,000+ core RISC-V chip designed for AI inference. It's not competing with NVIDIA on performance, but at 20 watts of power consumption per chip, it's targeting edge inference — running models on devices, not in data centers.
+**Esperanto Technologies** has ET-SoC-1, a many-core RISC-V chip designed for AI inference that does not try to match NVIDIA on raw performance.
 
 **Tenstorrent** (Jim Keller's company) is building RISC-V-based AI hardware that combines general-purpose RISC-V cores with custom tensor processing units. Their Wormhole chip handles both training and inference.
 
@@ -42,18 +43,18 @@ Several companies are building AI accelerators on RISC-V:
 
 RISC-V AI chips aren't going to replace NVIDIA next year. Or the year after that. But three dynamics make them strategically important:
 
-**AI sovereignty**: Countries that want domestic AI capability but lack semiconductor IP can build on RISC-V without licensing foreign architectures. India, Brazil, and several EU member states have RISC-V initiatives specifically for this reason.
+**AI sovereignty**: Countries that want domestic AI capability but lack semiconductor IP can build on RISC-V without licensing foreign architectures.
 
 **Edge AI**: The future of AI isn't just data centers — it's billions of devices running inference locally. These devices need cheap, efficient, customizable chips. RISC-V's open nature makes it ideal for custom AI accelerators at the edge.
 
-**The ARM risk**: ARM's IPO and subsequent licensing changes have made some customers nervous. RISC-V is insurance against ARM becoming too expensive or too restrictive. NVIDIA itself uses RISC-V cores in some products alongside ARM cores.
+**The ARM risk**: RISC-V is insurance against ARM licensing becoming too expensive or too restrictive.
 
 ## The Obstacles Are Real
 
 RISC-V AI chips face genuine challenges:
 
-- **Software ecosystem is immature**: CUDA has 15 years of libraries and tools. RISC-V AI tools are still being built
-- **Performance gap is significant**: Current RISC-V AI chips are 5-10x slower than NVIDIA's best for equivalent tasks
+- **Software ecosystem is immature**: CUDA has well over a decade of libraries and tools. RISC-V AI tools are still being built
+- **Performance gap is significant**: Current RISC-V AI chips trail NVIDIA's best on raw performance
 - **Manufacturing access**: Advanced chips need advanced fabs, and fab access is limited and geopolitically constrained
 - **Fragmentation risk**: Without a dominant vendor, different RISC-V AI chips may have incompatible software stacks
 
@@ -65,3 +66,5 @@ RISC-V AI chips face genuine challenges:
 - Government-funded RISC-V initiatives in Europe and Asia — policy money drives early adoption
 
 *RISC-V won't disrupt the AI chip market in 2026 or 2027. But by 2030, the idea that every AI chip runs on proprietary architectures licensed from two American companies will seem as quaint as the mainframe era. The question is whether you're positioned for that transition or will be scrambling to catch up.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 6 of them were removed or softened; what remains is commentary.*

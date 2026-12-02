@@ -1,6 +1,7 @@
 ---
 import { SITE } from '../data/site';
 import { t, type Lang, getAlternateUrl } from '../lib/i18n';
+import { isHomepageUrl } from '../lib/sources';
 
 interface Source {
   name: string;
@@ -60,8 +61,9 @@ const logoURL = new URL(SITE.logo, SITE.url).href;
 
 const effectiveModified = modifiedAt ?? publishedAt;
 
+// A site's front page is not a cited work, so it is left out of NewsArticle.citation.
 const citation = sources
-  .filter((s) => s.url && s.url.length > 0)
+  .filter((s) => s.url && s.url.length > 0 && !isHomepageUrl(s.url))
   .map((s) => ({
     '@type': 'Article',
     name: s.name,

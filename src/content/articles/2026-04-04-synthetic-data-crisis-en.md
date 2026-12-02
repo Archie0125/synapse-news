@@ -1,8 +1,9 @@
 ---
-title: "Synthetic Data Is Eating Real Data: The Training Data Crisis Nobody Talks About"
-summary: "AI labs are running out of high-quality human-generated training data. The solution — training on AI-generated data — works surprisingly well but creates risks nobody fully understands."
+title: "Synthetic Data and the Training Data Squeeze: Promise and Risks"
+summary: "An opinion piece on training AI with AI-generated data: how the techniques work, why curation matters, and the risks no one fully understands yet."
 category: "ai-ml"
 publishedAt: 2026-04-04T10:00:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -23,9 +24,9 @@ relatedSlugs:
 
 ## The Internet Isn't Big Enough
 
-Here's a fact that should make you uncomfortable: the major AI labs have essentially exhausted the supply of high-quality, publicly available training data.
+Here's a concern that should make you uncomfortable: the major AI labs may be running short of high-quality, publicly available training data.
 
-Estimates suggest that GPT-4 and Claude 3 were trained on roughly 10-15 trillion tokens of text — the majority of the quality-filtered public internet. GPT-5 and subsequent models need more data, but there isn't more quality data to find. The internet grows, but mostly with AI-generated content, SEO spam, and low-quality text.
+The internet keeps growing, but much of the new text is AI-generated content, SEO spam, and low-quality text.
 
 The AI industry's response: make more data. Specifically, use AI to generate training data for AI.
 
@@ -35,19 +36,13 @@ Synthetic data isn't just "feeding AI output back to AI." The techniques are mor
 
 **Self-play and self-improvement**: A model generates solutions, a verifier checks them, correct solutions become training data. This works remarkably well for math, coding, and logical reasoning — tasks where answers can be verified objectively.
 
-**Distillation**: A large, expensive model generates high-quality outputs that are used to train a smaller, cheaper model. This is how most "open-source" models are built — they're trained partly on GPT-4 or Claude outputs.
+**Distillation**: A large, expensive model generates high-quality outputs that are used to train a smaller, cheaper model.
 
 **Constitutional AI and RLHF**: Anthropic's approach uses AI to evaluate and improve its own outputs, creating synthetic preference data for alignment training.
 
 **Domain simulation**: For specialized applications (medical diagnosis, financial modeling, autonomous driving), synthetic data can cover scenarios that rarely appear in real data but are critical to handle correctly.
 
-## The Results Are Surprisingly Good
-
-Research from the past year shows that carefully curated synthetic data can match or exceed human-generated data quality for specific tasks:
-
-- Models trained with synthetic math data solve problems 15-20% more accurately than those trained on human data alone
-- Code models trained on synthetic debugging scenarios show better error-handling than those trained only on GitHub code
-- Multilingual models improve significantly when synthetic data fills gaps in under-represented languages
+## Quality Depends on Curation
 
 The key word is "carefully curated." Raw synthetic data is garbage. Filtered, verified, and strategically generated synthetic data is gold.
 
@@ -75,3 +70,5 @@ This creates a perverse incentive: AI labs are motivated to solve synthetic data
 - Regulatory response — should there be rules about synthetic data disclosure?
 
 *The irony is poetic: AI learned from humanity's collective output, and now it's learning from its own. Whether that's a virtuous cycle or a hall of mirrors depends on choices we're making right now — and most of them are being made behind closed doors.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 10 of them were removed or softened; what remains is commentary.*

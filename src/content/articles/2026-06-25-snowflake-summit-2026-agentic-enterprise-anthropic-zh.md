@@ -1,8 +1,9 @@
 ---
 title: "Snowflake 全力押注企業 AI 代理，CoWork、CoCo 攜手 Anthropic 重塑數據平台"
-summary: "Snowflake Summit 2026 於 6 月 2 日在舊金山登場，執行長 Sridhar Ramaswamy 以「代理型企業」為主軸，發布超過 26 項新功能，包含面向知識工作者的個人 AI 代理 CoWork，以及全棧 AI 編程代理 CoCo。Anthropic 總裁 Daniela Amodei 上台共同主講，Claude Opus 4.8 同步上架驅動兩款新品，標誌 Snowflake 從數據平台向企業 AI 作業系統的戰略轉型。"
+summary: "Snowflake Summit 2026 於 6 月 1 日在舊金山登場，執行長 Sridhar Ramaswamy 以「代理型企業」為主軸，發布超過 26 項新功能，包含面向知識工作者的個人 AI 代理 CoWork，以及全棧 AI 編程代理 CoCo。Anthropic 總裁 Daniela Amodei 上台共同主講，Claude Opus 4.8 同步上架驅動兩款新品，標誌 Snowflake 從數據平台向企業 AI 作業系統的戰略轉型。"
 category: "industry"
 publishedAt: 2026-06-25
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "zh"
 featured: false
 trending: false
@@ -33,7 +34,7 @@ relatedSlugs:
   - "2026-06-12-openai-acquires-ona-gitpod-codex-cloud-agents-zh"
 ---
 
-2026 年 6 月 2 日，Sridhar Ramaswamy 在舊金山 Moscone 中心走上台，迎接他擔任 Snowflake 執行長以來的第二次 Summit 大會。他帶來的，是一家在定位上已明顯轉型的公司。「數據雲」這個詞幾乎消失了；取而代之的，是一個以超過 26 項新功能建構的全棧代理平台，兩款大幅改版並重新命名的產品，以及 Anthropic 總裁 Daniela Amodei 親自登台共同主講的場景。
+2026 年 6 月 1 日，Sridhar Ramaswamy 在舊金山 Moscone 中心走上台，以開幕主題演講揭開 Summit 大會序幕。他帶來的，是一家在定位上已明顯轉型的公司。「數據雲」這個詞幾乎消失了；取而代之的，是一個以超過 26 項新功能建構的全棧代理平台，兩款大幅改版並重新命名的產品，以及 Anthropic 總裁 Daniela Amodei 親自登台共同主講的場景。
 
 訊號清晰：Snowflake 要建的，不是最好的數據庫，而是「代理型企業」的作業系統。
 
@@ -92,3 +93,5 @@ Snowflake 的布局印證了 2026 上半年在企業 AI 逐漸清晰的一個趨
 公司的戰略賭注是：企業 AI 將像雲端基礎設施一樣向平台集中——就像 AWS、Azure、Google Cloud 在早期混戰後逐漸主導市場。這個類比並不完美，但指向一個值得注意的可能：最終勝出的，不一定是擁有最強單一服務的公司，而是企業願意標準化、治理最完整的平台。
 
 若這個邏輯成立，Summit 2026 或許在日後回顧時，正是 Snowflake 正式宣示這個立場的時刻——以 20,000 名開發者與 Daniela Amodei 同台為證。
+
+*更正（2026 年 12 月 2 日）：已依本頁列出的來源更正或刪除 2 處。*

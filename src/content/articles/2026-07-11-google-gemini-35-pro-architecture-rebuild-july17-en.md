@@ -1,9 +1,9 @@
 ---
 title: "Google Scraps Gemini 3.5 Pro Architecture Entirely, Targets July 17 With Full Rebuild"
-summary: "Google DeepMind has abandoned the existing Gemini 2.5 Pro architecture mid-development and launched an entirely new pre-training run for Gemini 3.5 Pro, targeting a July 17 launch. The scrapped architecture hit performance ceilings in multi-step mathematical reasoning and SVG scene generation, prompting an unprecedented engineering pivot that DeepMind is betting will produce a model competitive with GPT-5.6 Sol and Anthropic's Fable 5."
+summary: "Google DeepMind has scrapped the base model behind Gemini 3.5 Pro, which was built on the Gemini 2.5 Pro base, and launched an entirely new pre-training run for Gemini 3.5 Pro, targeting a July 17 launch. The scrapped architecture hit performance ceilings in multi-step mathematical reasoning and SVG scene generation, prompting an unprecedented engineering pivot that DeepMind is betting will produce a model competitive with GPT-5.6 Sol and Anthropic's Fable 5."
 category: "ai-ml"
 publishedAt: 2026-07-11
-modifiedAt: 2026-11-15T00:00:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -71,3 +71,5 @@ If the rebuilt Gemini 3.5 Pro delivers on its specifications — particularly th
 July 17 will tell us whether the decision to restart was brilliant urgency or manufactured confidence.
 
 *Correction (November 15, 2026): 3 sentences were corrected or removed to match the sources listed on this page.*
+
+*Correction (December 2, 2026): 1 sentence was corrected or removed to match the sources listed on this page.*

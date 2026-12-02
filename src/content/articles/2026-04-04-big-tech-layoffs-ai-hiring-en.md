@@ -1,8 +1,9 @@
 ---
-title: "Big Tech's Great Swap: Laying Off Humans, Hiring AI Engineers at 3x the Salary"
-summary: "Tech companies cut 180,000 jobs in the past year while simultaneously posting record numbers of AI-related positions at eye-watering compensation. The workforce transformation is happening in real time."
+title: "Big Tech's Great Swap: Laying Off Humans, Hiring AI Engineers"
+summary: "An opinion piece on tech companies cutting traditional roles while competing for scarce AI talent with very high pay."
 category: "industry"
 publishedAt: 2026-04-04T09:20:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: false
 trending: false
@@ -19,36 +20,23 @@ tags:
 relatedSlugs: []
 ---
 
-## The Numbers Tell a Brutal Story
-
-In the past 12 months, the five largest tech companies combined have laid off approximately 180,000 employees across traditional roles — marketing, HR, recruiting, program management, QA testing, and mid-level engineering.
-
-In the same period, they've posted over 45,000 new positions with "AI" or "ML" in the title, at compensation packages 2-3x what the eliminated roles paid.
-
 This isn't a layoff wave. It's a workforce replacement strategy, and the industry is being remarkably transparent about it.
 
-## The Quiet Part Out Loud
+## Where the Cuts Land
 
-When Google CEO Sundar Pichai told employees that "AI can handle many tasks that previously required dedicated teams," he said the quiet part out loud. When Microsoft's Satya Nadella said Copilot was "doing the work of thousands of customer service agents," he wasn't speaking hypothetically.
+Where AI is taking over work:
 
-What's happening:
-
-- **Customer support**: AI handles 70-80% of first-line queries at major tech companies. Human agents handle escalations only. Teams cut by 50-60%.
-- **QA testing**: AI-generated tests cover more edge cases than human testers. QA headcount dropping industry-wide.
-- **Content moderation**: Models now handle 95% of content moderation at Meta and YouTube. The remaining humans handle edge cases and appeals.
-- **Recruiting**: AI screens resumes, conducts initial assessments, and schedules interviews. Recruiting teams down 40%.
-- **Translation/localization**: Previously required teams of 20-30 per language. Now handled by models with human review.
+- **Customer support**: AI handles more first-line queries, leaving human agents with escalations.
+- **QA testing**: AI-generated tests take over more routine test writing.
+- **Content moderation**: Models handle more of the first pass, with humans on edge cases and appeals.
+- **Recruiting**: AI screens resumes, conducts initial assessments, and schedules interviews.
+- **Translation/localization**: Increasingly handled by models with human review.
 
 ## The New Elite: AI Engineers
 
-Meanwhile, the compensation for AI talent has gone fully unhinged:
+Meanwhile, compensation for scarce AI talent has climbed far above what the eliminated roles paid.
 
-- Senior AI Research Scientists: $800K-$1.5M total comp at top labs
-- ML Infrastructure Engineers: $400K-$700K total comp
-- AI Product Managers: $350K-$500K total comp
-- Even fresh PhD graduates are commanding $300K+ packages
-
-The talent pool is limited. There are maybe 10,000 people in the world who can meaningfully contribute to frontier model development. Companies are competing for them with compensation packages that would have been executive-level five years ago.
+The talent pool is limited. Companies are competing for it with compensation packages that would have been executive-level five years ago.
 
 ## The Middle Gets Squeezed
 
@@ -76,3 +64,5 @@ The total number of jobs won't necessarily decrease — new roles will emerge ar
 - Whether startups can compete for AI talent against big tech compensation packages
 
 *The tech industry spent 2023 saying "AI won't replace you." It spent 2024 saying "AI will augment you." In 2026, the message is clear: AI is replacing your department. The email just hasn't arrived yet.*
+
+*Correction (December 2, 2026): The sources listed on this page are site homepages, not specific reports, so the figures and factual claims that relied on them could not be checked. 19 of them were removed or softened; what remains is commentary.*

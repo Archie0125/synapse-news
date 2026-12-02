@@ -3,7 +3,7 @@ title: "Tech's AI Reckoning: Cloudflare and Coinbase Announce Major Layoffs in a
 summary: "Cloudflare cut 1,100 jobs (about 20% of its workforce) and Coinbase cut 14% of employees, with both tying the cuts to artificial intelligence."
 category: "industry"
 publishedAt: 2026-05-09
-modifiedAt: 2026-11-15T00:00:00Z
+modifiedAt: 2026-12-02T00:00:00Z
 lang: "en"
 featured: true
 trending: true
@@ -64,11 +64,11 @@ The stock dropped 19.3% on the news. The market appeared to be pricing in a stru
 
 ## The Broader Wave
 
-Cloudflare, Coinbase, and Upwork were not the only companies announcing AI-motivated cuts this week. Block, Pinterest, CrowdStrike, Chegg, and PayPal also announced reductions in the same period, contributing to what layoff-tracking firm TrueUp described as the heaviest week of AI-attributed tech sector job losses since early 2024.
+Cloudflare and Coinbase were not the only companies announcing AI-motivated cuts this week. Block, Pinterest, CrowdStrike, Chegg, and PayPal also announced reductions in the same period, contributing to what layoff-tracking firm TrueUp described as the heaviest week of AI-attributed tech sector job losses since early 2024.
 
 The wave shares distinct characteristics that separate it from previous cycles of tech layoffs:
 
-**Revenue conditions are not the only trigger.** Cloudflare's cuts came alongside record revenue, while Coinbase's CEO said its cuts were partly due to a crypto downturn. Cloudflare had 34% revenue growth. Coinbase is GAAP profitable. Upwork's margins are stable. The cuts are structural, not corrective.
+**Revenue conditions are not the only trigger.** Cloudflare's cuts came alongside record revenue, while Coinbase's CEO said its cuts were partly due to a crypto downturn. Cloudflare had 34% revenue growth. Upwork's margins are stable.
 
 **AI agent productivity is the explicit cause.** In prior cycles, "automation" was often cited vaguely or euphemistically. In this week's announcements, companies named specific internal tools, cited specific productivity metrics (Cloudflare's 600% AI usage increase), and described specific workflow changes (Coinbase's pod restructuring). The language is precise because the capability is real.
 
@@ -87,3 +87,5 @@ Goldman Sachs analysts, in a note published May 8, estimated that AI-attributed 
 The Cloudflare-Coinbase-Upwork week is not a turning point in the AI story. It is a confirmation: the restructuring is underway, it is accelerating, and it is cutting across every category of tech company, regardless of sector or financial condition.
 
 *Correction (November 15, 2026): 11 sentences were corrected or removed to match the sources listed on this page.*
+
+*Correction (December 2, 2026): 3 sentence was corrected or removed to match the sources listed on this page.*

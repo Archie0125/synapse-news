@@ -43,7 +43,7 @@ import frontmatter
 import yaml
 
 from pipeline import api_gates as G
-from pipeline.api_fetch import Fetcher
+from pipeline.api_fetch import MAX_BYTES, Fetcher
 from pipeline.ingest.dedup import _normalize_url
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -52,6 +52,10 @@ RUNS = ROOT / "data" / "api-runs"
 CACHE_DIR = ROOT / "data" / "api-cache"  # gitignored: source texts are other people's articles
 LEDGER = RUNS / "ledger.json"
 CONFIG = RUNS / "config.json"
+# faq-daily.ps1 runs in <runner>\repo and moves articles the Codex gate never passed to <runner>\held\<date>\.
+HELD_DIR = ROOT.parent / "held"
+HELD_DAYS = 7
+FETCH_HISTORY_DAYS = 30
 PROMPTS = ROOT / "prompts"
 TPE = ZoneInfo("Asia/Taipei")
 
@@ -631,20 +635,43 @@ def last_json(resp) -> dict:
 
 # ================================================================ articles on disk
 
+def _article_entry(p: Path) -> dict:
+    meta = frontmatter.load(p).metadata
+    pub = meta.get("publishedAt")
+    if isinstance(pub, datetime):
+        pub = pub.date()
+    elif isinstance(pub, str):
+        pub = date.fromisoformat(pub[:10])
+    return {
+        "slug": p.stem, "title": meta.get("title", ""), "lang": meta.get("lang", "en"),
+        "tags": meta.get("tags", []) or [], "date": pub, "category": meta.get("category"),
+        "sources": [s.get("url", "") for s in meta.get("sources", []) or []],
+    }
+
+
 def load_articles() -> list[dict]:
+    return [_article_entry(p) for p in sorted(ARTICLES.glob("*.md"))]
+
+
+def load_held(run_date: date, days: int = HELD_DAYS) -> list[dict]:
+    """Articles the Windows runner moved to held\\<yyyy-mm-dd>\\ (Codex gate never passed) in the last `days`
+    days. They are not in the repo, so without this the next run proposes the same stories again
+    (11/30 re-proposed 11/29's, 12/04 re-proposed 12/03's)."""
     out = []
-    for p in sorted(ARTICLES.glob("*.md")):
-        meta = frontmatter.load(p).metadata
-        pub = meta.get("publishedAt")
-        if isinstance(pub, datetime):
-            pub = pub.date()
-        elif isinstance(pub, str):
-            pub = date.fromisoformat(pub[:10])
-        out.append({
-            "slug": p.stem, "title": meta.get("title", ""), "lang": meta.get("lang", "en"),
-            "tags": meta.get("tags", []) or [], "date": pub, "category": meta.get("category"),
-            "sources": [s.get("url", "") for s in meta.get("sources", []) or []],
-        })
+    if not HELD_DIR.is_dir():
+        return out
+    for d in sorted(HELD_DIR.iterdir()):
+        try:
+            day = date.fromisoformat(d.name)
+        except ValueError:
+            continue
+        if not d.is_dir() or not 0 <= (run_date - day).days <= days:
+            continue
+        for p in sorted(d.glob("*.md")):
+            try:
+                out.append(_article_entry(p))
+            except (OSError, ValueError, yaml.YAMLError):
+                continue  # a held file someone edited by hand must not stop today's run
     return out
 
 
@@ -786,7 +813,7 @@ VERIFY_SCHEMA = {
 
 def research(client, ledger: Ledger, log: dict, user: str, schema: dict, max_uses: int,
              complaint=None, model: str = RESEARCH_MODEL, tool: str = SEARCH_TOOL,
-             step: str = "research") -> tuple[dict, dict]:
+             step: str = "research", log_key: str = "research") -> tuple[dict, dict]:
     """Returns (parsed JSON, allowlist {normalized url: {url,title,page_age}}).
 
     `complaint(data, allow) -> str | None` inspects a finished answer; if it
@@ -842,7 +869,7 @@ def research(client, ledger: Ledger, log: dict, user: str, schema: dict, max_use
                                     "complete JSON object again."}]
             continue
         break
-    log["research"] = {"queries": queries, "results": len(allow), "block_types": block_types,
+    log[log_key] = {"queries": queries, "results": len(allow), "block_types": block_types,
                        "stop_reason": resp.stop_reason if resp else None}
     if data is None:
         raise RuntimeError(f"research did not finish (stop_reason={resp.stop_reason if resp else None})")
@@ -1383,31 +1410,84 @@ def draft_until_clean(client, ledger, log, brief, sources, extra_pool, articles,
 
 # ================================================================ modes
 
-def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: date) -> list[Path]:
-    articles = load_articles()
-    recent = recent_en(articles, 60)
-    covered = "\n".join(f"- {a['date']} {a['title']} [tags: {', '.join(a['tags'][:6])}]" for a in recent)
-    hints_path = ROOT / "data" / "analytics" / "hints.json"
-    hints = hints_path.read_text("utf-8") if hints_path.exists() else ""
-    user = (f"Today is {run_date.isoformat()} (Asia/Taipei). Find stories from {run_date - timedelta(days=2)} "
-            f"to {run_date}. Return exactly 3 candidates, best first, each with 2–4 source URLs from different "
-            f"outlets.\n\nAlready covered (most recent first):\n{covered}\n")
-    if hints:
-        user += ("\nWhat readers searched for recently (from Search Console / Bing / GA4). When two "
-                 "stories are equally newsworthy, prefer the one these readers would look for:\n" + hints)
-    data, allow = research(client, ledger, log, user, RESEARCH_DAILY_SCHEMA, max_uses=10,
-                           complaint=daily_complaint)
-    log["candidates"] = data.get("candidates", [])
-    related = "\n".join(f"- {a['slug']}: {a['title']}" for a in recent[:40])
+_OVERSIZE = re.compile(r"page larger than (\d+) bytes")
 
-    for idx, cand in enumerate(data.get("candidates", [])[:3], start=1):
+
+def fetch_outcomes(run_date: date, current: list[dict]) -> tuple[list[str], dict[str, str]]:
+    """(outlets our fetcher read, {outlet it never read: last reason}) from the source fetches logged in
+    data/api-runs over the last FETCH_HISTORY_DAYS days plus this run's `current` candidate checks.
+    A page refused only for being over an older, smaller size cap does not count against its outlet."""
+    checks = list(current)
+    for p in sorted(RUNS.glob("*.json")):
+        try:
+            day = date.fromisoformat(p.name[:10])
+        except ValueError:
+            continue
+        if not 0 <= (run_date - day).days <= FETCH_HISTORY_DAYS:
+            continue
+        try:
+            checks += json.loads(p.read_text("utf-8")).get("candidate_checks") or []
+        except (OSError, ValueError, AttributeError):
+            continue
+    ok, bad, why = Counter(), Counter(), {}
+    for c in checks:
+        for f in c.get("fetch") or []:
+            outlet = urlparse(f.get("url", "")).netloc.lower().removeprefix("www.")
+            if not outlet:
+                continue
+            if f.get("ok"):
+                ok[outlet] += 1
+                continue
+            reason = f.get("reason") or ""
+            m = _OVERSIZE.match(reason)
+            if m and int(m.group(1)) < MAX_BYTES:
+                continue
+            bad[outlet] += 1
+            why[outlet] = "robots.txt disallows" if reason.startswith("robots.txt") else reason
+    readable = sorted((d for d in ok if ok[d] >= bad[d]), key=lambda d: (-ok[d], d))
+    unreadable = {d: why[d] for d in sorted(bad) if not ok[d]}
+    return readable, unreadable
+
+
+def retry_prompt(base: str, run_date: date, failed: list[dict], readable: list[str],
+                 unreadable: dict[str, str]) -> str:
+    lo = run_date - timedelta(days=2)
+    out = base
+    if failed:
+        out += ("\nYour first list did not work: every candidate was dropped before writing (sources we could "
+                "not read, nothing published in the date range, or a story we already have). Do not propose "
+                "these stories again:\n"
+                + "\n".join(f"- {c['headline']} (why: {'; '.join(c.get('skipped', []))[:300]})" for c in failed)
+                + "\n")
+    if readable:
+        out += ("\nOutlets our fetcher read successfully lately. When one of them covers a story, prefer it:\n"
+                + ", ".join(readable[:40]) + "\n")
+    if unreadable:
+        out += ("\nOutlets our fetcher could not read lately (blocked by robots.txt, HTTP 403, or no readable "
+                "text). A story whose sources are only these will be dropped again:\n"
+                + "\n".join(f"- {d}: {r}" for d, r in list(unreadable.items())[:40]) + "\n")
+    out += (f"\nThe checks have not changed: each candidate needs at least two readable articles from different "
+            f"outlets, together at least 900 words, and at least one of them published between {lo} and "
+            f"{run_date} according to the page itself.\n")
+    return out
+
+
+def try_candidates(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: date, cands: list[dict],
+                   allow: dict, articles: list[dict], seen: list[dict], related: str,
+                   first: int) -> tuple[list[Path] | None, list[dict]]:
+    """Fetches, checks and writes candidates in order until one is published. Returns (paths or None, the
+    candidate checks of this batch). `seen` (published, held and already-failed stories) is only used for
+    the cheap duplicate pre-check; `articles` stays the site's own articles."""
+    batch = []
+    for idx, cand in enumerate(cands, start=first):
         tag = f"c{idx}"
         urls = [u for u in cand["source_urls"] if _normalize_url(u) in allow]
         dropped = [u for u in cand["source_urls"] if _normalize_url(u) not in allow]
         clog = {"candidate": tag, "headline": cand["headline"], "not_in_search_results": dropped}
         log.setdefault("candidate_checks", []).append(clog)
+        batch.append(clog)
         # Cheap pre-check before spending on fetch/write: same sources, same headline or same entities lately.
-        early = G.check_duplicate(cand["headline"], "", cand.get("entities", []), urls, articles, run_date)
+        early = G.check_duplicate(cand["headline"], "", cand.get("entities", []), urls, seen, run_date)
         if early:
             clog["skipped"] = early
             continue
@@ -1420,6 +1500,7 @@ def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: dat
         if pre:
             clog["skipped"] = pre
             continue
+        clog["drafted"] = True
         brief = (f"ARTICLE TYPE: daily news commentary for {run_date.isoformat()}.\n"
                  f"STORY: {cand['headline']}\nWHY IT MATTERS (researcher's note, not a source): {cand['why']}\n"
                  f"LENGTH: English 450–1,100 words; Chinese 700–2,400 characters.\n"
@@ -1446,7 +1527,53 @@ def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: dat
         log["_cache"]["publish"] = spec
         paths = publish_spec(spec, good, articles)
         log["published"] = [p.name for p in paths]
+        return paths, batch
+    return None, batch
+
+
+def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: date) -> list[Path]:
+    articles = load_articles()
+    held = load_held(run_date)
+    recent = recent_en(articles, 60)
+    covered = "\n".join(f"- {a['date']} {a['title']} [tags: {', '.join(a['tags'][:6])}]" for a in recent)
+    hints_path = ROOT / "data" / "analytics" / "hints.json"
+    hints = hints_path.read_text("utf-8") if hints_path.exists() else ""
+    base = (f"Today is {run_date.isoformat()} (Asia/Taipei). Find stories from {run_date - timedelta(days=2)} "
+            f"to {run_date}. Return exactly 3 candidates, best first, each with 2–4 source URLs from different "
+            f"outlets.\n\nAlready covered (most recent first):\n{covered}\n")
+    held_en = recent_en(held, 20)
+    if held_en:
+        base += ("\nWritten lately but held back by our fact check, never published. Do not propose these "
+                 "stories again:\n" + "\n".join(f"- {a['date']} {a['title']}" for a in held_en) + "\n")
+        log["held_titles"] = [a["title"] for a in held_en]
+    tail = ""
+    if hints:
+        tail = ("\nWhat readers searched for recently (from Search Console / Bing / GA4). When two "
+                "stories are equally newsworthy, prefer the one these readers would look for:\n" + hints)
+    data, allow = research(client, ledger, log, base + tail, RESEARCH_DAILY_SCHEMA, max_uses=10,
+                           complaint=daily_complaint)
+    log["candidates"] = data.get("candidates", [])
+    related = "\n".join(f"- {a['slug']}: {a['title']}" for a in recent[:40])
+    seen = articles + held
+    paths, tried = try_candidates(client, fetcher, ledger, log, run_date, data.get("candidates", [])[:3], allow,
+                                  articles, seen, related, 1)
+    if paths:
         return paths
+    # Every candidate was dropped before any writing tokens were spent (sources unreadable, stale or
+    # duplicate): ask for a second list once, telling the researcher what failed and which outlets we can read.
+    if all(not c.get("drafted") for c in tried):
+        readable, unreadable = fetch_outcomes(run_date, log.get("candidate_checks", []))
+        user2 = retry_prompt(base, run_date, tried, readable, unreadable) + tail
+        log["readable_outlets"], log["unreadable_outlets"] = readable, unreadable
+        data2, allow2 = research(client, ledger, log, user2, RESEARCH_DAILY_SCHEMA, max_uses=10,
+                                 complaint=daily_complaint, step="research-retry", log_key="research_retry")
+        log["retry_candidates"] = data2.get("candidates", [])
+        failed = [{"title": c["headline"], "lang": "en", "tags": [], "date": run_date,
+                   "sources": [f["url"] for f in c.get("fetch", [])]} for c in tried]
+        paths, _ = try_candidates(client, fetcher, ledger, log, run_date, data2.get("candidates", [])[:3], allow2,
+                                  articles, seen + failed, related, len(tried) + 1)
+        if paths:
+            return paths
     raise RuntimeError("no candidate passed the checks today; nothing published")
 
 

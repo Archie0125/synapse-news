@@ -92,6 +92,11 @@ AI_NOTE_ZH = "\n\n---\n\n*本文由 AI 依本頁列出的來源撰寫；文中�
 
 # ================================================================ budget
 
+class NoCandidate(RuntimeError):
+    """Daily: no candidate got through the source, freshness, duplicate or writing checks, so nothing was
+    published. Not a crash: exit code 4, which faq-daily.ps1 records as no_article instead of failed."""
+
+
 class BudgetExceeded(RuntimeError):
     pass
 
@@ -1574,7 +1579,7 @@ def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: dat
                                   articles, seen + failed, related, len(tried) + 1)
         if paths:
             return paths
-    raise RuntimeError("no candidate passed the checks today; nothing published")
+    raise NoCandidate("no candidate passed the checks today; nothing published")
 
 
 # Orders recaps written on the same day by the week they cover (5 minutes apart). The Monday of the
@@ -2003,6 +2008,10 @@ def main(argv: list[str] | None = None) -> int:
                     raise ValueError(f"--resume {a.resume} is not a failed run of the week starting {ws}")
                 log["resumed_from"] = a.resume
             run_week(client, fetcher, ledger, log, ws, until, today, resume)
+    except NoCandidate as e:
+        log["error"] = redact(f"{type(e).__name__}: {e}")
+        print(log["error"], file=sys.stderr)
+        code = 4
     except (BudgetExceeded, RuntimeError, ValueError, FileExistsError, anthropic.APIError) as e:
         log["error"] = redact(f"{type(e).__name__}: {e}")
         print(log["error"], file=sys.stderr)

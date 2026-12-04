@@ -204,3 +204,28 @@ def test_a_broken_held_file_does_not_stop_the_run(site, monkeypatch):
 def test_no_held_folder_is_fine(site, monkeypatch):
     monkeypatch.setattr(D, "HELD_DIR", site / "nowhere")
     assert D.load_held(RUN_DATE) == []
+
+
+def test_no_candidate_exits_4_so_the_runner_records_no_article(site, monkeypatch, capsys):
+    monkeypatch.setenv("FAQ_BACKEND", "cli")
+    monkeypatch.setattr(D, "LEDGER", D.RUNS / "ledger.json")
+    monkeypatch.setattr(D, "CACHE_DIR", site / "cache")
+    monkeypatch.setattr(D.anthropic, "Anthropic", lambda **kw: None)
+    monkeypatch.setattr(D, "Fetcher", lambda: FakeFetcher(DEC4_PAGES))
+    monkeypatch.setattr(D, "research", FakeResearch([DEC4, []]))
+    assert D.main(["--mode", "daily", "--trial", "--date", "2026-12-04"]) == 4
+    summary = json.loads(capsys.readouterr().out.strip().splitlines()[-1])
+    assert summary["error"].startswith("NoCandidate: no candidate passed the checks today")
+
+
+def test_other_failures_still_exit_1(site, monkeypatch):
+    monkeypatch.setenv("FAQ_BACKEND", "cli")
+    monkeypatch.setattr(D, "LEDGER", D.RUNS / "ledger.json")
+    monkeypatch.setattr(D, "CACHE_DIR", site / "cache")
+    monkeypatch.setattr(D.anthropic, "Anthropic", lambda **kw: None)
+    monkeypatch.setattr(D, "Fetcher", lambda: FakeFetcher({}))
+
+    def broken(*a, **k):
+        raise RuntimeError("research did not finish (stop_reason=max_tokens)")
+    monkeypatch.setattr(D, "research", broken)
+    assert D.main(["--mode", "daily", "--trial", "--date", "2026-12-04"]) == 1

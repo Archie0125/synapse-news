@@ -20,7 +20,9 @@ import httpx
 import trafilatura
 
 UA = "FAQ.com.tw-newsbot/1.0 (+https://faq.com.tw)"
-MAX_BYTES = 2_000_000
+# cnn.com article pages run past 2 MB of inline script; the body is still read into memory once per
+# source, so 8 MB stays cheap. The robots.txt cap below is separate.
+MAX_BYTES = 8_000_000
 ROBOTS_MAX_BYTES = 500_000
 MAX_HOPS = 3
 PER_HOST_DELAY = 2.0

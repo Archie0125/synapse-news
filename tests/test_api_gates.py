@@ -212,10 +212,21 @@ def test_403_is_final_and_robots_403_blocks_everything():
 
 
 def test_size_cap():
-    big = "<html><body>" + "x" * 2_100_000 + "</body></html>"
+    big = "<html><body>" + "x" * 8_100_000 + "</body></html>"
     f = make_fetcher({"https://a.com/robots.txt": httpx.Response(404),
                       "https://a.com/x": httpx.Response(200, html=big)})
     assert "larger" in f.fetch("https://a.com/x")["reason"]
+
+
+def test_a_cnn_sized_page_is_read():
+    # cnn.com article pages measured 5,840,719 and 5,841,316 bytes on 2026-12-05 (mostly inline script);
+    # the old 2 MB cap dropped them as a source on 11/29, 11/30 and 12/01.
+    page = ARTICLE_HTML.replace("</head>", "<script>var x='" + "y" * 5_850_000 + "';</script></head>")
+    f = make_fetcher({"https://a.com/robots.txt": httpx.Response(404),
+                      "https://a.com/story": httpx.Response(200, html=page)})
+    out = f.fetch("https://a.com/story")
+    assert out["ok"], out["reason"]
+    assert out["date"] == date(2026, 8, 4)
 
 
 def test_original_date_not_modified_date():

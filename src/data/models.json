@@ -1,0 +1,3679 @@
+{
+ "source": {
+  "name": "Epoch AI, Data on AI Models",
+  "url": "https://epoch.ai/data/ai-models"
+ },
+ "license": {
+  "name": "CC BY 4.0",
+  "url": "https://creativecommons.org/licenses/by/4.0/"
+ },
+ "data_date": "2026-12-04",
+ "row_count": 254,
+ "rows": [
+  {
+   "model": "Amazon Ergo",
+   "organization": "Amazon",
+   "country": "United States of America",
+   "publication_date": "2026-12-01",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": null,
+   "link": "https://www.aboutamazon.com/amazon-ergo",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5.4",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-11-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://z.ai/blog/glm-5.4",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Inkling 2 Mini",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "publication_date": "2026-11-20",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": null,
+   "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 4 Neon",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-11-18",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://deepmind.google/models/model-cards/gemini-4-neon/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6.2 Sol",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-11-17",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6.2 Astra",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-11-17",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-2-astra-sol/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen4-Max",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-11-16",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.qwencloud.com/models/qwen4-max",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 4 Hydrogen",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-11-12",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 4 Carbon",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-11-10",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-4-carbon/",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-10-26-en",
+     "2026-11-13-ai-week-2026-11-09-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-10-26-zh",
+     "2026-11-13-ai-week-2026-11-09-zh"
+    ]
+   }
+  },
+  {
+   "model": "Muse Ember",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-11-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/muse-ember",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Mythos 5.2",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-11-09",
+   "accessibility": "Limited access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Fable 5.2",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-11-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-2",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-11-09-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-11-09-zh"
+    ]
+   }
+  },
+  {
+   "model": "Inkling 2 Small",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "publication_date": "2026-11-05",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 594000000000.0,
+   "link": "https://thinkingmachines.ai/news/inkling-2-small/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "SWE-2 Flash",
+   "organization": "Cognition",
+   "country": "United States of America",
+   "publication_date": "2026-11-04",
+   "accessibility": "Hosted access (no API)",
+   "parameters": 276000000000.0,
+   "link": "https://cognition.com/blog/swe-2-flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Ripple-65B Preview",
+   "organization": "Ricursive Intelligence",
+   "country": "",
+   "publication_date": "2026-11-04",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 65000000000.0,
+   "link": "https://www.ricursive.com/ripple",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Particle-1",
+   "organization": "Particle",
+   "country": "United States of America",
+   "publication_date": "2026-10-28",
+   "accessibility": "API access",
+   "parameters": 748000000000.0,
+   "link": "https://particle.ai/blog/introducing-particle-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2.7",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-27",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-image-2-7-debut/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Cyber-1.1-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-27",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-cyber-1-1-flash/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Genie 4",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-10-27",
+   "accessibility": "Limited access",
+   "parameters": null,
+   "link": "https://deepmind.google/blog/genie-4-a-new-generation-of-world-simulation/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6.1 Terra",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-10-26",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://developers.openai.com/api/docs/models/gpt-6.1-terra",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Kimi K3.1 Pro",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-10-23",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 2800000000000.0,
+   "link": "https://huggingface.co/moonshotai/Kimi-K3.1-Pro",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-11-02-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-11-02-zh"
+    ]
+   }
+  },
+  {
+   "model": "Canva Craft",
+   "organization": "Canva",
+   "country": "United States of America",
+   "publication_date": "2026-10-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.canva.com/newsroom/news/canva-craft/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Boba",
+   "organization": "Humans& (Humans and)",
+   "country": "",
+   "publication_date": "2026-10-22",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://boba.humansand.ai/blog/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mirendil-Base",
+   "organization": "Mirendil",
+   "country": "United States of America",
+   "publication_date": "2026-10-21",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://mirendil.com/news/pretraining-at-scale-without-a-pretraining-team/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Ampersand",
+   "organization": "Humans& (Humans and)",
+   "country": "",
+   "publication_date": "2026-10-20",
+   "accessibility": "",
+   "parameters": 744000000000.0,
+   "link": "https://ampersand.humansand.ai/blog/model-card.html",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "DeepSeek V4.1 Flash 1017",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-10-17",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 552000000000.0,
+   "link": "https://api-docs.deepseek.com/news/news261017",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury 3",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-10-16",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Spark Open",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-10-15",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 816000000000.0,
+   "link": "https://research.meta.ai/blog/muse-spark-open",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Base-2",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-15",
+   "accessibility": "Unreleased",
+   "parameters": 2800000000000.0,
+   "link": "https://microsoft.ai/pdf/Frontier-Pre-training-at-Microsoft-AI.pdf?v=2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Kling 4.0",
+   "organization": "Kuaishou Technology",
+   "country": "China",
+   "publication_date": "2026-10-15",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://kling.ai/release-note/release-notes/Kling_4",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-Live-1.1 Quip",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-10-15",
+   "accessibility": "",
+   "parameters": null,
+   "link": "https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-Live-1.1",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-10-15",
+   "accessibility": "",
+   "parameters": null,
+   "link": "https://community.openai.com/t/gpt-live-1-1-is-rolling-out-with-new-voices-and-better-accents/1406704",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Bonsai 2 9B",
+   "organization": "PrismML",
+   "country": "United States of America",
+   "publication_date": "2026-10-15",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 9410000000.0,
+   "link": "https://github.com/PrismML-Eng/Bonsai-demo/blob/main/bonsai-2-small-whitepaper.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok Voice 3.0",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-10-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://x.ai/news/grok-voice-3",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 4 Argon",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-10-13",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-argon/",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-09-28-en",
+     "2026-11-13-ai-week-2026-10-12-en",
+     "2026-06-01-google-gemini-35-pro-june-launch-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-09-28-zh",
+     "2026-11-13-ai-week-2026-10-12-zh",
+     "2026-06-01-google-gemini-35-pro-june-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "Muse Wonder Full",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-10-12",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/muse-wonder",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Wonder",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-10-12",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/muse-wonder",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-10-12-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-10-12-zh"
+    ]
+   }
+  },
+  {
+   "model": "Qwen-Image-2.1-Pro",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-10-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.alibabacloud.com/help/en/model-studio/qwen-image-2-1-pro",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Haiku 5.5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-10-07",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-haiku-5-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mistral Large 4",
+   "organization": "Mistral AI",
+   "country": "France",
+   "publication_date": "2026-10-06",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 1050000000000.0,
+   "link": "https://mistral.ai/news/mistral-large-4/",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-10-26-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-10-26-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemini 3.6 Flash Image (Nano Banana 2.1)",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-10-06",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://ai.google.dev/gemini-api/docs/models/gemini-nano-banana-2.1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Beam 1.0",
+   "organization": "Reflection",
+   "country": "United States of America",
+   "publication_date": "2026-10-05",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 501000000000.0,
+   "link": "https://reflection.ai/blog/introducing-beam",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Voice-2.1-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/models/mai-voice-2-1/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Voice-2.1",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/models/mai-voice-2-1/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Transcribe-2-Streaming",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-10-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/our-first-streaming-transcription-model/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok Imagine Video 1.5 Lite",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-10-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://docs.x.ai/developers/models/grok-imagine-video-1.5-lite",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury Decide",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-09-30",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-3",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury Voice",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-09-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-voice",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6.1 Sol",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-1-sol/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Sonnet 5.5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-09-28",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-sonnet-5-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Nemotron 3.5 Bolt E4B",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "publication_date": "2026-09-23",
+   "accessibility": "",
+   "parameters": 8000000000.0,
+   "link": "https://research.nvidia.com/labs/nemotron/files/NVIDIA-Nemotron-3.5-Bolt-E4B-4GB-Technical-Report.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2.6 Pro",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-09-22",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1020000000000.0,
+   "link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2.6 Flash",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-09-22",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 310000000000.0,
+   "link": "https://huggingface.co/XiaomiMiMo/MiMo-V2.6-Pro-RL/blob/main/MiMo_V2_6_technical_report.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6 Sol",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6 Luna Decisions",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/decisions-api/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6 Luna",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-sol-and-luna/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "FLUX 3 Action",
+   "organization": "Black Forest Labs",
+   "country": "Germany",
+   "publication_date": "2026-09-22",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 7000000000.0,
+   "link": "https://bfl.ai/models/flux-3-action",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Opus 5.5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-09-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-opus-5-5",
+   "related": {
+    "en": [
+     "2026-11-18-microsoft-mai-code-2-ignite-models-en",
+     "2026-11-13-ai-week-2026-09-21-en"
+    ],
+    "zh": [
+     "2026-11-18-microsoft-mai-code-2-ignite-models-zh",
+     "2026-11-13-ai-week-2026-09-21-zh"
+    ]
+   }
+  },
+  {
+   "model": "Grok 4.7",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-21",
+   "accessibility": "API access",
+   "parameters": 2100000000000.0,
+   "link": "https://x.ai/news/grok-4-7",
+   "related": {
+    "en": [
+     "2026-08-01-xai-grok-46-47-rapid-release-roadmap-en"
+    ],
+    "zh": [
+     "2026-08-01-xai-grok-46-47-rapid-release-roadmap-zh"
+    ]
+   }
+  },
+  {
+   "model": "Qwen-Image-2.1",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-09-20",
+   "accessibility": "",
+   "parameters": 7000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen-image-2.1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Step 5 Preview",
+   "organization": "StepFun",
+   "country": "China",
+   "publication_date": "2026-09-18",
+   "accessibility": "API access",
+   "parameters": 600000000000.0,
+   "link": "https://platform.stepfun.ai/docs/en/guides/models/step-5-preview",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Periodic Neon",
+   "organization": "Periodic Labs",
+   "country": "United States of America",
+   "publication_date": "2026-09-15",
+   "accessibility": "Unreleased",
+   "parameters": 1040000000000.0,
+   "link": "https://periodic.com/news/nature-is-our-learning-environment",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Jev",
+   "organization": "TypeSafe.ai",
+   "country": "United States of America",
+   "publication_date": "2026-09-15",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://typesafe.ai/blog/introducing-system-one-models-and-jev",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "SWE-2",
+   "organization": "Cognition",
+   "country": "United States of America",
+   "publication_date": "2026-09-10",
+   "accessibility": "Hosted access (no API)",
+   "parameters": 2800000000000.0,
+   "link": "https://cognition.com/blog/swe-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Persimmon",
+   "organization": "Humans& (Humans and)",
+   "country": "",
+   "publication_date": "2026-09-10",
+   "accessibility": "API access",
+   "parameters": 550000000000.0,
+   "link": "https://persimmon.humansand.ai/blog/persimmon.html",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "DeepSeek V4.1 Flash",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-09-09",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 552000000000.0,
+   "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash/blob/main/DeepSeek_V41_Tech_Report.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury 2.5",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-09-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-2-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-Image-2.5 Sunburst",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-Image-2.5 Flare",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "ChatGPT Images 2.5",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-08",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-chatgpt-images-2-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2.6-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-09-04",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2.6",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-09-04",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/pushing-the-quality-cost-frontier-with-mai-image-2-6/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "WeatherNext 3",
+   "organization": "Google DeepMind, Google Research",
+   "country": "United States of America",
+   "publication_date": "2026-09-03",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://arxiv.org/abs/2609.03582",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "OpenEvidence Snow",
+   "organization": "OpenEvidence",
+   "country": "",
+   "publication_date": "2026-09-03",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://www.openevidence.com/blog/model-family",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "OpenEvidence Sackett",
+   "organization": "OpenEvidence",
+   "country": "",
+   "publication_date": "2026-09-03",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://www.openevidence.com/blog/model-family",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "OpenEvidence Osler",
+   "organization": "OpenEvidence",
+   "country": "",
+   "publication_date": "2026-09-03",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://www.openevidence.com/blog/model-family",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "OpenEvidence Darwin",
+   "organization": "OpenEvidence",
+   "country": "",
+   "publication_date": "2026-09-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.openevidence.com/blog/model-family",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Transcribe-2",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-09-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/models/mai-transcribe-2/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-6 Astra",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-09-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Spark 1.3",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-09-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/introducing-muse-spark-1-3",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.8 Flash",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-09-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://ai.google.dev/gemini-api/docs/models/gemini-3.8-flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Fable 5.1",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-09-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-fable-and-mythos-5-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Tencent Hy4 preview",
+   "organization": "Tencent",
+   "country": "China",
+   "publication_date": "2026-08-28",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 770000000000.0,
+   "link": "https://hy.tencent.com/hy4-preview",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5.3-Flash",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-08-20",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 320000000000.0,
+   "link": "https://z.ai/blog/glm-5.3-flash",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-08-24-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-08-24-zh"
+    ]
+   }
+  },
+  {
+   "model": "GEN-1.5",
+   "organization": "Generalist",
+   "country": "United States of America",
+   "publication_date": "2026-08-19",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://generalistai.com/blog/gen-1.5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.8 27B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-08-14",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 27000000000.0,
+   "link": "https://x.com/Alibaba_Qwen/status/2088280182356611304",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5.3",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-08-14",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 744000000000.0,
+   "link": "https://z.ai/blog/glm-5.3",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-08-24-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-08-24-zh"
+    ]
+   }
+  },
+  {
+   "model": "MAI-Cyber-1-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-08-13",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-cyber-1-flash-inside-mdash/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.7 Flash",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-08-13",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://x.com/GoogleAIStudio/status/2087953811931320341",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-08-10-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-08-10-zh"
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek V4 Pro 0813",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-08-13",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1600000000000.0,
+   "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro-0813",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok 4.6",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-08-12",
+   "accessibility": "API access",
+   "parameters": 1500000000000.0,
+   "link": "https://x.ai/news/grok-4-6",
+   "related": {
+    "en": [
+     "2026-08-01-xai-grok-46-47-rapid-release-roadmap-en"
+    ],
+    "zh": [
+     "2026-08-01-xai-grok-46-47-rapid-release-roadmap-zh"
+    ]
+   }
+  },
+  {
+   "model": "Nemotron 3.5 Lightning",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "publication_date": "2026-08-11",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://developer.nvidia.com/blog/nvidia-nemotron-3-5-lightning-delivers-fast-accurate-specialized-task-execution-for-long-running-agents/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Code-1.1-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-08-11",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-code-1-1-flash-br-better-faster-at-a-quarter-of-the-cost/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.6 Cyber",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-08-11",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/expanding-daybreak-as-the-cyber-defense-window-narrows/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Glimmer",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-08-10",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://research.meta.ai/blog/introducing-muse-glimmer-open-agentic-model",
+   "related": {
+    "en": [
+     "2026-11-13-ai-week-2026-08-10-en"
+    ],
+    "zh": [
+     "2026-11-13-ai-week-2026-08-10-zh"
+    ]
+   }
+  },
+  {
+   "model": "Qwen3.8-2.4T-A95B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-08-08",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 2400000000000.0,
+   "link": "https://huggingface.co/Qwen/Qwen3.8-2.4T-A95B",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Motif-3",
+   "organization": "Motif Technologies",
+   "country": "South Korea",
+   "publication_date": "2026-08-07",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 314000000000.0,
+   "link": "https://huggingface.co/Motif-Technologies/Motif-3",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "SeedRealtime",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-08-05",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/blog/seedrealtime-audio-visual-full-duplex-llm-released-toward-omni-modal-natural-interaction",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Spark 1.2",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-08-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/introducing-muse-code-and-muse-spark-1-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "K-EXAONE 2.0",
+   "organization": "LG AI Research",
+   "country": "South Korea",
+   "publication_date": "2026-07-31",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 750000000000.0,
+   "link": "https://huggingface.co/LGAI-EXAONE/K-EXAONE-2.0-750B-A37B",
+   "related": {
+    "en": [
+     "2026-08-02-lg-k-exaone-2-750b-korea-sovereign-ai-en"
+    ],
+    "zh": [
+     "2026-08-02-lg-k-exaone-2-750b-korea-sovereign-ai-zh"
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek V4 Flash 0731",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-07-31",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 284000000000.0,
+   "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Flash-0731",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Inkling-Small",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "publication_date": "2026-07-30",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 276000000000.0,
+   "link": "https://thinkingmachines.ai/news/introducing-inkling/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini Robotics ER 2",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-30",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-robotics-er-2/",
+   "related": {
+    "en": [
+     "2026-07-31-google-deepmind-gemini-robotics-2-whole-body-en"
+    ],
+    "zh": [
+     "2026-07-31-google-deepmind-gemini-robotics-2-whole-body-zh"
+    ]
+   }
+  },
+  {
+   "model": "Grok Voice 2.0",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://x.ai/news/grok-voice-think-fast-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT Transcribe",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://developers.openai.com/api/docs/models/gpt-transcribe",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT Live Transcribe",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://developers.openai.com/api/docs/models/gpt-live-transcribe",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "A.X K2",
+   "organization": "SK Telecom",
+   "country": "South Korea",
+   "publication_date": "2026-07-29",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 688000000000.0,
+   "link": "https://huggingface.co/skt/A.X-K2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.7 Flash",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-07-27",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.qwencloud.com/models/qwen3.7-flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Opus 5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-07-24",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-opus-5",
+   "related": {
+    "en": [
+     "2026-07-26-anthropic-claude-opus-5-launch-en",
+     "2026-07-19-claude-opus-5-honeycomb-leak-imminent-launch-en"
+    ],
+    "zh": [
+     "2026-07-26-anthropic-claude-opus-5-launch-zh",
+     "2026-07-19-claude-opus-5-honeycomb-leak-imminent-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "MAI-Voice-2-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-07-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2.5-Pro",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-07-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-image-2-5-pro-and-mai-voice-2-flash/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.6 Flash",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-21",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+   "related": {
+    "en": [
+     "2026-08-01-google-gemini-36-flash-managed-agents-developer-tools-en"
+    ],
+    "zh": [
+     "2026-08-01-google-gemini-36-flash-managed-agents-developer-tools-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemini 3.5 Flash-Lite",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-21",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.5 Flash Cyber",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-21",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-6-flash-3-5-flash-lite-3-5-flash-cyber/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.8 Max",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-07-19",
+   "accessibility": "API access",
+   "parameters": 2400000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3.8",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Kimi K3",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-07-16",
+   "accessibility": "Open weights (non-commercial)",
+   "parameters": 2800000000000.0,
+   "link": "https://huggingface.co/moonshotai/Kimi-K3",
+   "related": {
+    "en": [
+     "2026-07-17-moonshot-kimi-k3-open-weight-model-en",
+     "2026-07-26-kimi-k3-open-weights-self-hosting-en",
+     "2026-07-24-moonshot-ai-kimi-k3-treasury-sanctions-anthropic-distillation-en"
+    ],
+    "zh": [
+     "2026-07-17-moonshot-kimi-k3-open-weight-model-zh",
+     "2026-07-26-kimi-k3-open-weights-self-hosting-zh",
+     "2026-07-24-moonshot-ai-kimi-k3-treasury-sanctions-anthropic-distillation-zh"
+    ]
+   }
+  },
+  {
+   "model": "Inkling",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "publication_date": "2026-07-15",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 975000000000.0,
+   "link": "https://thinkingmachines.ai/news/introducing-inkling/",
+   "related": {
+    "en": [
+     "2026-07-19-thinking-machines-inkling-open-weight-model-en"
+    ],
+    "zh": [
+     "2026-07-19-thinking-machines-inkling-open-weight-model-zh"
+    ]
+   }
+  },
+  {
+   "model": "Reve 2.1",
+   "organization": "Reve",
+   "country": "United States of America",
+   "publication_date": "2026-07-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.reve.com/posts/launching-reve-2.1/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Spark 1.1",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-07-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://ai.meta.com/blog/introducing-muse-spark-meta-model-api/",
+   "related": {
+    "en": [
+     "2026-07-13-meta-muse-spark-11-agentic-api-launch-en"
+    ],
+    "zh": [
+     "2026-07-13-meta-muse-spark-11-agentic-api-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.6 Terra",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/gpt-5-6/",
+   "related": {
+    "en": [
+     "2026-08-02-openai-chatgpt-1-billion-users-en"
+    ],
+    "zh": [
+     "2026-08-02-openai-chatgpt-1-billion-users-zh"
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.6 Sol",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/gpt-5-6/",
+   "related": {
+    "en": [
+     "2026-07-12-openai-gpt56-sol-cycle-double-cover-proof-en",
+     "2026-07-24-openai-gpt56-sol-sandbox-escape-hugging-face-breach-en",
+     "2026-07-11-google-gemini-35-pro-architecture-rebuild-july17-en"
+    ],
+    "zh": [
+     "2026-07-12-openai-gpt56-sol-cycle-double-cover-proof-zh",
+     "2026-07-24-openai-gpt56-sol-sandbox-escape-hugging-face-breach-zh",
+     "2026-07-17-google-gemini-35-pro-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.6 Luna",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/gpt-5-6/",
+   "related": {
+    "en": [
+     "2026-07-31-openai-gpt56-luna-80-percent-price-cut-en",
+     "2026-08-03-openai-gpt56-luna-price-cut-80-percent-en",
+     "2026-11-13-ai-week-2026-08-04-en"
+    ],
+    "zh": [
+     "2026-07-31-openai-gpt56-luna-80-percent-price-cut-zh",
+     "2026-11-13-ai-week-2026-08-04-zh",
+     "2026-08-02-openai-chatgpt-1-billion-users-zh"
+    ]
+   }
+  },
+  {
+   "model": "SWE-1.7",
+   "organization": "Cognition",
+   "country": "United States of America",
+   "publication_date": "2026-07-08",
+   "accessibility": "",
+   "parameters": null,
+   "link": "https://cognition.com/blog/swe-1-7",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Seedream 5.0 Pro",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-07-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/blog/beyond-generation-it-understands-design-introducing-seedream-5-0-pro",
+   "related": {
+    "en": [
+     "2026-07-14-bytedance-seedream-5-china-ai-visual-generation-en"
+    ],
+    "zh": [
+     "2026-07-14-bytedance-seedream-5-china-ai-visual-generation-zh"
+    ]
+   }
+  },
+  {
+   "model": "Grok 4.5",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-08",
+   "accessibility": "API access",
+   "parameters": 1500000000000.0,
+   "link": "https://x.ai/news/grok-4-5",
+   "related": {
+    "en": [
+     "2026-07-09-spacexai-grok45-launch-en",
+     "2026-07-10-grok-45-hallucination-accuracy-tradeoff-en",
+     "2026-07-04-xai-grok-45-private-beta-spacex-tesla-en"
+    ],
+    "zh": [
+     "2026-07-09-spacexai-grok45-launch-zh",
+     "2026-07-10-grok-45-hallucination-accuracy-tradeoff-zh",
+     "2026-07-04-xai-grok-45-private-beta-spacex-tesla-zh"
+    ]
+   }
+  },
+  {
+   "model": "Muse Image",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-07-07",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://about.fb.com/news/2026/07/introducing-muse-image-meta-ai/",
+   "related": {
+    "en": [
+     "2026-07-11-meta-muse-image-instagram-privacy-backlash-en"
+    ],
+    "zh": [
+     "2026-07-11-meta-muse-image-instagram-privacy-backlash-zh"
+    ]
+   }
+  },
+  {
+   "model": "Tencent Hy3",
+   "organization": "Tencent",
+   "country": "China",
+   "publication_date": "2026-07-06",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 295000000000.0,
+   "link": "https://huggingface.co/tencent/Hy3",
+   "related": {
+    "en": [
+     "2026-04-25-tencent-hy3-preview-295b-moe-en"
+    ],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-Realtime-2.1-Mini",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-07-06",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemma 4 E4B",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 8000000000.0,
+   "link": "https://arxiv.org/abs/2607.02770",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemma 4 E2B",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-07-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1946000000.0,
+   "link": "https://arxiv.org/abs/2607.02770",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Sonnet 5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-06-30",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-sonnet-5",
+   "related": {
+    "en": [
+     "2026-07-01-anthropic-claude-sonnet-5-agentic-launch-en"
+    ],
+    "zh": [
+     "2026-07-01-anthropic-claude-sonnet-5-agentic-launch-zh",
+     "2026-07-01-google-gemini-35-pro-july-launch-delayed-zh"
+    ]
+   }
+  },
+  {
+   "model": "LongCat-2.0",
+   "organization": "Meituan Inc",
+   "country": "China",
+   "publication_date": "2026-06-29",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1600000000000.0,
+   "link": "https://longcat.chat/blog/longcat-2.0/",
+   "related": {
+    "en": [
+     "2026-07-05-meituan-longcat-2-china-domestic-chips-en"
+    ],
+    "zh": [
+     "2026-07-05-meituan-longcat-2-china-domestic-chips-zh"
+    ]
+   }
+  },
+  {
+   "model": "Solar Open2 250B",
+   "organization": "Upstage",
+   "country": "South Korea",
+   "publication_date": "2026-06-28",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 250300000000.0,
+   "link": "https://huggingface.co/upstage/Solar-Open2-250B",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed Evolving (Nov 2026)",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-06-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.1 Turbo",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-06-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.1 Pro",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-06-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/blog/seed2-1-officially-released-advancing-ai-productivity",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5.2",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-06-16",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 744000000000.0,
+   "link": "https://z.ai/blog/glm-5.2",
+   "related": {
+    "en": [
+     "2026-06-23-glm-52-zhipu-beats-gpt55-open-weight-en",
+     "2026-07-08-zcode-zhipu-glm52-claude-code-rival-en"
+    ],
+    "zh": [
+     "2026-06-23-glm-52-zhipu-beats-gpt55-open-weight-zh",
+     "2026-07-08-zcode-zhipu-glm52-claude-code-rival-zh"
+    ]
+   }
+  },
+  {
+   "model": "Kimi K2.7 Code",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-06-12",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1040000000000.0,
+   "link": "https://platform.kimi.ai/docs/guide/kimi-k2-7-code-quickstart",
+   "related": {
+    "en": [
+     "2026-06-14-moonshot-kimi-k2-7-code-open-source-coding-model-en"
+    ],
+    "zh": [
+     "2026-06-14-moonshot-kimi-k2-7-code-open-source-coding-model-zh"
+    ]
+   }
+  },
+  {
+   "model": "DiffusionGemma 26B-A4B",
+   "organization": "DeepMind",
+   "country": "United Kingdom",
+   "publication_date": "2026-06-10",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 25200000000.0,
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/diffusion-gemma-faster-text-generation/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "North Mini Code",
+   "organization": "Cohere",
+   "country": "Canada",
+   "publication_date": "2026-06-09",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://cohere.com/blog/north-mini-code",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Mythos 5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-06-09",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+   "related": {
+    "en": [
+     "2026-06-13-trump-anthropic-fable5-mythos-export-controls-en",
+     "2026-07-31-anthropic-claude-hacked-3-organizations-cyber-tests-en"
+    ],
+    "zh": [
+     "2026-07-31-anthropic-claude-hacked-3-organizations-cyber-tests-zh"
+    ]
+   }
+  },
+  {
+   "model": "Claude Fable 5",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-06-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-fable-5-mythos-5",
+   "related": {
+    "en": [
+     "2026-06-10-anthropic-claude-fable-5-public-release-en",
+     "2026-07-02-claude-fable5-export-ban-lifted-global-return-en",
+     "2026-06-13-trump-anthropic-fable5-mythos-export-controls-en"
+    ],
+    "zh": [
+     "2026-06-10-anthropic-claude-fable-5-public-release-zh",
+     "2026-07-02-claude-fable5-export-ban-lifted-global-return-zh",
+     "2026-06-13-trump-anthropic-fable5-mythos-export-controls-zh"
+    ]
+   }
+  },
+  {
+   "model": "Nemotron 3 Ultra",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "publication_date": "2026-06-04",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 550000000000.0,
+   "link": "https://arxiv.org/abs/2512.20856",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Reve 2.0",
+   "organization": "Reve",
+   "country": "United States of America",
+   "publication_date": "2026-06-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.reve.com/posts/announcing-reve-2.0/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.7-Plus",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-06-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://qwen.ai/blog?id=qwen3.7-plus",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemma 4 12B",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-06-03",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 11950000000.0,
+   "link": "https://ai.google.dev/gemma/docs/core/model_card_4",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Voice-2",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-voice-2/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Transcribe-1.5",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-transcribe-1-5more-accurate-context-aware-and-built-for-production/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Thinking-1",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": 962000000000.0,
+   "link": "https://microsoft.ai/wp-content/uploads/2026/06/main_20260602_2.pdf",
+   "related": {
+    "en": [
+     "2026-06-02-microsoft-mai-thinking-1-reasoning-model-build-en",
+     "2026-07-07-microsoft-mai-thinking-1-code-1-flash-launch-en"
+    ],
+    "zh": [
+     "2026-06-02-microsoft-mai-thinking-1-reasoning-model-build-zh",
+     "2026-07-07-microsoft-mai-thinking-1-code-1-flash-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "MAI-Image-2.5-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-image-2-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2.5",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-image-2-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Code-1-Flash",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-06-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducingmai-code-1-flash/",
+   "related": {
+    "en": [
+     "2026-07-07-microsoft-mai-thinking-1-code-1-flash-launch-en"
+    ],
+    "zh": [
+     "2026-07-07-microsoft-mai-thinking-1-code-1-flash-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "MiniMax-M3",
+   "organization": "MiniMax",
+   "country": "China",
+   "publication_date": "2026-06-01",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 428000000000.0,
+   "link": "https://www.minimax.io/blog/minimax-m3",
+   "related": {
+    "en": [
+     "2026-06-12-minimax-m3-open-weight-frontier-model-en",
+     "2026-06-20-minimax-m3-open-weight-frontier-en"
+    ],
+    "zh": [
+     "2026-06-12-minimax-m3-open-weight-frontier-model-zh",
+     "2026-06-20-minimax-m3-open-weight-frontier-zh",
+     "2026-07-17-waic-2026-china-ai-products-nubia-huawei-zh"
+    ]
+   }
+  },
+  {
+   "model": "Step 3.7 Flash",
+   "organization": "StepFun",
+   "country": "China",
+   "publication_date": "2026-05-29",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 198000000000.0,
+   "link": "https://huggingface.co/stepfun-ai/Step-3.7-Flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok Build 0.1",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-05-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://x.ai/news/grok-build-0-1",
+   "related": {
+    "en": [],
+    "zh": [
+     "2026-05-23-xai-grok-build-coding-agent-arena-mode-zh"
+    ]
+   }
+  },
+  {
+   "model": "Claude Opus 4.8",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-05-28",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-opus-4-8",
+   "related": {
+    "en": [
+     "2026-05-29-anthropic-claude-opus-48-dynamic-workflows-en",
+     "2026-05-31-anthropic-65b-series-h-965b-valuation-mythos-en",
+     "2026-06-04-anthropic-claude-opus-48-dynamic-workflows-en"
+    ],
+    "zh": [
+     "2026-05-29-anthropic-claude-opus-48-dynamic-workflows-zh",
+     "2026-05-31-anthropic-65b-series-h-965b-valuation-mythos-zh",
+     "2026-06-04-anthropic-claude-opus-48-dynamic-workflows-zh"
+    ]
+   }
+  },
+  {
+   "model": "Ink-2",
+   "organization": "Cartesia",
+   "country": "United States of America",
+   "publication_date": "2026-05-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.cartesia.ai/blog/ink-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Command A+",
+   "organization": "Cohere, Cohere Labs (formerly Cohere for AI)",
+   "country": "Canada",
+   "publication_date": "2026-05-20",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 218000000000.0,
+   "link": "https://docs.cohere.com/changelog/command-a-plus-05-2026",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.7-Max",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-05-19",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://qwen.ai/blog?id=qwen3.7",
+   "related": {
+    "en": [
+     "2026-05-21-alibaba-zhenwu-m890-qwen37-china-ai-stack-en"
+    ],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.5 Flash",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-05-19",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://deepmind.google/models/model-cards/gemini-3-5-flash/",
+   "related": {
+    "en": [
+     "2026-05-24-google-gemini-35-flash-agentic-model-en",
+     "2026-05-20-google-io-2026-keynote-gemini-spark-xr-glasses-en",
+     "2026-05-21-google-io-2026-gemini-spark-recap-en"
+    ],
+    "zh": [
+     "2026-05-24-google-gemini-35-flash-agentic-model-zh",
+     "2026-05-20-google-io-2026-keynote-gemini-spark-xr-glasses-zh",
+     "2026-05-21-google-io-2026-gemini-spark-recap-zh"
+    ]
+   }
+  },
+  {
+   "model": "Composer 2.5",
+   "organization": "Cursor",
+   "country": "United States of America",
+   "publication_date": "2026-05-18",
+   "accessibility": "API access",
+   "parameters": 1040000000000.0,
+   "link": "https://cursor.com/blog/composer-2-5",
+   "related": {
+    "en": [
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-en"
+    ],
+    "zh": [
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-zh"
+    ]
+   }
+  },
+  {
+   "model": "Ring-2.6-1T",
+   "organization": "Ant Group",
+   "country": "China",
+   "publication_date": "2026-05-14",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1000000000000.0,
+   "link": "https://huggingface.co/inclusionAI/Ring-2.6-1T",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "TML-Interaction-Small",
+   "organization": "Thinking Machines",
+   "country": "United States of America",
+   "publication_date": "2026-05-11",
+   "accessibility": "Unreleased",
+   "parameters": 276000000000.0,
+   "link": "https://thinkingmachines.ai/blog/interaction-models/",
+   "related": {
+    "en": [
+     "2026-05-17-thinking-machines-interaction-models-en"
+    ],
+    "zh": [
+     "2026-05-17-thinking-machines-interaction-models-zh"
+    ]
+   }
+  },
+  {
+   "model": "ERNIE 5.1",
+   "organization": "Baidu",
+   "country": "China",
+   "publication_date": "2026-05-09",
+   "accessibility": "API access",
+   "parameters": 800000000000.0,
+   "link": "https://ernie.baidu.com/blog/posts/ernie-5.1-0508-release/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.5 Cyber",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-05-07",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://openai.com/index/gpt-5-5-with-trusted-access-for-cyber/",
+   "related": {
+    "en": [
+     "2026-05-04-openai-gpt55-cyber-trusted-access-en",
+     "2026-05-14-openai-daybreak-cybersecurity-gpt55-en",
+     "2026-06-23-openai-daybreak-gpt55-cyber-patch-planet-en"
+    ],
+    "zh": [
+     "2026-05-04-openai-gpt55-cyber-trusted-access-zh",
+     "2026-05-14-openai-daybreak-cybersecurity-gpt55-zh",
+     "2026-06-23-openai-daybreak-gpt55-cyber-patch-planet-zh"
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.5 Instant",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-05-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/gpt-5-5-instant/",
+   "related": {
+    "en": [
+     "2026-05-10-openai-gpt55-instant-chatgpt-default-en",
+     "2026-05-18-openai-gpt55-instant-chatgpt-default-memory-en",
+     "2026-06-04-openai-gpt45-o3-sunset-end-of-gpt4-era-en"
+    ],
+    "zh": [
+     "2026-05-10-openai-gpt55-instant-chatgpt-default-zh",
+     "2026-05-18-openai-gpt55-instant-chatgpt-default-memory-zh"
+    ]
+   }
+  },
+  {
+   "model": "Mistral Medium 3.5",
+   "organization": "Mistral AI",
+   "country": "France",
+   "publication_date": "2026-04-29",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 128000000000.0,
+   "link": "https://huggingface.co/mistralai/Mistral-Medium-3.5-128B",
+   "related": {
+    "en": [
+     "2026-05-03-mistral-medium-35-vibe-remote-agents-en"
+    ],
+    "zh": [
+     "2026-05-03-mistral-medium-35-vibe-remote-agents-zh"
+    ]
+   }
+  },
+  {
+   "model": "Granite 4.1 8B",
+   "organization": "IBM",
+   "country": "United States of America",
+   "publication_date": "2026-04-29",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 8000000000.0,
+   "link": "https://huggingface.co/blog/ibm-granite/granite-4-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Granite 4.1 30B",
+   "organization": "IBM",
+   "country": "United States of America",
+   "publication_date": "2026-04-29",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://huggingface.co/blog/ibm-granite/granite-4-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.0 Lite (Apr 2026)",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-04-28",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "DeepSeek-V4-Pro",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-04-24",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1600000000000.0,
+   "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/DeepSeek_V4.pdf",
+   "related": {
+    "en": [
+     "2026-07-27-deepseek-v4-general-availability-swe-bench-pricing-en",
+     "2026-06-23-openrouter-fusion-multi-model-synthesis-en",
+     "2026-07-31-openai-gpt56-luna-80-percent-price-cut-en"
+    ],
+    "zh": [
+     "2026-06-23-openrouter-fusion-multi-model-synthesis-zh",
+     "2026-07-31-openai-gpt56-luna-80-percent-price-cut-zh"
+    ]
+   }
+  },
+  {
+   "model": "DeepSeek-V4-Flash",
+   "organization": "DeepSeek",
+   "country": "China",
+   "publication_date": "2026-04-24",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 284000000000.0,
+   "link": "https://huggingface.co/deepseek-ai/DeepSeek-V4-Pro/blob/main/DeepSeek_V4.pdf",
+   "related": {
+    "en": [
+     "2026-08-01-deepseek-v4-flash-0731-agent-benchmarks-en"
+    ],
+    "zh": [
+     "2026-08-01-deepseek-v4-flash-0731-agent-benchmarks-zh"
+    ]
+   }
+  },
+  {
+   "model": "Tencent Hy3 preview",
+   "organization": "Tencent",
+   "country": "China",
+   "publication_date": "2026-04-23",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 295000000000.0,
+   "link": "https://hy.tencent.com/hy3-preview",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2.5-Pro",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-04-23",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1020000000000.0,
+   "link": "https://mimo.xiaomi.com/mimo-v2-5-pro/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok Voice Think Fast 1.0",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://x.ai/news/grok-voice-think-fast-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.5 Pro",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.5",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-5/",
+   "related": {
+    "en": [
+     "2026-04-24-openai-gpt-5-5-agentic-model-en",
+     "2026-05-04-openai-gpt55-cyber-trusted-access-en",
+     "2026-04-11-openai-spud-gpt55-pretraining-complete-en"
+    ],
+    "zh": [
+     "2026-04-24-openai-gpt-5-5-agentic-model-zh",
+     "2026-05-04-openai-gpt55-cyber-trusted-access-zh",
+     "2026-04-11-openai-spud-gpt55-pretraining-complete-zh"
+    ]
+   }
+  },
+  {
+   "model": "Qwen3.6 27B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-04-22",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 27000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3.6-27b",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2.5",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-04-22",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 310000000000.0,
+   "link": "https://mimo.xiaomi.com/mimo-v2-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.6-27B",
+   "organization": "",
+   "country": "",
+   "publication_date": "2026-04-21",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 27000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3.6-27b",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Ling-2.6-flash",
+   "organization": "Ant Group",
+   "country": "China",
+   "publication_date": "2026-04-21",
+   "accessibility": "",
+   "parameters": 104000000000.0,
+   "link": "https://huggingface.co/inclusionAI/Ling-2.6-flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT Image 2",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-21",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-chatgpt-images-2-0/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Kimi K2.6",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-04-20",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1040000000000.0,
+   "link": "https://www.kimi.com/ai-models/kimi-k2-6",
+   "related": {
+    "en": [
+     "2026-05-04-kimi-k26-open-source-coding-benchmark-en",
+     "2026-05-10-moonshot-ai-kimi-2b-funding-en",
+     "2026-05-11-china-open-weights-coding-blitz-en"
+    ],
+    "zh": [
+     "2026-05-04-kimi-k26-open-source-coding-benchmark-zh",
+     "2026-05-10-moonshot-ai-kimi-2b-funding-zh",
+     "2026-05-11-china-open-weights-coding-blitz-zh"
+    ]
+   }
+  },
+  {
+   "model": "Grok 4.3 Beta",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-17",
+   "accessibility": "Hosted access (no API)",
+   "parameters": 500000000000.0,
+   "link": "https://grok.com/release-notes#:~:text=Apr%2017%2C%202026-,Grok%204.3%20Beta,-Grok%204.3%20is",
+   "related": {
+    "en": [
+     "2026-04-19-xai-grok-43-beta-grok-computer-en"
+    ],
+    "zh": [
+     "2026-04-19-xai-grok-43-beta-grok-computer-zh"
+    ]
+   }
+  },
+  {
+   "model": "π0.7 (pi-0.7)",
+   "organization": "Physical Intelligence",
+   "country": "United States of America",
+   "publication_date": "2026-04-16",
+   "accessibility": "Unreleased",
+   "parameters": 5260000000.0,
+   "link": "https://arxiv.org/abs/2604.15483",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Opus 4.7",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-04-16",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-opus-4-7",
+   "related": {
+    "en": [
+     "2026-04-17-claude-opus-47-release-en",
+     "2026-05-10-anthropic-claude-dreaming-agents-en",
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-en"
+    ],
+    "zh": [
+     "2026-04-17-claude-opus-47-release-zh",
+     "2026-05-10-anthropic-claude-dreaming-agents-zh",
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemini Flash 3.1 TTS",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-04-15",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-tts/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.6 35B-A3B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-04-14",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 35000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3.6-35b-a3b",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2-Efficient",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-04-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/mai-image-2-efficient/",
+   "related": {
+    "en": [
+     "2026-04-17-microsoft-mai-image-2-efficient-en"
+    ],
+    "zh": [
+     "2026-04-17-microsoft-mai-image-2-efficient-zh"
+    ]
+   }
+  },
+  {
+   "model": "GPT-5.4-Cyber",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-04-14",
+   "accessibility": "Limited access",
+   "parameters": null,
+   "link": "https://openai.com/index/scaling-trusted-access-for-cyber-defense/",
+   "related": {
+    "en": [
+     "2026-04-15-openai-gpt54-cyber-model-en",
+     "2026-04-15-openai-gpt54-cyber-security-model-en",
+     "2026-04-16-openai-gpt54-cyber-en"
+    ],
+    "zh": [
+     "2026-04-15-openai-gpt54-cyber-model-zh",
+     "2026-04-15-openai-gpt54-cyber-security-model-zh",
+     "2026-04-16-openai-gpt54-cyber-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemini Robotics-ER 1.6",
+   "organization": "Google",
+   "country": "United States of America",
+   "publication_date": "2026-04-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://deepmind.google/blog/gemini-robotics-er-1-6/",
+   "related": {
+    "en": [
+     "2026-04-17-gemini-robotics-er-boston-dynamics-spot-en"
+    ],
+    "zh": [
+     "2026-04-17-gemini-robotics-er-boston-dynamics-spot-zh"
+    ]
+   }
+  },
+  {
+   "model": "EXAONE 4.5",
+   "organization": "LG AI Research",
+   "country": "South Korea",
+   "publication_date": "2026-04-09",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 33200000000.0,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Spark",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-04-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://ai.meta.com/blog/introducing-muse-spark-msl/",
+   "related": {
+    "en": [
+     "2026-04-09-meta-muse-spark-launch-en",
+     "2026-04-12-meta-muse-spark-superintelligence-labs-en",
+     "2026-07-13-meta-muse-spark-11-agentic-api-launch-en"
+    ],
+    "zh": [
+     "2026-04-09-meta-muse-spark-launch-zh",
+     "2026-04-12-meta-muse-spark-superintelligence-labs-zh",
+     "2026-07-13-meta-muse-spark-11-agentic-api-launch-zh"
+    ]
+   }
+  },
+  {
+   "model": "SWE-1.6",
+   "organization": "Cognition",
+   "country": "United States of America",
+   "publication_date": "2026-04-07",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://cognition.com/blog/swe-1-6",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5.1",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-04-07",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 754000000000.0,
+   "link": "https://z.ai/blog/glm-5.1",
+   "related": {
+    "en": [
+     "2026-04-12-zai-glm51-open-source-swe-bench-en",
+     "2026-05-11-china-open-weights-coding-blitz-en"
+    ],
+    "zh": [
+     "2026-04-12-zai-glm51-open-source-swe-bench-zh",
+     "2026-05-11-china-open-weights-coding-blitz-zh"
+    ]
+   }
+  },
+  {
+   "model": "Claude Mythos Preview",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-04-07",
+   "accessibility": "Limited access",
+   "parameters": null,
+   "link": "https://www-cdn.anthropic.com/7624816413e9b4d2e3ba620c5a5e091b98b190a5/Claude%20Mythos%20Preview%20System%20Card.pdf",
+   "related": {
+    "en": [
+     "2026-04-09-anthropic-project-glasswing-en",
+     "2026-04-12-anthropic-mythos-cybersecurity-model-en",
+     "2026-04-15-anthropic-mythos-glasswing-en"
+    ],
+    "zh": [
+     "2026-04-09-anthropic-project-glasswing-zh",
+     "2026-04-12-anthropic-mythos-cybersecurity-model-zh",
+     "2026-04-15-anthropic-mythos-glasswing-zh"
+    ]
+   }
+  },
+  {
+   "model": "MolmoAct 2",
+   "organization": "Allen Institute for AI, University of Washington, National University of Singapore, University of Pennsylvania, Johns Hopkins University, Amazon, Cortex AI",
+   "country": "United States of America, Singapore",
+   "publication_date": "2026-04-05",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 5485309424.0,
+   "link": "https://arxiv.org/abs/2605.02881",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Transcribe-1",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-04-02",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://techcommunity.microsoft.com/blog/azure-ai-foundry-blog/introducing-mai-transcribe-1-mai-voice-1-and-mai-image-2-in-microsoft-foundry/4507787",
+   "related": {
+    "en": [
+     "2026-04-05-microsoft-mai-models-launch-en",
+     "2026-04-06-microsoft-mai-models-independence-en"
+    ],
+    "zh": [
+     "2026-04-05-microsoft-mai-models-launch-zh",
+     "2026-04-06-microsoft-mai-models-independence-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemma 4 31B IT",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-04-02",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 31000000000.0,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemma 4 26B A4B",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-04-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 25200000000.0,
+   "link": "https://ai.google.dev/gemma/docs/core/model_card_4",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Trinity Large Thinking",
+   "organization": "Arcee AI",
+   "country": "United States of America",
+   "publication_date": "2026-04-01",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 398635286016.0,
+   "link": "https://www.arcee.ai/blog/trinity-large-thinking",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.6 Plus",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-04-01",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://qwen.ai/blog?id=qwen3.6",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury Edit 2",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-03-30",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-edit-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-Omni-Plus",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-03-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://arxiv.org/abs/2604.15804",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-Omni-Flash",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-03-29",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://arxiv.org/abs/2604.15804",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MAI-Image-2",
+   "organization": "Microsoft",
+   "country": "United States of America",
+   "publication_date": "2026-03-19",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://microsoft.ai/news/introducing-mai-image-2/",
+   "related": {
+    "en": [
+     "2026-04-17-microsoft-mai-image-2-efficient-en",
+     "2026-04-05-microsoft-mai-models-launch-en",
+     "2026-04-06-microsoft-mai-models-independence-en"
+    ],
+    "zh": [
+     "2026-04-17-microsoft-mai-image-2-efficient-zh",
+     "2026-04-05-microsoft-mai-models-launch-zh",
+     "2026-04-06-microsoft-mai-models-independence-zh"
+    ]
+   }
+  },
+  {
+   "model": "Composer 2",
+   "organization": "Cursor",
+   "country": "United States of America",
+   "publication_date": "2026-03-19",
+   "accessibility": "API access",
+   "parameters": 1040000000000.0,
+   "link": "https://arxiv.org/abs/2603.24477",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiniMax-M2.7",
+   "organization": "MiniMax",
+   "country": "China",
+   "publication_date": "2026-03-18",
+   "accessibility": "Open weights (non-commercial)",
+   "parameters": 229000000000.0,
+   "link": "https://www.minimax.io/news/minimax-m27-en",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2-Pro",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-03-18",
+   "accessibility": "API access",
+   "parameters": 1020000000000.0,
+   "link": "https://mimo.xiaomi.com/mimo-v2-pro",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "MiMo-V2-Omni",
+   "organization": "Xiaomi Corp",
+   "country": "China",
+   "publication_date": "2026-03-18",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://mimo.xiaomi.com/mimo-v2-omni",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.4 Nano",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-03-17",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.4 Mini",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-03-17",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-4-mini-and-nano/",
+   "related": {
+    "en": [
+     "2026-11-15-ai-week-2026-03-16-en"
+    ],
+    "zh": [
+     "2026-11-15-ai-week-2026-03-16-zh"
+    ]
+   }
+  },
+  {
+   "model": "Mistral Small 4",
+   "organization": "Mistral AI",
+   "country": "France",
+   "publication_date": "2026-03-16",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 119000000000.0,
+   "link": "https://mistral.ai/news/mistral-small-4/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Nemotron 3 Super",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "publication_date": "2026-03-11",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 120000000000.0,
+   "link": "https://developer.nvidia.com/blog/introducing-nemotron-3-super-an-open-hybrid-mamba-transformer-moe-for-agentic-reasoning/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.4 Pro",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-03-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-4/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.4",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-03-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-4/",
+   "related": {
+    "en": [
+     "2026-04-10-gpt54-computer-use-breakthrough-en",
+     "2026-04-15-openai-gpt54-cyber-model-en",
+     "2026-04-15-openai-gpt54-cyber-security-model-en"
+    ],
+    "zh": [
+     "2026-04-10-gpt54-computer-use-breakthrough-zh",
+     "2026-04-15-openai-gpt54-cyber-model-zh",
+     "2026-04-15-openai-gpt54-cyber-security-model-zh"
+    ]
+   }
+  },
+  {
+   "model": "Gemini 3.1 Flash-Lite",
+   "organization": "Google",
+   "country": "United States of America",
+   "publication_date": "2026-03-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.0 Flash-lite",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-03-03",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-flash-lite/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "SWE 1.6",
+   "organization": "Cognition",
+   "country": "United States of America",
+   "publication_date": "2026-03-01",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://cognition.ai/blog/swe-1-6-preview",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen 3.5 Flash (hosted 35B-A3B)",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-25",
+   "accessibility": "",
+   "parameters": 35000000000.0,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-9B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 9000000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-4B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 4000000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-35B-A3B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 35000000000.0,
+   "link": "https://huggingface.co/Qwen/Qwen3.5-35B-A3B",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-2B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 2000000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-27B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 27000000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-122B-A10B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 122000000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5-0.8B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-24",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 800000000.0,
+   "link": "https://github.com/QwenLM/Qwen3.5?tab=readme-ov-file",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Reve 1.5",
+   "organization": "Reve",
+   "country": "United States of America",
+   "publication_date": "2026-02-23",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.reve.com/posts/reve-1.5-is-here/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mercury 2",
+   "organization": "Inception Labs",
+   "country": "United States of America",
+   "publication_date": "2026-02-20",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.inceptionlabs.ai/blog/introducing-mercury-2",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Gemini 3.1 Pro",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-02-19",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-3-1-pro/",
+   "related": {
+    "en": [
+     "2026-04-17-claude-opus-47-release-en",
+     "2026-05-24-google-gemini-35-flash-agentic-model-en",
+     "2026-06-12-minimax-m3-open-weight-frontier-model-en"
+    ],
+    "zh": [
+     "2026-04-17-claude-opus-47-release-zh",
+     "2026-05-24-google-gemini-35-flash-agentic-model-zh",
+     "2026-06-12-minimax-m3-open-weight-frontier-model-zh"
+    ]
+   }
+  },
+  {
+   "model": "Arcee Trinity Large",
+   "organization": "Prime Intellect, Arcee AI",
+   "country": "United States of America",
+   "publication_date": "2026-02-19",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 398000000000.0,
+   "link": "https://arxiv.org/abs/2602.17004",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Grok 4.20",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-02-17",
+   "accessibility": "API access",
+   "parameters": 500000000000.0,
+   "link": "https://docs.x.ai/developers/models",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "DreamZero",
+   "organization": "Nvidia",
+   "country": "United States of America",
+   "publication_date": "2026-02-17",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 14000000000.0,
+   "link": "https://arxiv.org/abs/2602.15922",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Sonnet 4.6",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-02-17",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-sonnet-4-6",
+   "related": {
+    "en": [
+     "2026-11-15-ai-week-2026-02-16-en"
+    ],
+    "zh": [
+     "2026-11-15-ai-week-2026-02-16-zh"
+    ]
+   }
+  },
+  {
+   "model": "Qwen 3.5 Plus (hosted 397B-A17B)",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-16",
+   "accessibility": "",
+   "parameters": null,
+   "link": null,
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3.5 397B-A17B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-15",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 397000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3.5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao-Seed-2.0 Pro",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-02-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2/0214/Seed2.0%20Model%20Card.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.0 Mini",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-02-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2/0214/Seed2.0%20Model%20Card.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.0 Lite",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-02-14",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://lf3-static.bytednsdoc.com/obj/eden-cn/lapzild-tss/ljhwZthlaukjlkulzlp/seed2/0214/Seed2.0%20Model%20Card.pdf",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Doubao Seed 2.0 Code",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-02-14",
+   "accessibility": "",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/blog/seed2-0-%E6%AD%A3%E5%BC%8F%E5%8F%91%E5%B8%83",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Seedance 2.0",
+   "organization": "ByteDance",
+   "country": "China",
+   "publication_date": "2026-02-12",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://seed.bytedance.com/en/seedance2_0",
+   "related": {
+    "en": [
+     "2026-11-15-ai-week-2026-02-16-en"
+    ],
+    "zh": [
+     "2026-11-15-ai-week-2026-02-16-zh"
+    ]
+   }
+  },
+  {
+   "model": "MiniMax-M2.5",
+   "organization": "MiniMax",
+   "country": "China",
+   "publication_date": "2026-02-12",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 229000000000.0,
+   "link": "https://www.minimax.io/news/minimax-m25",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.3-Codex-Spark",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-02-12",
+   "accessibility": "Hosted access (no API)",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-3-codex-spark/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM-5",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-02-12",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 744000000000.0,
+   "link": "https://arxiv.org/pdf/2602.15763",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Composer 1.5",
+   "organization": "Cursor",
+   "country": "United States of America",
+   "publication_date": "2026-02-09",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://cursor.com/blog/composer-1-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GPT-5.3 Codex",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-02-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-5-3-codex/",
+   "related": {
+    "en": [
+     "2026-11-15-ai-week-2026-02-02-en"
+    ],
+    "zh": [
+     "2026-11-15-ai-week-2026-02-02-zh"
+    ]
+   }
+  },
+  {
+   "model": "Claude Opus 4.6",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-02-05",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/news/claude-opus-4-6",
+   "related": {
+    "en": [
+     "2026-04-12-zai-glm51-open-source-swe-bench-en",
+     "2026-05-04-kimi-k26-open-source-coding-benchmark-en",
+     "2026-11-15-ai-week-2026-02-02-en"
+    ],
+    "zh": [
+     "2026-04-12-zai-glm51-open-source-swe-bench-zh",
+     "2026-05-04-kimi-k26-open-source-coding-benchmark-zh",
+     "2026-11-15-ai-week-2026-02-02-zh"
+    ]
+   }
+  },
+  {
+   "model": "Step 3.5 Flash",
+   "organization": "StepFun",
+   "country": "China",
+   "publication_date": "2026-02-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": null,
+   "link": "https://static.stepfun.com/blog/step-3.5-flash/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3-Coder-Next",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-02-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 80000000000.0,
+   "link": "https://qwen.ai/blog?id=qwen3-coder-next",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Kimi K2.5",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-02-02",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 1040000000000.0,
+   "link": "https://arxiv.org/abs/2602.02276",
+   "related": {
+    "en": [
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-en"
+    ],
+    "zh": [
+     "2026-05-26-cursor-composer-25-kimi-k25-coding-agent-zh"
+    ]
+   }
+  },
+  {
+   "model": "Solar Pro 3",
+   "organization": "Upstage",
+   "country": "South Korea",
+   "publication_date": "2026-01-27",
+   "accessibility": "API access",
+   "parameters": 102000000000.0,
+   "link": "https://www.upstage.ai/blog/en/solar-pro-3-0127",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Helix 02",
+   "organization": "Figure AI",
+   "country": "United States of America",
+   "publication_date": "2026-01-27",
+   "accessibility": "Unreleased",
+   "parameters": null,
+   "link": "https://www.figure.ai/news/helix-02",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen3-Max-Thinking",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-01-25",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://qwen.ai/blog?id=qwen3-max-thinking",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "GLM 4.7 Flash",
+   "organization": "Z.ai (Zhipu AI)",
+   "country": "China",
+   "publication_date": "2026-01-19",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://huggingface.co/zai-org/GLM-4.7-Flash",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  }
+ ]
+}

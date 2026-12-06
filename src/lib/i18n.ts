@@ -25,6 +25,7 @@ const translations = {
     'nav.search': 'Search',
     'nav.all': 'All',
     'nav.weekly': 'AI Week',
+    'nav.models': 'AI Models',
 
     // Categories
     'cat.ai-ml': 'AI & ML',
@@ -76,7 +77,20 @@ const translations = {
     'footer.rss': 'RSS',
     'footer.corrections': 'Corrections and takedown requests: ',
 
-    // Newsletter
+    // AI model release timeline (data: Epoch AI)
+    'models.title': 'AI Model Release Timeline',
+    'models.description': 'AI models released in 2026, newest first: who made each one, how it can be used, its size, and our related coverage. Data from Epoch AI.',
+    'models.col.date': 'Date',
+    'models.col.organization': 'Organization',
+    'models.col.model': 'Model',
+    'models.col.access': 'Access',
+    'models.col.parameters': 'Parameters',
+    'models.col.related': 'Related coverage',
+    'models.count': 'models',
+    'models.source': 'Source: ',
+    'models.license': 'Licensed under ',
+    'models.data_date': 'Data as of ',
+    'models.note': 'This page shows only some of the columns. Model and organization names are as Epoch AI lists them; release dates are the dates Epoch AI records.',
   },
   zh: {
     // Site
@@ -91,6 +105,7 @@ const translations = {
     'nav.search': '搜尋',
     'nav.all': '全部',
     'nav.weekly': 'AI 週報',
+    'nav.models': 'AI 模型',
 
     // Categories
     'cat.ai-ml': 'AI 與機器學習',
@@ -142,7 +157,20 @@ const translations = {
     'footer.rss': 'RSS 訂閱',
     'footer.corrections': '更正與下架請寄：',
 
-    // Newsletter
+    // AI 模型發布時間表（資料：Epoch AI）
+    'models.title': 'AI 模型發布時間表',
+    'models.description': '2026 年發布的 AI 模型，最新的排在最前面：開發者、開放程度、參數量，以及本站的相關報導。資料來自 Epoch AI。',
+    'models.col.date': '日期',
+    'models.col.organization': '開發者',
+    'models.col.model': '模型',
+    'models.col.access': '開放程度',
+    'models.col.parameters': '參數量',
+    'models.col.related': '相關報導',
+    'models.count': '個模型',
+    'models.source': '資料來源：',
+    'models.license': '授權：',
+    'models.data_date': '資料日期：',
+    'models.note': '本頁只取原資料的部分欄位，並翻譯欄位名稱與開放程度；模型名稱與開發者名稱保留原文，日期為 Epoch AI 記錄的發布日。',
   },
 } as const;
 

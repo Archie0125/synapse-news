@@ -97,6 +97,14 @@ def test_no_newsletter_form_in_the_source():
             and "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
     assert hits == []
 
+
+def test_models_page_is_in_sitemap_and_header():
+    assert (SRC / "pages" / "[lang]" / "models" / "index.astro").exists()
+    sitemap = read("src/pages/sitemap-pages.xml.ts")
+    for lang in LANGS:
+        assert f"/{lang}/models/`, lastmod: models.data_date" in sitemap
+    assert read("src/components/Header.astro").count("href={`/${lang}/models/`}") == 2  # desktop + mobile
+
 # --- built-output checks (FAQ_SITE_BUILD_TESTS=1, after `npm run build`) ---
 
 built = pytest.mark.skipif(
@@ -154,3 +162,39 @@ def test_built_pages_have_no_newsletter_form():
     hits = [str(f.relative_to(STATIC)) for f in STATIC.rglob("*.html")
             if "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
     assert hits == []
+
+
+def models_json() -> dict:
+    import json
+    return json.loads(read("src/data/models.json"))
+
+
+@built
+def test_built_models_pages_list_every_row_with_attribution():
+    doc = models_json()
+    xml = (STATIC / "sitemap-pages.xml").read_text("utf-8")
+    for lang in LANGS:
+        html = page(f"{lang}/models")
+        assert html.count("<h1") == 1
+        assert html.count("<tr data-model") == doc["row_count"]
+        assert 'href="https://creativecommons.org/licenses/by/4.0/"' in html
+        assert 'href="https://epoch.ai/data/ai-models"' in html
+        assert doc["data_date"] in html
+        assert set(re.findall(r"mailto:([^\"?]+)", html)) <= {"archie@codecity.com.tw"}
+        assert f"<loc>https://faq.com.tw/{lang}/models/</loc><lastmod>{doc['data_date']}</lastmod>" in xml
+
+
+@built
+def test_built_models_pages_link_only_pages_that_exist():
+    for lang in LANGS:
+        html = page(f"{lang}/models")
+        internal = set(re.findall(r'href="(/(?:en|zh)/[^"#?]*)"', html))
+        assert any(h.startswith(f"/{lang}/") and h.count("/") == 4 for h in internal)  # some related article
+        for href in internal:
+            target = STATIC / href.strip("/")
+            assert target.is_file() or (target / "index.html").exists(), href
+        rows = "".join(re.findall(r"<tbody>.*?</tbody>", html, re.S))
+        outbound = re.findall(r"<a [^>]*href=\"https?://[^>]*>", rows)
+        assert outbound  # the models' own pages, as Epoch lists them
+        for a in outbound:
+            assert 'rel="nofollow noopener"' in a, a

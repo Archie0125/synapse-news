@@ -40,6 +40,12 @@ const { lang = 'en' } = Astro.props;
       >
         {t(lang, 'nav.weekly')}
       </a>
+      <a
+        href={`/${lang}/models/`}
+        class="px-3 py-1.5 text-sm font-medium text-[var(--color-text-muted)] hover:text-[var(--color-text)] rounded-lg hover:bg-[var(--color-surface)] transition-colors"
+      >
+        {t(lang, 'nav.models')}
+      </a>
     </nav>
 
     <div class="flex items-center gap-2">
@@ -92,6 +98,12 @@ const { lang = 'en' } = Astro.props;
         class="px-3 py-2 text-sm font-medium text-[var(--color-text-muted)] hover:text-[var(--color-text)] rounded-lg hover:bg-[var(--color-surface)]"
       >
         {t(lang, 'nav.weekly')}
+      </a>
+      <a
+        href={`/${lang}/models/`}
+        class="px-3 py-2 text-sm font-medium text-[var(--color-text-muted)] hover:text-[var(--color-text)] rounded-lg hover:bg-[var(--color-surface)]"
+      >
+        {t(lang, 'nav.models')}
       </a>
     </div>
   </nav>

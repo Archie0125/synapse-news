@@ -1,0 +1,135 @@
+---
+import BaseLayout from '../../../layouts/BaseLayout.astro';
+import { LANGS, t, type Lang } from '../../../lib/i18n';
+import { getSitemapArticles } from '../../../lib/articles';
+import models from '../../../data/models.json';
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+
+// models.json is written by scripts/refresh_models.py; an article it names may have been
+// unpublished or set to noindex since, so only articles that are public and indexable now are linked.
+const live = new Map((await getSitemapArticles()).map(a => [a.id, a]));
+
+const ACCESS_ZH: Record<string, string> = {
+  'API access': 'API 開放',
+  'Open weights (unrestricted)': '開放權重（不限用途）',
+  'Open weights (restricted use)': '開放權重（限制用途）',
+  'Open weights (non-commercial)': '開放權重（僅限非商業）',
+  'Hosted access (no API)': '線上服務（無 API）',
+  'Limited access': '限定對象',
+  'Unreleased': '未公開',
+};
+
+function access(value: string): string {
+  if (!value) return '—';
+  return lang === 'zh' ? ACCESS_ZH[value] ?? value : value;
+}
+
+function trim(n: number): string {
+  return n >= 100 ? n.toFixed(0) : String(Number(n.toPrecision(3)));
+}
+
+function parameters(n: number | null): string {
+  if (n === null) return '—';
+  if (lang === 'zh') {
+    if (n >= 1e12) return `${trim(n / 1e12)} 兆`;
+    if (n >= 1e8) return `${trim(n / 1e8)} 億`;
+    return `${trim(n / 1e4)} 萬`;
+  }
+  if (n >= 1e12) return `${trim(n / 1e12)}T`;
+  if (n >= 1e9) return `${trim(n / 1e9)}B`;
+  return `${trim(n / 1e6)}M`;
+}
+
+function monthLabel(ym: string): string {
+  const [y, m] = ym.split('-').map(Number);
+  if (lang === 'zh') return `${y} 年 ${m} 月`;
+  return new Date(Date.UTC(y, m - 1, 1)).toLocaleDateString('en-US', { year: 'numeric', month: 'long', timeZone: 'UTC' });
+}
+
+const months: { ym: string; rows: typeof models.rows }[] = [];
+for (const row of models.rows) {
+  const ym = row.publication_date.slice(0, 7);
+  if (months.at(-1)?.ym !== ym) months.push({ ym, rows: [] });
+  months.at(-1)!.rows.push(row);
+}
+
+const related = (row: (typeof models.rows)[number]) =>
+  (row.related[lang] as string[]).map(id => live.get(id)).filter(a => a !== undefined);
+---
+
+<BaseLayout title={t(lang, 'models.title')} description={t(lang, 'models.description')} lang={lang}>
+  <div class="container py-8 md:py-12 max-w-[1100px] mx-auto">
+    <header class="mb-8">
+      <h1 class="font-headline text-3xl md:text-4xl mb-2">{t(lang, 'models.title')}</h1>
+      <p class="text-[var(--color-text-muted)]">{t(lang, 'models.description')}</p>
+      <p class="mt-2 text-sm text-[var(--color-text-muted)]">
+        {models.row_count} {t(lang, 'models.count')} · {t(lang, 'models.data_date')}{models.data_date}
+      </p>
+      <div class="h-1 w-16 rounded mt-3 bg-[var(--color-accent)]"></div>
+    </header>
+
+    {months.map(({ ym, rows }) => (
+      <section class="mb-10 scroll-mt-20" id={`m-${ym}`}>
+        <h2 class="font-headline text-xl md:text-2xl mb-3">{monthLabel(ym)}</h2>
+        <div class="overflow-x-auto border border-[var(--color-border)] rounded-lg">
+          <table class="models-table w-full min-w-[860px] table-fixed text-sm">
+            <colgroup>
+              <col class="w-[7.5rem]" />
+              <col class="w-[11rem]" />
+              <col class="w-[10rem]" />
+              <col class="w-[9.5rem]" />
+              <col class="w-[6.5rem]" />
+              <col />
+            </colgroup>
+            <thead class="bg-[var(--color-surface)] text-left text-[var(--color-text-muted)]">
+              <tr>
+                <th scope="col" class="px-3 py-2 font-medium whitespace-nowrap">{t(lang, 'models.col.date')}</th>
+                <th scope="col" class="px-3 py-2 font-medium">{t(lang, 'models.col.model')}</th>
+                <th scope="col" class="px-3 py-2 font-medium">{t(lang, 'models.col.organization')}</th>
+                <th scope="col" class="px-3 py-2 font-medium">{t(lang, 'models.col.access')}</th>
+                <th scope="col" class="px-3 py-2 font-medium whitespace-nowrap">{t(lang, 'models.col.parameters')}</th>
+                <th scope="col" class="px-3 py-2 font-medium">{t(lang, 'models.col.related')}</th>
+              </tr>
+            </thead>
+            <tbody>
+              {rows.map(row => (
+                <tr data-model class="border-t border-[var(--color-border)] align-top">
+                  <td class="px-3 py-2 whitespace-nowrap tabular-nums">{row.publication_date}</td>
+                  <th scope="row" class="px-3 py-2 font-semibold text-left">
+                    {row.link
+                      ? <a href={row.link} rel="nofollow noopener" target="_blank" class="hover:underline">{row.model}</a>
+                      : row.model}
+                  </th>
+                  <td class="px-3 py-2">{row.organization || '—'}</td>
+                  <td class="px-3 py-2">{access(row.accessibility)}</td>
+                  <td class="px-3 py-2 whitespace-nowrap tabular-nums">{parameters(row.parameters)}</td>
+                  <td class="px-3 py-2">
+                    {related(row).length > 0 ? (
+                      <ul class="space-y-1">
+                        {related(row).map(a => (
+                          <li><a href={`/${lang}/${a!.data.category}/${a!.id}/`} class="text-[var(--color-accent)] hover:underline">{a!.data.title}</a></li>
+                        ))}
+                      </ul>
+                    ) : '—'}
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+      </section>
+    ))}
+
+    <footer class="mt-12 pt-6 border-t border-[var(--color-border)] text-sm text-[var(--color-text-muted)] space-y-1">
+      <p>{t(lang, 'models.source')}<a href={models.source.url} class="underline hover:text-[var(--color-text)]">{models.source.name}</a></p>
+      <p>{t(lang, 'models.license')}<a href={models.license.url} rel="license" class="underline hover:text-[var(--color-text)]">{models.license.name}</a></p>
+      <p>{t(lang, 'models.data_date')}{models.data_date}</p>
+      <p>{t(lang, 'models.note')}</p>
+    </footer>
+  </div>
+</BaseLayout>

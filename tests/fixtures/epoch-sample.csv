@@ -1,0 +1,13 @@
+Model,Domain,Organization,Authors,Publication date,Link,Abstract,Parameters,Model accessibility,Country (of organization),Last modified
+Zeta-2 Pro,Language,Zeta Labs,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-03-05,https://zeta.example/zeta-2-pro,An abstract by Fakename Alpha.,1100000000000.0,API access,United States of America,2026-03-06 10:00:00+00:00
+Orca 4.5,Language,Orca AI Research,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-04-09,"Fakename Alpha, Fakename Beta, Fakename Gamma",,,Open weights (unrestricted),South Korea,2026-04-10 10:00:00+00:00
+Kestrel 3,Language,Kestrel,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-04-09,"https://kestrel.example/blog https://kestrel.example/paper.pdf
+https://hf.example/kestrel",,65000000000.0,Open weights (restricted use),China,2026-04-10 11:00:00+00:00
+SWE-2 Flash,Language,Cognition,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-05-20,"https://cognition.com/blog/swe-2-flashIntroducing SWE-2 Flash
+",,,API access,United States of America,2026-05-21 10:00:00+00:00
+"MiMo Fake Flash
+",Language,"Fake Corp,Fake Corp,Other Lab","Fakename Alpha, Fakename Beta, Fakename Gamma",2026-06-01,,,,Hosted access (no API),"United States of America,United States of America",2026-06-02 10:00:00+00:00
+Boba,Language,Acme Labs,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-06-10,https://acme.example/boba,,,Unreleased,Canada,2026-06-11 10:00:00+00:00
+Ancient-1,Language,Old Lab,"Fakename Alpha, Fakename Beta, Fakename Gamma",2025-12-31,https://old.example/a,,,API access,France,2025-12-31 10:00:00+00:00
+Undated,Language,Some Lab,"Fakename Alpha, Fakename Beta, Fakename Gamma",,https://undated.example/,,,API access,Germany,2026-12-04 13:01:37+00:00
+Mercury 2,Language,Inception Labs,"Fakename Alpha, Fakename Beta, Fakename Gamma",2026-02-20,https://inception.example/mercury-2,,,API access,United States of America,2026-02-21 10:00:00+00:00

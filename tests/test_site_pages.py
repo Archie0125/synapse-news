@@ -89,6 +89,14 @@ def test_ai_week_index_is_in_sitemap_and_header():
     assert read("src/components/Header.astro").count("href={`/${lang}/weekly/`}") == 2  # desktop + mobile
 
 
+
+def test_no_newsletter_form_in_the_source():
+    # The Buttondown form collected addresses nobody ever mailed and showed the owner's account name on
+    # every page; it was removed on 2026-12-07.
+    hits = [str(f.relative_to(REPO)) for f in SRC.rglob("*") if f.is_file()
+            and "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
+    assert hits == []
+
 # --- built-output checks (FAQ_SITE_BUILD_TESTS=1, after `npm run build`) ---
 
 built = pytest.mark.skipif(
@@ -139,3 +147,10 @@ def test_built_weekly_index_lists_every_public_recap_newest_first():
         assert len(listed) >= 29
         for href in re.findall(r'<li data-week-start="[\d-]+"[^>]*>\s*<a href="([^"]+)"', html):
             assert (STATIC / href.strip("/") / "index.html").exists(), href
+
+
+@built
+def test_built_pages_have_no_newsletter_form():
+    hits = [str(f.relative_to(STATIC)) for f in STATIC.rglob("*.html")
+            if "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
+    assert hits == []

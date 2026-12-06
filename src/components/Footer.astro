@@ -1,6 +1,5 @@
 ---
 import { t, type Lang } from '../lib/i18n';
-import NewsletterForm from './NewsletterForm.astro';
 
 interface Props {
   lang?: Lang;
@@ -18,7 +17,6 @@ const { lang = 'en' } = Astro.props;
           <span class="text-xs bg-[var(--color-surface)] px-2 py-0.5 rounded-full">{t(lang, 'site.powered_by')}</span>
         </div>
       </div>
-      <NewsletterForm lang={lang} />
     </div>
 
     <div class="flex flex-wrap items-center justify-between gap-x-6 gap-y-2 text-sm text-[var(--color-text-muted)] pt-4 border-t border-[var(--color-border)]">

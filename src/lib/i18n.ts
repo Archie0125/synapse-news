@@ -77,11 +77,6 @@ const translations = {
     'footer.corrections': 'Corrections and takedown requests: ',
 
     // Newsletter
-    'newsletter.title': 'Weekly Top 10',
-    'newsletter.description': 'Get the 10 most-read articles delivered every weekend.',
-    'newsletter.placeholder': 'your@email.com',
-    'newsletter.subscribe': 'Subscribe',
-    'newsletter.thanks': 'Thanks for subscribing!',
   },
   zh: {
     // Site
@@ -148,11 +143,6 @@ const translations = {
     'footer.corrections': '更正與下架請寄：',
 
     // Newsletter
-    'newsletter.title': '每週精選十大',
-    'newsletter.description': '每週末收到最多人閱讀的 10 篇文章。',
-    'newsletter.placeholder': 'your@email.com',
-    'newsletter.subscribe': '訂閱',
-    'newsletter.thanks': '感謝訂閱！',
   },
 } as const;
 

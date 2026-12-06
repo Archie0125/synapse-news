@@ -196,12 +196,14 @@ def test_committed_models_json_is_valid():
     assert doc["row_count"] == len(doc["rows"]) > 0
 
 
-def test_committed_models_json_links_only_existing_articles():
+def test_committed_models_json_names_articles_by_id_in_the_right_language():
+    # Existence is not required here: the page drops ids that are gone or noindex at build time, and a
+    # takedown must not turn the daily job's pytest red.
     doc = json.loads(COMMITTED.read_text("utf-8"))
     for r in doc["rows"]:
         for lang, ids in r["related"].items():
             for i in ids:
-                assert i.endswith(f"-{lang}") and (R.ARTICLES / f"{i}.md").exists(), (r["model"], i)
+                assert re.fullmatch(rf"\d{{4}}-\d{{2}}-\d{{2}}-[a-z0-9-]+-{lang}", i), (r["model"], i)
 
 
 def test_committed_models_json_has_no_email_or_people_columns():

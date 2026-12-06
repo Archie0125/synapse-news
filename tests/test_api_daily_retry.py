@@ -229,3 +229,71 @@ def test_other_failures_still_exit_1(site, monkeypatch):
         raise RuntimeError("research did not finish (stop_reason=max_tokens)")
     monkeypatch.setattr(D, "research", broken)
     assert D.main(["--mode", "daily", "--trial", "--date", "2026-12-04"]) == 1
+
+
+# ---- stories dropped for stale sources are named in the first prompt (RTX Spark came back on 11/30, 12/04, 12/06)
+
+def checks(*cands: tuple[str, list[str]]) -> str:
+    return json.dumps({"candidate_checks": [{"candidate": f"c{i}", "headline": h, "skipped": sk}
+                                            for i, (h, sk) in enumerate(cands, start=1)]})
+
+
+STALE_RTX = "Nvidia RTX Spark mini PCs from Asus, Dell and MSI go on sale for local AI"
+FRESH = "freshness: no source published between 2026-11-28 and 2026-11-30"
+
+
+@pytest.fixture
+def stale_runs(site):
+    (D.RUNS / "2026-11-30-daily-a9668c.json").write_text(checks(
+        (STALE_RTX, [f"{FRESH} (dates found: 2026-11-18, 2026-11-18)"]),
+        ("Unreadable story with no dates", ["sources: 0 readable source(s), need 2", f"{FRESH} (dates found: none)"]),
+        ("Story with too few words", ["sources: only 654 words of source text, need 900"]),
+    ), "utf-8")
+    (D.RUNS / "2026-11-26-daily-111111.json").write_text(checks(
+        ("Eight days old stale story", [f"{FRESH} (dates found: 2026-11-20)"])), "utf-8")
+    return site
+
+
+def test_story_dropped_for_stale_sources_is_named_in_the_first_prompt(stale_runs, monkeypatch):
+    research = FakeResearch([DEC4, []])
+    run(monkeypatch, research, FakeFetcher(DEC4_PAGES), lambda *a: pytest.fail("nothing should be drafted"))
+    first = research.calls[0]["user"]
+    assert "published before the date range" in first and f"- {STALE_RTX}\n" in first
+
+
+def test_stale_titles_are_logged(stale_runs, monkeypatch):
+    research = FakeResearch([DEC4, []])
+    _, log = run(monkeypatch, research, FakeFetcher(DEC4_PAGES), lambda *a: pytest.fail("nothing drafted"))
+    assert log["stale_titles"] == [STALE_RTX]
+
+
+def test_story_dropped_only_for_unreadable_or_thin_sources_is_not_named(stale_runs):
+    titles = D.stale_titles(RUN_DATE)
+    assert "Story with too few words" not in titles
+
+
+def test_stale_story_older_than_seven_days_is_not_named(stale_runs):
+    assert "Eight days old stale story" not in D.stale_titles(RUN_DATE)
+    assert "Eight days old stale story" in D.stale_titles(date(2026, 12, 3))
+
+
+def test_freshness_with_no_dates_found_means_unreadable_not_stale(stale_runs):
+    # 12/04 AWS Trainium3SR: 0 readable sources, so the freshness check saw no dates at all
+    assert "Unreadable story with no dates" not in D.stale_titles(RUN_DATE)
+
+
+def test_stale_titles_are_newest_first_deduplicated_and_capped(stale_runs):
+    for day in range(1, 5):
+        (D.RUNS / f"2026-12-0{day}-daily-00000{day}.json").write_text(checks(
+            *[(f"Stale {day}-{i}", [f"{FRESH} (dates found: 2026-11-20)"]) for i in range(3)],
+            (STALE_RTX, [f"{FRESH} (dates found: 2026-11-18)"])), "utf-8")
+    titles = D.stale_titles(RUN_DATE)
+    assert len(titles) == D.STALE_MAX and titles[:4] == ["Stale 4-0", "Stale 4-1", "Stale 4-2", STALE_RTX]
+    assert titles.count(STALE_RTX) == 1
+
+
+def test_no_stale_section_when_nothing_was_stale(site, monkeypatch):
+    research = FakeResearch([DEC4, []])
+    _, log = run(monkeypatch, research, FakeFetcher(DEC4_PAGES), lambda *a: pytest.fail("nothing drafted"))
+    assert "published before the date range" not in research.calls[0]["user"]
+    assert "stale_titles" not in log

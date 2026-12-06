@@ -56,6 +56,7 @@ CONFIG = RUNS / "config.json"
 HELD_DIR = ROOT.parent / "held"
 HELD_DAYS = 7
 FETCH_HISTORY_DAYS = 30
+STALE_DAYS, STALE_MAX = 7, 10
 PROMPTS = ROOT / "prompts"
 TPE = ZoneInfo("Asia/Taipei")
 
@@ -1454,6 +1455,32 @@ def fetch_outcomes(run_date: date, current: list[dict]) -> tuple[list[str], dict
     return readable, unreadable
 
 
+_STALE = re.compile(r"freshness: .*\(dates found: (.+)\)$")
+
+
+def stale_titles(run_date: date) -> list[str]:
+    """Headlines of the last STALE_DAYS days that were dropped because every readable source was dated before
+    the window (RTX Spark was proposed on 11/30, 12/04 and 12/06). `dates found: none` means nothing could be
+    read, not that the story is old, so those stay eligible. Newest first, at most STALE_MAX."""
+    out = []
+    for p in sorted(RUNS.glob("*.json"), reverse=True):
+        try:
+            day = date.fromisoformat(p.name[:10])
+        except ValueError:
+            continue
+        if not 0 <= (run_date - day).days <= STALE_DAYS:
+            continue
+        try:
+            checks = json.loads(p.read_text("utf-8")).get("candidate_checks") or []
+        except (OSError, ValueError, AttributeError):
+            continue
+        for c in checks:
+            stale = any((m := _STALE.match(s)) and m.group(1) != "none" for s in c.get("skipped") or [])
+            if stale and c.get("headline") and c["headline"] not in out:
+                out.append(c["headline"])
+    return out[:STALE_MAX]
+
+
 def retry_prompt(base: str, run_date: date, failed: list[dict], readable: list[str],
                  unreadable: dict[str, str]) -> str:
     lo = run_date - timedelta(days=2)
@@ -1551,6 +1578,12 @@ def run_daily(client, fetcher: Fetcher, ledger: Ledger, log: dict, run_date: dat
         base += ("\nWritten lately but held back by our fact check, never published. Do not propose these "
                  "stories again:\n" + "\n".join(f"- {a['date']} {a['title']}" for a in held_en) + "\n")
         log["held_titles"] = [a["title"] for a in held_en]
+    stale = stale_titles(run_date)
+    if stale:
+        base += ("\nProposed lately but dropped because every source was published before the date range. Do not "
+                 "propose these stories again unless something new about them happened in the date range:\n"
+                 + "\n".join(f"- {t}" for t in stale) + "\n")
+        log["stale_titles"] = stale
     tail = ""
     if hints:
         tail = ("\nWhat readers searched for recently (from Search Console / Bing / GA4). When two "

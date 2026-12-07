@@ -123,6 +123,11 @@ def test_models_page_is_in_sitemap_and_header():
         assert f"/{lang}/models/`, lastmod: models.data_date" in sitemap
     assert read("src/components/Header.astro").count("href={`/${lang}/models/`}") == 2  # desktop + mobile
 
+
+def test_models_page_says_unreleased_not_undisclosed():
+    # 「未公開」reads as "details not disclosed"; Epoch's Unreleased means the model has not shipped.
+    assert "'Unreleased': '未釋出'" in read("src/pages/[lang]/models/index.astro")
+
 # --- built-output checks (FAQ_SITE_BUILD_TESTS=1, after `npm run build`) ---
 
 built = pytest.mark.skipif(

@@ -90,12 +90,30 @@ def test_ai_week_index_is_in_sitemap_and_header():
 
 
 
+NEWSLETTER_CODE_DIRS = ("components", "layouts", "pages", "lib")
+NEWSLETTER_FORM_URL = "buttondown.com/api/emails"
+
+
+def newsletter_hits_in_code(src: Path) -> list[str]:
+    # Only site code: an article that merely names the company must not turn the daily pytest red.
+    return [str(f.relative_to(src)) for d in NEWSLETTER_CODE_DIRS for f in (src / d).rglob("*")
+            if f.is_file() and "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
+
+
 def test_no_newsletter_form_in_the_source():
     # The Buttondown form collected addresses nobody ever mailed and showed the owner's account name on
     # every page; it was removed on 2026-12-07.
-    hits = [str(f.relative_to(REPO)) for f in SRC.rglob("*") if f.is_file()
-            and "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
-    assert hits == []
+    assert newsletter_hits_in_code(SRC) == []
+
+
+def test_newsletter_check_ignores_articles_but_catches_code(tmp_path):
+    for d in NEWSLETTER_CODE_DIRS:
+        (tmp_path / d).mkdir()
+    (tmp_path / "content" / "articles").mkdir(parents=True)
+    (tmp_path / "content" / "articles" / "a.md").write_text("Buttondown raised a round.", "utf-8")
+    assert newsletter_hits_in_code(tmp_path) == []
+    (tmp_path / "components" / "Form.astro").write_text('<form action="https://buttondown.com/x">', "utf-8")
+    assert newsletter_hits_in_code(tmp_path) == [str(Path("components") / "Form.astro")]
 
 
 def test_models_page_is_in_sitemap_and_header():
@@ -160,7 +178,7 @@ def test_built_weekly_index_lists_every_public_recap_newest_first():
 @built
 def test_built_pages_have_no_newsletter_form():
     hits = [str(f.relative_to(STATIC)) for f in STATIC.rglob("*.html")
-            if "buttondown" in f.read_text("utf-8", errors="ignore").lower()]
+            if NEWSLETTER_FORM_URL in f.read_text("utf-8", errors="ignore").lower()]
     assert hits == []
 
 

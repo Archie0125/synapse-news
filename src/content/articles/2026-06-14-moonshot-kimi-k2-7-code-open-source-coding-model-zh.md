@@ -1,9 +1,9 @@
 ---
-title: "月之暗面發布 Kimi K2.7 Code：千億參數開源程式碼代理模型"
+title: "月之暗面發布 Kimi K2.7 Code：1 兆參數開源程式碼代理模型"
 summary: "月之暗面於 6 月 12 日發布 Kimi K2.7 Code，這是一個擁有 1 兆總參數的混合專家架構編程模型，推理 token 用量較前代減少 30%，在 Kimi Code Bench v2 上取得 21.8% 提升。模型以 Modified MIT 授權在 Hugging Face 開放下載，也是開源編程代理市場的新競爭者。"
 category: "developer-tools"
 publishedAt: 2026-06-14
-modifiedAt: 2026-11-15T00:00:00Z
+modifiedAt: 2026-12-13T00:00:00Z
 lang: "zh"
 featured: false
 trending: true

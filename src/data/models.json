@@ -7,9 +7,52 @@
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "data_date": "2026-12-04",
- "row_count": 254,
+ "data_date": "2026-12-11",
+ "row_count": 258,
  "rows": [
+  {
+   "model": "GPT-6.3 Astra",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-12-11",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
+   "related": {
+    "en": [
+     "2026-12-12-ai-release-trackers-disagree-gpt-astra-en"
+    ],
+    "zh": [
+     "2026-12-12-ai-release-trackers-disagree-gpt-astra-zh"
+    ]
+   }
+  },
+  {
+   "model": "Muse Ember 1.1",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-12-08",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://research.meta.ai/blog/muse-ember-1-1",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Qwen4-35B-A3B",
+   "organization": "Alibaba",
+   "country": "China",
+   "publication_date": "2026-12-04",
+   "accessibility": "",
+   "parameters": null,
+   "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
   {
    "model": "Amazon Ergo",
    "organization": "Amazon",
@@ -19,8 +62,12 @@
    "parameters": null,
    "link": "https://www.aboutamazon.com/amazon-ergo",
    "related": {
-    "en": [],
-    "zh": []
+    "en": [
+     "2026-12-12-ai-release-trackers-disagree-gpt-astra-en"
+    ],
+    "zh": [
+     "2026-12-12-ai-release-trackers-disagree-gpt-astra-zh"
+    ]
    }
   },
   {
@@ -2018,6 +2065,19 @@
      "2026-07-02-claude-fable5-export-ban-lifted-global-return-zh",
      "2026-06-13-trump-anthropic-fable5-mythos-export-controls-zh"
     ]
+   }
+  },
+  {
+   "model": "Gemma 4 31B IT QAT",
+   "organization": "Google DeepMind",
+   "country": "United States of America",
+   "publication_date": "2026-06-05",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": null,
+   "link": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/",
+   "related": {
+    "en": [],
+    "zh": []
    }
   },
   {

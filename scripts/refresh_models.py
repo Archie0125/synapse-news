@@ -117,10 +117,13 @@ def read_csv(text: str) -> tuple[list[dict], int, str]:
 def norm(s: str) -> str:
     """Lowercase words separated by single spaces. Hyphens and apostrophes join words ("GPT-5.5", "Grok
     4.5's"); any other punctuation or a Chinese character becomes "|", which a name cannot match across
-    ("Mercury 完成 2 億美元" must not read as the model "Mercury 2")."""
+    ("Mercury 完成 2 億美元" must not read as the model "Mercury 2"). A word of two or more letters glued
+    to a number is split, because Epoch and the articles disagree on the space ("Qwen 3.8 Max" in the CSV,
+    "Qwen3.8 Max" in the titles); one letter stays glued ("K3", "o3", "V4")."""
     s = re.sub(r"['’_\s-]+", " ", s.lower())
     s = re.sub(r"(?<![a-z0-9])\.|\.(?![a-z0-9])", " | ", s)  # keep dots only inside "5.5", "o3.1"
     s = re.sub(r"[^a-z0-9. ]+", " | ", s)
+    s = re.sub(r"(?<![a-z0-9.])([a-z]{2,})(?=\d)", r"\1 ", s)
     return " " + " ".join(s.split()) + " "
 
 

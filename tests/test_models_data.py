@@ -185,6 +185,19 @@ def test_a_name_split_by_chinese_words_is_not_a_match(arts):
     assert by_model(build(arts)[0])["Mercury 2"]["related"] == {"en": [], "zh": []}
 
 
+def test_a_name_glued_to_its_number_matches_the_spaced_csv_name(tmp_path):
+    # Epoch lists "Qwen 3.8 Max"; the articles wrote "Qwen3.8 Max", and /zh/models/ linked neither
+    folder = tmp_path / "glued"
+    folder.mkdir()
+    article(folder, "2026-04-10-kestrel3-en", "Kestrel ships Kestrel3", published="2026-04-10T00:00:00Z")
+    article(folder, "2026-04-10-kestrel3-zh", "Kestrel發布Kestrel3開放權重模型", lang="zh",
+            published="2026-04-10T00:00:00Z")
+    rel = by_model(R.build(FIXTURE.read_text("utf-8-sig"), R.load_articles(folder))[0])["Kestrel 3"]["related"]
+    assert rel == {"en": ["2026-04-10-kestrel3-en"], "zh": ["2026-04-10-kestrel3-zh"]}
+    assert R.norm("Qwen3.8 Max") == R.norm("Qwen 3.8 Max") == " qwen 3.8 max "
+    assert R.norm("Kimi K3") == " kimi k3 " and R.norm("o3.1") == " o3.1 "
+
+
 # ---- the committed file (what the pages build from)
 
 COMMITTED = REPO / "src" / "data" / "models.json"

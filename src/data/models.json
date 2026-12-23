@@ -1626,8 +1626,12 @@
    "parameters": 2400000000000.0,
    "link": "https://qwen.ai/blog?id=qwen3.8",
    "related": {
-    "en": [],
-    "zh": []
+    "en": [
+     "2026-07-21-alibaba-qwen38-max-24t-parameters-frontier-en"
+    ],
+    "zh": [
+     "2026-07-21-alibaba-qwen38-max-24t-parameters-frontier-zh"
+    ]
    }
   },
   {
@@ -2327,7 +2331,9 @@
     "en": [
      "2026-05-21-alibaba-zhenwu-m890-qwen37-china-ai-stack-en"
     ],
-    "zh": []
+    "zh": [
+     "2026-05-21-alibaba-zhenwu-m890-qwen37-china-ai-stack-zh"
+    ]
    }
   },
   {

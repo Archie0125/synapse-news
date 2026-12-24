@@ -7,9 +7,100 @@
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "data_date": "2026-12-11",
- "row_count": 258,
+ "data_date": "2026-12-23",
+ "row_count": 266,
  "rows": [
+  {
+   "model": "GPT-Ada",
+   "organization": "OpenAI",
+   "country": "United States of America",
+   "publication_date": "2026-12-21",
+   "accessibility": "Limited access",
+   "parameters": null,
+   "link": "https://openai.com/index/voyager",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Sonnet 5.6",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-12-21",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Claude Opus 5.6",
+   "organization": "Anthropic",
+   "country": "United States of America",
+   "publication_date": "2026-12-21",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Glimmer 1.5 INT4",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-12-18",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Muse Glimmer 1.5",
+   "organization": "Meta AI",
+   "country": "United States of America",
+   "publication_date": "2026-12-18",
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 30000000000.0,
+   "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mistral 5 Nano Preview",
+   "organization": "Mistral AI, Nvidia",
+   "country": "France, United States of America",
+   "publication_date": "2026-12-17",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 95200000000.0,
+   "link": "https://mistral.ai/news/mistral-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Mistral 5 Flash Preview",
+   "organization": "Mistral AI, Nvidia",
+   "country": "France, United States of America",
+   "publication_date": "2026-12-17",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 422100000000.0,
+   "link": "https://mistral.ai/news/mistral-5/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
   {
    "model": "GPT-6.3 Astra",
    "organization": "OpenAI",
@@ -45,8 +136,8 @@
    "organization": "Alibaba",
    "country": "China",
    "publication_date": "2026-12-04",
-   "accessibility": "",
-   "parameters": null,
+   "accessibility": "Open weights (unrestricted)",
+   "parameters": 35000000000.0,
    "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
    "related": {
     "en": [],
@@ -59,7 +150,7 @@
    "country": "United States of America",
    "publication_date": "2026-12-01",
    "accessibility": "Open weights (restricted use)",
-   "parameters": null,
+   "parameters": 1100000000000.0,
    "link": "https://www.aboutamazon.com/amazon-ergo",
    "related": {
     "en": [
@@ -89,7 +180,7 @@
    "country": "United States of America",
    "publication_date": "2026-11-20",
    "accessibility": "Open weights (unrestricted)",
-   "parameters": null,
+   "parameters": 26400000000.0,
    "link": "https://thinkingmachines.ai/news/inkling-2-mini/",
    "related": {
     "en": [],
@@ -231,6 +322,19 @@
    "accessibility": "Open weights (unrestricted)",
    "parameters": 594000000000.0,
    "link": "https://thinkingmachines.ai/news/inkling-2-small/",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
+  {
+   "model": "Tencent Hy4",
+   "organization": "Tencent",
+   "country": "China",
+   "publication_date": "2026-11-04",
+   "accessibility": "Open weights (restricted use)",
+   "parameters": 771230000000.0,
+   "link": "https://www.tencent.com/tencent-launches-hy4-joining-the-ranks-of-the-worlds-leading-open-source-ai-models/",
    "related": {
     "en": [],
     "zh": []
@@ -2077,7 +2181,7 @@
    "country": "United States of America",
    "publication_date": "2026-06-05",
    "accessibility": "Open weights (unrestricted)",
-   "parameters": null,
+   "parameters": 31000000000.0,
    "link": "https://blog.google/innovation-and-ai/technology/developers-tools/quantization-aware-training-gemma-4/",
    "related": {
     "en": [],
@@ -3259,7 +3363,7 @@
    "organization": "Alibaba",
    "country": "China",
    "publication_date": "2026-02-25",
-   "accessibility": "",
+   "accessibility": "API access",
    "parameters": 35000000000.0,
    "link": null,
    "related": {
@@ -3466,7 +3570,7 @@
    "organization": "Alibaba",
    "country": "China",
    "publication_date": "2026-02-16",
-   "accessibility": "",
+   "accessibility": "API access",
    "parameters": null,
    "link": null,
    "related": {
@@ -3652,7 +3756,7 @@
    "country": "China",
    "publication_date": "2026-02-02",
    "accessibility": "Open weights (unrestricted)",
-   "parameters": null,
+   "parameters": 196810000000.0,
    "link": "https://static.stepfun.com/blog/step-3.5-flash/",
    "related": {
     "en": [],

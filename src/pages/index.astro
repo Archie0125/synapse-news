@@ -37,7 +37,8 @@ const byCategory = CATEGORIES.map(cat => ({
 })).filter(cat => cat.articles.length > 0);
 ---
 
-<BaseLayout lang={lang}>
+<BaseLayout lang={lang} canonicalPath="/en/">
+  <h1 class="sr-only">{t(lang, 'site.name')} — {t(lang, 'site.tagline')}</h1>
   {trending.length > 0 && <TrendingBar items={trending} lang={lang} />}
 
   <div class="container py-6">

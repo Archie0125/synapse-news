@@ -30,6 +30,7 @@ interface Props {
   faqs?: FAQ[];
   wordCount?: number;
   noindex?: boolean;
+  canonicalPath?: string;
 }
 
 const {
@@ -46,6 +47,7 @@ const {
   faqs = [],
   wordCount,
   noindex = false,
+  canonicalPath,
 } = Astro.props;
 
 const htmlLang = lang === 'zh' ? 'zh-TW' : 'en';
@@ -92,6 +94,7 @@ const fontHref = `https://fonts.googleapis.com/css2?${fontFamilies.join('&')}&di
     faqs={faqs}
     wordCount={wordCount}
     noindex={noindex}
+    canonicalPath={canonicalPath}
   />
   <OrganizationSchema />
   <Analytics />

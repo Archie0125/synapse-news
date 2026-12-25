@@ -26,6 +26,7 @@ interface Props {
   faqs?: FAQ[];
   wordCount?: number;
   noindex?: boolean;
+  canonicalPath?: string;
 }
 
 const {
@@ -42,6 +43,7 @@ const {
   faqs = [],
   wordCount,
   noindex = false,
+  canonicalPath,
 } = Astro.props;
 
 const siteDescription = t(lang, 'site.description');
@@ -50,13 +52,15 @@ const siteTagline = t(lang, 'site.tagline');
 const pageTitle = title
   ? `${title} | ${SITE.name}`
   : `${SITE.name} — ${siteTagline} | ${siteDescription}`;
-const canonicalURL = new URL(Astro.url.pathname, SITE.url);
+// The root renders the same English home as /en/, so it points canonical and hreflang at /en/ instead of competing with it.
+const path = canonicalPath ?? Astro.url.pathname;
+const canonicalURL = new URL(path, SITE.url);
 const ogImageURL = new URL(ogImage, SITE.url);
 const htmlLang = lang === 'zh' ? 'zh-TW' : 'en';
 const alternateLang: 'en' | 'zh' = lang === 'zh' ? 'en' : 'zh';
-const alternatePath = getAlternateUrl(Astro.url.pathname, lang, alternateLang);
+const alternatePath = getAlternateUrl(path, lang, alternateLang);
 const alternateURL = new URL(alternatePath, SITE.url);
-const xDefaultURL = lang === 'en' ? canonicalURL : new URL(getAlternateUrl(Astro.url.pathname, lang, 'en'), SITE.url);
+const xDefaultURL = lang === 'en' ? canonicalURL : new URL(getAlternateUrl(path, lang, 'en'), SITE.url);
 const logoURL = new URL(SITE.logo, SITE.url).href;
 
 const effectiveModified = modifiedAt ?? publishedAt;

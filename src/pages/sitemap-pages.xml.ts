@@ -7,7 +7,6 @@ export const prerender = true;
 
 export async function GET() {
   const entries: SitemapEntry[] = [
-    { loc: `${SITE.url}/`, changefreq: 'daily', priority: 1.0 },
     { loc: `${SITE.url}/en/`, changefreq: 'daily', priority: 0.9 },
     { loc: `${SITE.url}/zh/`, changefreq: 'daily', priority: 0.9 },
     ...CATEGORIES.flatMap((c): SitemapEntry[] => [

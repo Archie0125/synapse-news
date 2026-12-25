@@ -43,6 +43,7 @@ const byCategory = CATEGORIES.map(cat => ({
 ---
 
 <BaseLayout lang={lang}>
+  <h1 class="sr-only">{t(lang, 'site.name')} — {t(lang, 'site.tagline')}</h1>
   <script type="application/ld+json" set:html={JSON.stringify({
     '@context': 'https://schema.org',
     '@type': 'CollectionPage',

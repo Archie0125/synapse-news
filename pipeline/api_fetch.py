@@ -145,6 +145,7 @@ def _mostly_cjk(text: str) -> bool:
 
 _NUMERIC_DATE = re.compile(r"""(["'])\s*(\d{1,2})(?:\\?/|-)(\d{1,2})(?:\\?/|-)(20\d\d)"""
                            r"""(?:,?\s+\d{1,2}:\d\d(?::\d\d)?(?:\s*[AP]M)?)?\s*\1""", re.I)
+_FRACTION = re.compile(r"(20\d\d-\d\d-\d\dT\d\d:\d\d:\d\d)\.\d+")
 _HTML_LANG = re.compile(r"""<html\b[^>]*?\blang\s*=\s*["']?([A-Za-z]+)(?:[-_]([A-Za-z]{2})\b)?""", re.I)
 
 
@@ -184,6 +185,8 @@ def page_meta(html: str, url: str = "") -> tuple[date | None, str, str]:
     text, not last-modified. Third-party HTML can make the parser raise; a page
     we cannot date simply cannot prove freshness."""
     html, unsettled = _iso_numeric_dates(html, datetime.now().date())
+    # htmldate throws away "…:27.317Z" (its three-digit rule) and would fall back to the modified date
+    html = _FRACTION.sub(r"\1", html)
     try:
         meta = trafilatura.extract_metadata(
             html, default_url=url or None, extensive=False,

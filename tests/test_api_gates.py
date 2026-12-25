@@ -637,3 +637,10 @@ def test_page_meta_leaves_unambiguous_dates_alone():
 def test_page_meta_keeps_an_iso_date_when_a_script_repeats_it_ambiguously():
     page = _dated("2026-12-02T09:30:54-06:00", ' lang="en"').replace("</head>", '<script>var d="02/12/2026";</script></head>')
     assert page_meta(page)[0] == date(2026, 12, 2)
+
+
+def test_page_meta_millisecond_publication_time_beats_a_later_edit():
+    # techpolicy.press transcript: published 12/03, edited 12/08; the fraction made htmldate use the edit day
+    page = _dated("2026-12-03T19:18:27.317Z").replace(
+        "</head>", '<meta property="article:modified_time" content="2026-12-08T14:16:31Z"/></head>')
+    assert page_meta(page)[0] == date(2026, 12, 3)

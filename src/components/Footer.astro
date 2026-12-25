@@ -26,6 +26,11 @@ const { lang = 'en' } = Astro.props;
         </svg>
         {t(lang, 'footer.rss')}
       </a>
+      <nav class="flex flex-wrap gap-x-4 gap-y-1" aria-label={lang === 'zh' ? '網站資訊' : 'Site information'}>
+        <a href={`/${lang}/about/`} class="hover:text-[var(--color-text)]">{t(lang, 'footer.about')}</a>
+        <a href={`/${lang}/privacy/`} class="hover:text-[var(--color-text)]">{t(lang, 'footer.privacy')}</a>
+        <a href={`/${lang}/corrections/`} class="hover:text-[var(--color-text)]">{t(lang, 'footer.corrections_policy')}</a>
+      </nav>
       <span>{t(lang, 'footer.corrections')}<a href="mailto:archie@codecity.com.tw" class="hover:text-[var(--color-text)] underline">archie@codecity.com.tw</a></span>
       <span>&copy; {new Date().getFullYear()} {t(lang, 'site.name')}. {t(lang, 'site.all_content_ai')}</span>
     </div>

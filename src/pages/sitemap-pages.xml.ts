@@ -17,6 +17,10 @@ export async function GET() {
     { loc: `${SITE.url}/zh/weekly/`, changefreq: 'weekly', priority: 0.8 },
     { loc: `${SITE.url}/en/models/`, lastmod: models.data_date, changefreq: 'daily', priority: 0.8 },
     { loc: `${SITE.url}/zh/models/`, lastmod: models.data_date, changefreq: 'daily', priority: 0.8 },
+    ...['about', 'privacy', 'corrections'].flatMap((page): SitemapEntry[] => [
+      { loc: `${SITE.url}/en/${page}/`, changefreq: 'yearly', priority: 0.3 },
+      { loc: `${SITE.url}/zh/${page}/`, changefreq: 'yearly', priority: 0.3 },
+    ]),
   ];
 
   return xmlResponse(renderUrlset(entries));

@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const zh = lang === 'zh';
+const email = 'archie@codecity.com.tw';
+const title = zh ? '關於本站' : 'About';
+const description = zh
+  ? 'FAQ（faq.com.tw）是什麼、文章怎麼由 AI 撰寫，以及發布前經過哪些來源與事實核對。'
+  : 'What FAQ (faq.com.tw) is, how its articles are written by AI, and which source and fact checks they pass before publication.';
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <article class="container py-8 md:py-12 max-w-[720px] mx-auto">
+    <h1 class="font-headline text-3xl md:text-4xl mb-2">{title}</h1>
+    <p class="text-sm text-[var(--color-text-muted)] mb-8">{zh ? '最後更新：2026 年 12 月 25 日' : 'Last updated: December 25, 2026'}</p>
+    <div class="prose-article">
+      {zh ? (
+        <>
+          <p>FAQ（faq.com.tw）用英文與繁體中文發布 AI 與科技新聞、分析與每週回顧，另有一份 <a href="/zh/models/">AI 模型資料表</a>，資料來自 Epoch AI 的公開資料集（CC BY 4.0）。本站由一位站長獨立經營，沒有廣告。</p>
+
+          <h2>文章由 AI 撰寫</h2>
+          <p>本站的文章由 AI 撰寫，頁尾也寫著「所有內容均由 AI 生成」。2026 年 11 月 13 日起發布的文章走下面這條自動流程：</p>
+          <ol class="list-decimal">
+            <li><strong>找新聞與來源</strong>：Anthropic 的 Claude（Sonnet）用網路搜尋找出新聞與相關報導。</li>
+            <li><strong>讀原文</strong>：本站程式自己抓取來源網頁，遵守各網站的 robots.txt，被拒絕就不抓。</li>
+            <li><strong>撰寫</strong>：Claude（Opus）依抓到的原文寫出英文版與中文版。</li>
+            <li><strong>程式檢查</strong>：事實句要標明依據哪一個來源；文中的數字、引號裡的引言、人名與公司名都要能在來源原文找到；不能大段照抄來源；來源至少兩個且夠新；跟已發布的文章重複就不發。</li>
+            <li><strong>AI 事實核對</strong>：再由 Claude（Sonnet）把文章逐句對照來源原文，有問題的句子改寫後重新核對。</li>
+            <li><strong>另一家公司的 AI 獨立核對</strong>：OpenAI 的 Codex 再逐句對照原文。有關鍵錯誤就修正後重核；修完仍有關鍵錯誤的文章不發布。</li>
+          </ol>
+          <p>通過全部檢查的文章會自動發布，<strong>發布前沒有真人編輯逐篇審稿</strong>。這些檢查能擋下與來源不符的句子，但擋不住來源本身的錯誤，也不保證沒有漏網之魚。發現錯誤請照<a href="/zh/corrections/">更正政策</a>來信。</p>
+
+          <h2>2026 年 4 月到 8 月的舊文</h2>
+          <p>2026 年 4 月 3 日到 8 月 3 日發布的文章來自較早的另一套流程，沒有經過上面的逐句來源核對。2026 年 11 月，我們用 AI 把 927 篇舊英文文章逐句對照來源原文，其中 857 篇至少有一句與來源不符或在來源找不到。其中 818 篇已把這些句子依來源改寫或刪除，文末加上註明日期的更正說明；中文版能對應修改的一起改了，對不上的記錄下來待人工處理。還有 37 篇已知有問題、尚未更正。</p>
+
+          <h2>聯絡</h2>
+          <p>更正、下架或其他問題：<a href={`mailto:${email}`}>{email}</a>。本站蒐集哪些資料見<a href="/zh/privacy/">隱私權說明</a>。</p>
+        </>
+      ) : (
+        <>
+          <p>FAQ (faq.com.tw) publishes AI and tech news, analysis and weekly recaps in English and Traditional Chinese, plus an <a href="/en/models/">AI models table</a> built from Epoch AI’s public dataset (CC BY 4.0). The site is run independently by one person and has no ads.</p>
+
+          <h2>Articles are written by AI</h2>
+          <p>The articles on this site are written by AI, as the footer says (“All content AI-generated.”). Articles published since November 13, 2026 go through this automated process:</p>
+          <ol class="list-decimal">
+            <li><strong>Finding stories and sources</strong>: Anthropic’s Claude (Sonnet) uses web search to find news and related reports.</li>
+            <li><strong>Reading the sources</strong>: the site’s own code fetches the source pages, following each site’s robots.txt and skipping any page it is refused.</li>
+            <li><strong>Writing</strong>: Claude (Opus) writes the English and Chinese versions from the fetched source texts.</li>
+            <li><strong>Code checks</strong>: factual sentences must name the source they rely on; numbers, quotations, and the names of people and companies must appear in the source texts; long passages may not be copied from a source; there must be at least two recent sources; an article that repeats one already published is dropped.</li>
+            <li><strong>AI fact check</strong>: Claude (Sonnet) checks the article sentence by sentence against the source texts; flagged sentences are rewritten and checked again.</li>
+            <li><strong>Independent check by another company’s AI</strong>: OpenAI’s Codex checks the article sentence by sentence against the sources. Critical errors are fixed and rechecked; an article that still has a critical error is not published.</li>
+          </ol>
+          <p>Articles that pass every check are published automatically. <strong>No human editor reviews each article before it goes live.</strong> The checks catch sentences that do not match the sources, but they cannot catch errors in the sources themselves, and some mistakes may still get through. If you find one, please follow the <a href="/en/corrections/">corrections policy</a>.</p>
+
+          <h2>Older articles (April to August 2026)</h2>
+          <p>Articles published between April 3 and August 3, 2026 came from an earlier process that did not include the sentence-by-sentence source checks above. In November 2026 we used AI to check all 927 older English articles sentence by sentence against their sources. 857 of them had at least one sentence that contradicted the sources or could not be found in them. In 818 of them those sentences have been rewritten from the sources or deleted, and the article ends with a dated correction note. The Chinese versions were changed to match where the edit could be carried over; where it could not, the article was logged for a human to handle. 37 articles with known problems have not been corrected yet.</p>
+
+          <h2>Contact</h2>
+          <p>Corrections, takedown requests or other questions: <a href={`mailto:${email}`}>{email}</a>. For what the site collects, see the <a href="/en/privacy/">privacy page</a>.</p>
+        </>
+      )}
+    </div>
+  </article>
+</BaseLayout>

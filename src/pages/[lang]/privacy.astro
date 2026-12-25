@@ -1,0 +1,109 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const zh = lang === 'zh';
+const email = 'archie@codecity.com.tw';
+const title = zh ? '隱私權說明' : 'Privacy';
+const description = zh
+  ? 'FAQ（faq.com.tw）載入哪些分析工具與第三方服務、蒐集什麼、保存多久，以及你怎麼退出與行使個資權利。'
+  : 'Which analytics tools and third-party services FAQ (faq.com.tw) loads, what they collect, how long it is kept, and how to opt out.';
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <article class="container py-8 md:py-12 max-w-[720px] mx-auto">
+    <h1 class="font-headline text-3xl md:text-4xl mb-2">{title}</h1>
+    <p class="text-sm text-[var(--color-text-muted)] mb-8">{zh ? '最後更新：2026 年 12 月 25 日' : 'Last updated: December 25, 2026'}</p>
+    <div class="prose-article">
+      {zh ? (
+        <>
+          <p>這一頁說明 FAQ（faq.com.tw，以下稱本站）在你瀏覽時會蒐集哪些資料、怎麼用、保存多久，以及你怎麼退出。本站由一位站長獨立經營，沒有會員、不需登入，也沒有任何表單向你要姓名、電話或 email。本站沒有廣告，也不出售資料。有問題請來信 <a href={`mailto:${email}`}>{email}</a>。</p>
+
+          <h2>分析工具（會設 Cookie）</h2>
+          <p>每一頁在載入完成後（或你第一次點擊、觸控、按鍵後）會載入兩個第三方分析工具，它們會在你的瀏覽器設 Cookie：</p>
+          <ul class="list-disc">
+            <li><strong>Google Analytics 4</strong>（Google，評估 ID G-C4TTJRZR4X）：記錄你看了哪些頁、從哪裡來、裝置與瀏覽器類型、大略地區。本站只看彙總數字，用來知道哪些文章有人讀。保存期限依 Google Analytics 的設定與 Google 的規定。</li>
+            <li><strong>Microsoft Clarity</strong>（Microsoft，專案 ID xflja7qzj9）：記錄點擊、捲動與滑鼠移動，並<strong>錄下操作過程（畫面重播）</strong>、產生熱點圖，用來找出版面看不懂或按不到的地方。保存期限依 Microsoft Clarity 的規定。</li>
+          </ul>
+
+          <h2>主機與其他第三方</h2>
+          <ul class="list-disc">
+            <li><strong>Vercel</strong>（網站主機）：你的連線（含 IP 位址與瀏覽器資訊）由 Vercel 依它的隱私政策處理。本站也開啟了 Vercel Web Analytics，用來統計頁面瀏覽次數。</li>
+            <li><strong>Google Fonts</strong>：字型從 fonts.googleapis.com 與 fonts.gstatic.com 載入，載入時 Google 會看到你的 IP 位址。</li>
+            <li><strong>分享按鈕</strong>：X、Facebook、LinkedIn 的分享按鈕只是一般連結，不會預先載入這些平台的程式；按下去才會連到該平台。</li>
+          </ul>
+
+          <h2>本站自己存的資料</h2>
+          <ul class="list-disc">
+            <li><strong>閱讀次數與讚／倒讚</strong>：打開文章時，那一篇的閱讀次數加一（同一個瀏覽器分頁工作階段只算一次）；按讚或倒讚時，那一篇的計數跟著加減。資料庫（Upstash，經 Vercel 提供）只存「哪一篇、幾次」，不存 IP、不存訪客識別碼。</li>
+            <li><strong>存在你瀏覽器裡的</strong>：深淺色主題的選擇、你對每篇文章按過的讚或倒讚（localStorage），以及「這篇已算過閱讀次數」的標記（sessionStorage）。這些留在你的裝置上，清除瀏覽器的網站資料就會刪除。</li>
+            <li><strong>來信</strong>：寄到 {email} 的信（含寄件地址與內容）會留在信箱裡，只用來處理你的請求。</li>
+          </ul>
+
+          <h2>個人資料保護法告知事項</h2>
+          <ul class="list-disc">
+            <li><strong>蒐集者</strong>：FAQ（faq.com.tw）站長。</li>
+            <li><strong>蒐集目的</strong>：網站流量分析與版面改善、統計文章閱讀與讀者回饋、回覆來信。</li>
+            <li><strong>個人資料類別</strong>：分析工具蒐集的 Cookie 識別碼、IP 位址、裝置與瀏覽器資訊、瀏覽與操作紀錄；來信者的 email 與信件內容。</li>
+            <li><strong>利用期間、地區、對象及方式</strong>：期間依上面各服務的保存規定；Google、Microsoft、Vercel、Upstash 的伺服器可能在台灣以外。資料只由本站站長與上面列出、為了提供服務而經手資料的服務商使用；除法律要求外，不提供給其他人。</li>
+            <li><strong>你的權利</strong>：依個人資料保護法第 3 條，你可以查詢或請求閱覽、請求製給複製本、請求補充或更正、請求停止蒐集處理或利用、請求刪除。請來信 <a href={`mailto:${email}`}>{email}</a>。</li>
+            <li><strong>不提供的影響</strong>：擋下分析工具（見下一節）不影響閱讀本站任何內容。</li>
+          </ul>
+
+          <h2>怎麼退出分析</h2>
+          <ul class="list-disc">
+            <li>使用能擋下 googletagmanager.com 與 clarity.ms 程式的追蹤阻擋外掛，兩個工具都不會載入，網站照常可用。</li>
+            <li>只停用 Google Analytics：Google 提供 <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics 停用外掛程式</a>（不影響 Clarity）。</li>
+            <li>注意：這兩個工具的主要 Cookie 設在本站自己的網域，只在瀏覽器「封鎖第三方 Cookie」擋不掉。</li>
+          </ul>
+
+          <h2>本說明的更新</h2>
+          <p>本說明有修改時，會更新本頁最上方的日期。另見<a href="/zh/about/">關於本站</a>與<a href="/zh/corrections/">更正政策</a>。</p>
+        </>
+      ) : (
+        <>
+          <p>This page explains what FAQ (faq.com.tw, “this site”) collects while you read it, why, how long it is kept, and how to opt out. The site is run independently by one person. There are no accounts, no logins, and no forms that ask for your name, phone number or email. The site has no ads and does not sell data. Questions: <a href={`mailto:${email}`}>{email}</a>.</p>
+
+          <h2>Analytics tools (these set cookies)</h2>
+          <p>Every page loads two third-party analytics tools once the page has finished loading (or after your first click, tap or key press). Both set cookies in your browser:</p>
+          <ul class="list-disc">
+            <li><strong>Google Analytics 4</strong> (Google, measurement ID G-C4TTJRZR4X): which pages you view, where you came from, device and browser type, and approximate location. We only look at aggregate numbers, to see which articles people read. Retention follows the Google Analytics settings and Google’s terms.</li>
+            <li><strong>Microsoft Clarity</strong> (Microsoft, project ID xflja7qzj9): clicks, scrolling and mouse movement, plus <strong>session recordings (replays of your visit)</strong> and heatmaps, used to find parts of the layout that are confusing or hard to use. Retention follows Microsoft Clarity’s terms.</li>
+          </ul>
+
+          <h2>Hosting and other third parties</h2>
+          <ul class="list-disc">
+            <li><strong>Vercel</strong> (hosting): your connection, including your IP address and browser details, is handled by Vercel under its privacy policy. The site also uses Vercel Web Analytics to count page views.</li>
+            <li><strong>Google Fonts</strong>: fonts load from fonts.googleapis.com and fonts.gstatic.com, so Google sees your IP address when they load.</li>
+            <li><strong>Share buttons</strong>: the X, Facebook and LinkedIn share buttons are plain links. No code from those platforms loads until you click one.</li>
+          </ul>
+
+          <h2>What this site stores itself</h2>
+          <ul class="list-disc">
+            <li><strong>Read counts, likes and dislikes</strong>: opening an article adds one to that article’s read count (once per browser tab session); liking or disliking moves that article’s counters. The database (Upstash, provided through Vercel) stores only which article and how many. It stores no IP address and no visitor identifier.</li>
+            <li><strong>In your browser</strong>: your light or dark theme choice and the like or dislike you gave each article (localStorage), and a flag that an article’s read was already counted (sessionStorage). These stay on your device; clearing the site’s data in your browser deletes them.</li>
+            <li><strong>Email</strong>: messages you send to {email}, including your address and what you wrote, stay in that mailbox and are used only to handle your request.</li>
+          </ul>
+
+          <h2>Your rights</h2>
+          <p>The collector is the person who runs FAQ (faq.com.tw). The personal data involved is what the analytics tools collect (cookie identifiers, IP address, device and browser details, pages viewed and on-page activity) and, if you write to us, your email address and message. The purposes are traffic analysis and layout improvement, counting article reads and feedback, and answering email. Under Taiwan’s Personal Data Protection Act (Article 3) you can ask to see your data, get a copy, have it supplemented or corrected, have its collection, processing or use stopped, or have it deleted. Email <a href={`mailto:${email}`}>{email}</a>. Google, Microsoft, Vercel and Upstash may store data on servers outside Taiwan. Apart from those providers, which handle data to run the services above, and where the law requires it, data is not given to anyone else. Blocking the analytics tools (see below) does not stop you from reading anything on this site.</p>
+
+          <h2>How to opt out of analytics</h2>
+          <ul class="list-disc">
+            <li>A tracker blocker that stops scripts from googletagmanager.com and clarity.ms keeps both tools from loading. The site works the same without them.</li>
+            <li>To turn off Google Analytics only, Google offers the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out browser add-on</a> (it does not affect Clarity).</li>
+            <li>Note: the main cookies of both tools are set on this site’s own domain, so blocking third-party cookies alone does not stop them.</li>
+          </ul>
+
+          <h2>Changes</h2>
+          <p>When this page changes, the date at the top changes too. See also <a href="/en/about/">About</a> and the <a href="/en/corrections/">corrections policy</a>.</p>
+        </>
+      )}
+    </div>
+  </article>
+</BaseLayout>

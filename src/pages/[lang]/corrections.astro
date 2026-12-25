@@ -1,0 +1,70 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import { LANGS, type Lang } from '../../lib/i18n';
+
+export function getStaticPaths() {
+  return LANGS.map(lang => ({ params: { lang } }));
+}
+
+const lang = Astro.params.lang as Lang;
+const zh = lang === 'zh';
+const email = 'archie@codecity.com.tw';
+const title = zh ? '更正政策' : 'Corrections policy';
+const description = zh
+  ? '怎麼回報 FAQ（faq.com.tw）文章的錯誤、我們怎麼查證與更正，以及更正說明的寫法。'
+  : 'How to report an error in a FAQ (faq.com.tw) article, how we check and correct it, and how corrections are noted.';
+---
+
+<BaseLayout title={title} description={description} lang={lang}>
+  <article class="container py-8 md:py-12 max-w-[720px] mx-auto">
+    <h1 class="font-headline text-3xl md:text-4xl mb-2">{title}</h1>
+    <p class="text-sm text-[var(--color-text-muted)] mb-8">{zh ? '最後更新：2026 年 12 月 25 日' : 'Last updated: December 25, 2026'}</p>
+    <div class="prose-article">
+      {zh ? (
+        <>
+          <p>本站文章由 AI 撰寫（流程見<a href="/zh/about/">關於本站</a>），每篇文末都列出所依據的來源。錯誤發生時，我們依來源更正，並在文章裡寫明改了什麼。</p>
+
+          <h2>怎麼回報</h2>
+          <p>來信 <a href={`mailto:${email}`}>{email}</a>，附上文章網址、哪一句有錯，以及你的依據（例如原始報導或官方文件的連結）。要求下架也寄同一個信箱。</p>
+
+          <h2>我們怎麼處理</h2>
+          <ul class="list-disc">
+            <li>對照文章列出的來源與你提供的依據查證。</li>
+            <li>確認有錯，就依來源改寫或刪除那一句，英文版與中文版一起改。</li>
+            <li>在文末加上註明日期的更正說明，並更新文章的修改日期。例如：「更正（2026 年 11 月 15 日）：已依本頁列出的來源更正或刪除 5 處。」</li>
+            <li>改到事實內容的都會加更正說明；不改變意思的錯字與排版修正不另外註明。</li>
+            <li>每一句修改前後的文字，我們在內部留有紀錄。</li>
+          </ul>
+
+          <h2>過去的大規模更正</h2>
+          <ul class="list-disc">
+            <li><strong>2026 年 11 月</strong>：把 2026 年 4 月 3 日到 8 月 3 日的舊文逐句對照來源原文後，818 篇英文文章依來源改寫或刪除了與來源不符、或在來源找不到的句子，文末註明「更正（2026 年 11 月 15 日）」。中文版能對應修改的一起改了，對不上的記錄下來待人工處理；另有 37 篇找到問題但還沒更正。</li>
+            <li><strong>2026 年 12 月 2 日</strong>：21 篇英文、22 篇中文文章列出的來源只是網站首頁、不是具體報導，依賴它們的數字與事實陳述無法查證，已刪除或改寫，文末有說明。</li>
+          </ul>
+        </>
+      ) : (
+        <>
+          <p>Articles on this site are written by AI (see <a href="/en/about/">About</a> for how), and each one lists the sources it relies on. When an article gets something wrong, we correct it from the sources and say in the article what changed.</p>
+
+          <h2>How to report an error</h2>
+          <p>Email <a href={`mailto:${email}`}>{email}</a> with the article’s URL, the sentence that is wrong, and what shows it (for example a link to the original report or an official document). Takedown requests go to the same address.</p>
+
+          <h2>What we do</h2>
+          <ul class="list-disc">
+            <li>We check the claim against the article’s listed sources and the evidence you sent.</li>
+            <li>If it is wrong, we rewrite the sentence from the sources or delete it, in both the English and the Chinese version.</li>
+            <li>We add a dated correction note at the end of the article and update its modified date. For example: “Correction (November 15, 2026): 5 sentences were corrected or removed to match the sources listed on this page.”</li>
+            <li>Every change to a factual claim gets a correction note. Typo and formatting fixes that do not change the meaning are not noted.</li>
+            <li>We keep an internal record of each changed sentence before and after the change.</li>
+          </ul>
+
+          <h2>Past large-scale corrections</h2>
+          <ul class="list-disc">
+            <li><strong>November 2026</strong>: after checking the articles published between April 3 and August 3, 2026 sentence by sentence against their sources, 818 English articles had the sentences that contradicted the sources, or could not be found in them, rewritten or deleted. Each ends with “Correction (November 15, 2026)”. The Chinese versions were changed to match where the edit could be carried over; the rest were logged for a human to handle. Another 37 articles with known problems have not been corrected yet.</li>
+            <li><strong>December 2, 2026</strong>: 21 English and 22 Chinese articles listed only site homepages as sources, not specific reports, so the figures and factual claims that relied on them could not be checked. Those were deleted or softened, and each article ends with a note saying so.</li>
+          </ul>
+        </>
+      )}
+    </div>
+  </article>
+</BaseLayout>

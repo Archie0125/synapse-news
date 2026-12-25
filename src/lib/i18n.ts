@@ -76,6 +76,9 @@ const translations = {
     // Footer
     'footer.rss': 'RSS',
     'footer.corrections': 'Corrections and takedown requests: ',
+    'footer.about': 'About',
+    'footer.privacy': 'Privacy',
+    'footer.corrections_policy': 'Corrections policy',
 
     // AI model release timeline (data: Epoch AI)
     'models.title': 'AI Model Release Timeline',
@@ -156,6 +159,9 @@ const translations = {
     // Footer
     'footer.rss': 'RSS 訂閱',
     'footer.corrections': '更正與下架請寄：',
+    'footer.about': '關於本站',
+    'footer.privacy': '隱私權說明',
+    'footer.corrections_policy': '更正政策',
 
     // AI 模型發布時間表（資料：Epoch AI）
     'models.title': 'AI 模型發布時間表',

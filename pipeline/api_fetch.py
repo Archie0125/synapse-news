@@ -11,6 +11,7 @@
 
 from __future__ import annotations
 
+import re
 import time
 import urllib.robotparser
 from datetime import date, datetime
@@ -142,10 +143,47 @@ def _mostly_cjk(text: str) -> bool:
     return cjk > len(text) * 0.3
 
 
+_NUMERIC_DATE = re.compile(r"""(["'])\s*(\d{1,2})(?:\\?/|-)(\d{1,2})(?:\\?/|-)(20\d\d)"""
+                           r"""(?:,?\s+\d{1,2}:\d\d(?::\d\d)?(?:\s*[AP]M)?)?\s*\1""", re.I)
+_HTML_LANG = re.compile(r"""<html\b[^>]*?\blang\s*=\s*["']?([A-Za-z]+)(?:[-_]([A-Za-z]{2})\b)?""", re.I)
+
+
+def _iso_numeric_dates(html: str, today: date) -> tuple[str, set[date]]:
+    """htmldate reads "12/2/2026" as 12 February whatever the page's locale. Rewrite quoted all-numeric
+    dates (meta content, datetime, JSON-LD) to ISO when the page settles the order: only one reading is
+    a real, non-future date, or <html lang> names the locale. Returns (html, dates nobody can settle)."""
+    m = _HTML_LANG.search(html)
+    lang, region = (m[1].lower(), (m[2] or "").upper()) if m else ("", "")
+    month_first = {"US": True, "PH": True, "CA": None, "": None}.get(region, False) if lang in ("en", "") else False
+    unsettled: set[date] = set()
+
+    def iso(m: re.Match) -> str:
+        a, b, year = int(m[2]), int(m[3]), int(m[4])
+        readings = {}
+        for is_month_first, month, day in ((True, a, b), (False, b, a)):
+            try:
+                d = date(year, month, day)
+            except ValueError:
+                continue
+            if d <= today:
+                readings[is_month_first] = d
+        if len(set(readings.values())) == 1:
+            d = next(iter(readings.values()))
+        elif readings and month_first is not None:
+            d = readings[month_first]
+        else:
+            unsettled.update(readings.values())
+            return m[0]
+        return f"{m[1]}{d.isoformat()}{m[1]}"
+
+    return _NUMERIC_DATE.sub(iso, html), unsettled
+
+
 def page_meta(html: str, url: str = "") -> tuple[date | None, str, str]:
     """(original publication date, title, site name) from page metadata only — not body
     text, not last-modified. Third-party HTML can make the parser raise; a page
     we cannot date simply cannot prove freshness."""
+    html, unsettled = _iso_numeric_dates(html, datetime.now().date())
     try:
         meta = trafilatura.extract_metadata(
             html, default_url=url or None, extensive=False,
@@ -158,6 +196,9 @@ def page_meta(html: str, url: str = "") -> tuple[date | None, str, str]:
         return None, "", ""
     title, site = meta.title or "", meta.sitename or ""
     try:
-        return (date.fromisoformat(meta.date[:10]) if meta.date else None), title, site
+        found = date.fromisoformat(meta.date[:10]) if meta.date else None
+        if found in unsettled and found.isoformat() not in html:  # nothing on the page backs the guess
+            found = None
+        return found, title, site
     except ValueError:
         return None, title, site

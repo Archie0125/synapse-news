@@ -607,3 +607,33 @@ def test_audit_weighting_does_not_invent_certainty():
     only_after = [art("after-7/17", "hard_error")] * 5 + [art("after-7/17", "supported")] * 5
     est, lo, hi = A.weighted(only_after, A.HARD, {"before": 990, "after": 10})
     assert (lo, hi) == (0.0, 1.0) and A.decision(lo, hi, 10).startswith("no estimate")
+
+def _dated(value: str, lang: str = ' lang="en-US"') -> str:
+    return (f'<!DOCTYPE html>\n<html{lang}>\n<head><title>T</title>\n'
+            f'<meta property="article:published_time" content="{value}" />\n</head><body><p>hi</p></body></html>')
+
+
+def test_page_meta_us_numeric_date_is_month_first():
+    # appdevelopermagazine.com, 2026-12-02 (Internet Archive copy of 12/08): recorded as 2026-02-12
+    assert page_meta(_dated("12/2/2026 9:30:54 AM"))[0] == date(2026, 12, 2)
+    ld = ('<html lang="en-US"><head><title>T</title><script type="application/ld+json">{"@type": "NewsArticle", '
+          '"datePublished": "12\\/2\\/2026 9:30:54 AM"}</script></head><body><p>hi</p></body></html>')
+    assert page_meta(ld)[0] == date(2026, 12, 2)
+
+
+def test_page_meta_numeric_date_follows_the_page_locale():
+    assert page_meta(_dated("02/12/2026", ' lang="en-GB"'))[0] == date(2026, 12, 2)
+    assert page_meta(_dated("02/12/2026", ' lang="fr"'))[0] == date(2026, 12, 2)
+    assert page_meta(_dated("11/24/2026", ""))[0] == date(2026, 11, 24)     # 24 cannot be a month
+    assert page_meta(_dated("03/04/2026", ' lang="en"'))[0] is None         # March 4 or 3 April: not provable
+    assert page_meta(_dated("03/03/2026", ' lang="en"'))[0] == date(2026, 3, 3)
+
+
+def test_page_meta_leaves_unambiguous_dates_alone():
+    for v in ("2026-12-02T09:30:54-06:00", "2026-12-02", "December 2, 2026", "2026/12/02"):
+        assert page_meta(_dated(v, ' lang="en"'))[0] == date(2026, 12, 2), v
+
+
+def test_page_meta_keeps_an_iso_date_when_a_script_repeats_it_ambiguously():
+    page = _dated("2026-12-02T09:30:54-06:00", ' lang="en"').replace("</head>", '<script>var d="02/12/2026";</script></head>')
+    assert page_meta(page)[0] == date(2026, 12, 2)

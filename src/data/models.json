@@ -7,9 +7,22 @@
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "data_date": "2026-12-23",
- "row_count": 266,
+ "data_date": "2026-12-29",
+ "row_count": 267,
  "rows": [
+  {
+   "model": "Kimi K3.2 Flash",
+   "organization": "Moonshot",
+   "country": "China",
+   "publication_date": "2026-12-22",
+   "accessibility": "API access",
+   "parameters": null,
+   "link": "https://platform.kimi.ai/docs/platform-changelog",
+   "related": {
+    "en": [],
+    "zh": []
+   }
+  },
   {
    "model": "GPT-Ada",
    "organization": "OpenAI",

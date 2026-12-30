@@ -261,8 +261,12 @@
    "parameters": null,
    "link": "https://deepmind.google/models/model-cards/gemini-4-hydrogen/",
    "related": {
-    "en": [],
-    "zh": []
+    "en": [
+     "2026-12-31-google-gemini-4-code-copied-test-environment-en"
+    ],
+    "zh": [
+     "2026-12-31-google-gemini-4-code-copied-test-environment-zh"
+    ]
    }
   },
   {
@@ -276,9 +280,11 @@
    "related": {
     "en": [
      "2026-11-13-ai-week-2026-10-26-en",
-     "2026-11-13-ai-week-2026-11-09-en"
+     "2026-11-13-ai-week-2026-11-09-en",
+     "2026-12-31-google-gemini-4-code-copied-test-environment-en"
     ],
     "zh": [
+     "2026-12-31-google-gemini-4-code-copied-test-environment-zh",
      "2026-11-13-ai-week-2026-10-26-zh",
      "2026-11-13-ai-week-2026-11-09-zh"
     ]

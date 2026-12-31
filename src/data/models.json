@@ -7,9 +7,28 @@
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "data_date": "2026-12-29",
- "row_count": 267,
+ "data_date": "2026-12-31",
+ "row_count": 268,
  "rows": [
+  {
+   "model": "Grok 5",
+   "organization": "xAI",
+   "country": "United States of America",
+   "publication_date": "2026-12-31",
+   "accessibility": "API access",
+   "parameters": 1800000000000.0,
+   "link": "https://spacexsi.com/news/grok-5",
+   "related": {
+    "en": [
+     "2026-06-02-xai-grok-41-fast-enterprise-api-grok5-roadmap-en",
+     "2026-04-05-xai-grok5-q2-delay-colossus-en"
+    ],
+    "zh": [
+     "2026-06-02-xai-grok-41-fast-enterprise-api-grok5-roadmap-zh",
+     "2026-04-05-xai-grok5-q2-delay-colossus-zh"
+    ]
+   }
+  },
   {
    "model": "Kimi K3.2 Flash",
    "organization": "Moonshot",
@@ -69,7 +88,7 @@
    "publication_date": "2026-12-18",
    "accessibility": "Open weights (unrestricted)",
    "parameters": 30000000000.0,
-   "link": "https://research.meta.ai/blog/muse-glimmer-1-5",
+   "link": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B-GGUF",
    "related": {
     "en": [],
     "zh": []

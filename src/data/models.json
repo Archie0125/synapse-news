@@ -7,7 +7,7 @@
   "name": "CC BY 4.0",
   "url": "https://creativecommons.org/licenses/by/4.0/"
  },
- "data_date": "2026-12-31",
+ "data_date": "2027-01-01",
  "row_count": 268,
  "rows": [
   {
@@ -199,7 +199,7 @@
    "country": "China",
    "publication_date": "2026-11-23",
    "accessibility": "API access",
-   "parameters": null,
+   "parameters": 744000000000.0,
    "link": "https://z.ai/blog/glm-5.4",
    "related": {
     "en": [],
